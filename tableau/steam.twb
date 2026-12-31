@@ -552,7 +552,7 @@
         <rows>[federated.sstream0].[sum:releases:qk]</rows>
         <cols>[federated.sstream0].[none:year:qk]</cols>
       </table>
-      <simple-id uuid='{0F03C14B-55E0-4E30-9FF3-5CA397D2585D}' />
+      <simple-id uuid='{51C322F8-DC8B-4812-81D2-5C9E606B6258}' />
     </worksheet>
     <worksheet name='Constellation of hits'>
       <layout-options>
@@ -662,7 +662,7 @@
         <rows></rows>
         <cols></cols>
       </table>
-      <simple-id uuid='{F71F840C-7DE5-43D9-AFAD-92639FA842A8}' />
+      <simple-id uuid='{79B6CD84-3C4D-4A76-AB6C-33CE74D245D2}' />
     </worksheet>
     <worksheet name='Release calendar'>
       <layout-options>
@@ -739,13 +739,13 @@
                 <format attr='mark-labels-show' value='true' />
                 <encoding attr='color' field='[federated.sseason0].[sum:share:qk]' type='interpolated'>
                   <map to='#241c3a'>
-                    <bucket>0</bucket>
+                    <bucket>0.03</bucket>
                   </map>
                   <map to='#a66ef5'>
-                    <bucket>1</bucket>
+                    <bucket>0.07787030941408822</bucket>
                   </map>
                   <map to='#f1e6ff'>
-                    <bucket>2</bucket>
+                    <bucket>0.12574061882817644</bucket>
                   </map>
                 </encoding>
               </style-rule>
@@ -755,7 +755,7 @@
         <rows>[federated.sseason0].[none:year:ok]</rows>
         <cols>[federated.sseason0].[none:month:ok]</cols>
       </table>
-      <simple-id uuid='{851989E8-C442-467F-B45A-1A87A0D88E1B}' />
+      <simple-id uuid='{BE4650AF-6B32-4E54-B07F-378F3341BE0F}' />
     </worksheet>
     <worksheet name='Price vs reception'>
       <layout-options>
@@ -834,13 +834,13 @@
                 <format attr='mark-labels-show' value='true' />
                 <encoding attr='color' field='[federated.sheat0].[sum:games:qk]' type='interpolated'>
                   <map to='#241c3a'>
-                    <bucket>0</bucket>
+                    <bucket>0.0</bucket>
                   </map>
                   <map to='#a66ef5'>
-                    <bucket>1</bucket>
+                    <bucket>2043.5</bucket>
                   </map>
                   <map to='#f1e6ff'>
-                    <bucket>2</bucket>
+                    <bucket>4087.0</bucket>
                   </map>
                 </encoding>
               </style-rule>
@@ -850,7 +850,7 @@
         <rows>[federated.sheat0].[none:rating:nk]</rows>
         <cols>[federated.sheat0].[none:price_band:nk]</cols>
       </table>
-      <simple-id uuid='{BC1F4A39-4CBD-41B3-ADB4-4579A88D45EF}' />
+      <simple-id uuid='{E1A394A8-B6C2-4596-8261-AA976F141BDD}' />
     </worksheet>
     <worksheet name='Long tail'>
       <layout-options>
@@ -952,7 +952,7 @@
         <rows>[federated.stail0].[sum:share:qk]</rows>
         <cols>[federated.stail0].[none:year:qk]</cols>
       </table>
-      <simple-id uuid='{E34DF3B4-4514-4F3D-9AAB-5545F076758C}' />
+      <simple-id uuid='{3FDEE01A-6F85-4934-AB62-6D47C5CCF014}' />
     </worksheet>
   </worksheets>
   <dashboards>
@@ -1013,7 +1013,7 @@
           </zone-style>
         </zone>
       </zones>
-      <simple-id uuid='{810DC78F-093F-4BAA-A441-393796864734}' />
+      <simple-id uuid='{01A2400C-8DFC-4807-8162-F1DA3CA8DFD1}' />
     </dashboard>
   </dashboards>
   <windows source-height='30'>
@@ -1026,7 +1026,7 @@
         <viewpoint name='Long tail' />
       </viewpoints>
       <active id='-1' />
-      <simple-id uuid='{25524FB7-DE07-48FC-90D8-08AB488755C2}' />
+      <simple-id uuid='{C505D9A7-4029-4E66-ACC9-6AEE280FA8C7}' />
     </window>
     <window class='worksheet' name='Releases by genre'>
       <cards>
@@ -1049,7 +1049,7 @@
           </strip>
         </edge>
       </cards>
-      <simple-id uuid='{5AD14421-3BF1-4036-95EA-BBE06F35EFC7}' />
+      <simple-id uuid='{E16FFF64-8B8F-4664-971C-16D72EE96553}' />
     </window>
     <window class='worksheet' name='Constellation of hits'>
       <cards>
@@ -1072,7 +1072,7 @@
           </strip>
         </edge>
       </cards>
-      <simple-id uuid='{661EEB9A-6157-4D81-8E5B-11F1CC0CAD69}' />
+      <simple-id uuid='{C1C4397B-5D91-4993-A272-C3E274C7AF1D}' />
     </window>
     <window class='worksheet' name='Release calendar'>
       <cards>
@@ -1095,7 +1095,7 @@
           </strip>
         </edge>
       </cards>
-      <simple-id uuid='{BA73CF6D-BCF2-4C2D-9494-EFD3253FD459}' />
+      <simple-id uuid='{C4E25586-BC8F-410E-B670-800AC14E2C8D}' />
     </window>
     <window class='worksheet' name='Price vs reception'>
       <cards>
@@ -1118,7 +1118,7 @@
           </strip>
         </edge>
       </cards>
-      <simple-id uuid='{B72707E2-C2CF-4FE3-9F4C-3E2D24D84D1D}' />
+      <simple-id uuid='{DBD3BE06-CE76-437F-BF28-11CABDA7A4E6}' />
     </window>
     <window class='worksheet' name='Long tail'>
       <cards>
@@ -1141,7 +1141,7 @@
           </strip>
         </edge>
       </cards>
-      <simple-id uuid='{01370E20-4D19-4837-959C-54A41685C891}' />
+      <simple-id uuid='{288A89BF-3E30-4DAF-BE47-CBF974E1406C}' />
     </window>
   </windows>
 </workbook>

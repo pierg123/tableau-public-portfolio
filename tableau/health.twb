@@ -552,13 +552,13 @@
                 <format attr='mark-labels-show' value='true' />
                 <encoding attr='color' field='[federated.hstates0].[sum:life_med:qk]' type='interpolated'>
                   <map to='#163b47'>
-                    <bucket>0</bucket>
+                    <bucket>70.9</bucket>
                   </map>
                   <map to='#22a3b3'>
-                    <bucket>1</bucket>
+                    <bucket>76.30000000000001</bucket>
                   </map>
                   <map to='#9cf0f7'>
-                    <bucket>2</bucket>
+                    <bucket>81.7</bucket>
                   </map>
                 </encoding>
               </style-rule>
@@ -568,7 +568,7 @@
         <rows>[federated.hstates0].[none:row:ok]</rows>
         <cols>[federated.hstates0].[none:col:ok]</cols>
       </table>
-      <simple-id uuid='{BCB049AB-AA53-4297-8815-7C141E567C45}' />
+      <simple-id uuid='{3EB0C114-5BF6-437E-BEEB-12507E7EA6D5}' />
     </worksheet>
     <worksheet name='Tile sparklines'>
       <layout-options>
@@ -649,7 +649,7 @@
         <rows>[federated.htrend0].[none:row:ok] / [federated.htrend0].[sum:ypll:qk]</rows>
         <cols>[federated.htrend0].[none:col:ok] / [federated.htrend0].[none:year:qk]</cols>
       </table>
-      <simple-id uuid='{C4549989-D58A-44A6-8F97-E94668DD796E}' />
+      <simple-id uuid='{FB092E54-D6C3-4607-AA2F-FCBABB51F5E8}' />
     </worksheet>
     <worksheet name='County strip'>
       <layout-options>
@@ -750,7 +750,7 @@
         <rows>[federated.hcounties0].[none:st:nk]</rows>
         <cols>[federated.hcounties0].[sum:life:qk]</cols>
       </table>
-      <simple-id uuid='{9157BEB8-99FE-4C6B-B3AE-8244B66737A2}' />
+      <simple-id uuid='{D9206D4E-ED92-4662-A62F-3880C127E8FA}' />
     </worksheet>
     <worksheet name='Income scatter'>
       <layout-options>
@@ -851,7 +851,7 @@
         <rows>[federated.hcounties0].[sum:life:qk]</rows>
         <cols>[federated.hcounties0].[sum:income:qk]</cols>
       </table>
-      <simple-id uuid='{FCA51026-D0C6-414C-89DD-8270C5C1F8F6}' />
+      <simple-id uuid='{7EB4BBA0-B63E-45BB-998F-C3FB952A6914}' />
     </worksheet>
     <worksheet name='State gap'>
       <layout-options>
@@ -945,7 +945,7 @@
         <rows>[federated.hstates0].[none:st:nk]</rows>
         <cols>[federated.hstates0].[sum:life_min:qk]</cols>
       </table>
-      <simple-id uuid='{ACE6C1C1-2113-4630-A6F4-B39328AF5D97}' />
+      <simple-id uuid='{3D9704E6-75CE-4647-99D4-657FFF06C414}' />
     </worksheet>
   </worksheets>
   <dashboards>
@@ -1006,7 +1006,7 @@
           </zone-style>
         </zone>
       </zones>
-      <simple-id uuid='{7CDF390C-CB86-4A8B-94CE-841D087B5D7C}' />
+      <simple-id uuid='{6CEEF470-DF29-403A-851F-C9576A49BFD1}' />
     </dashboard>
   </dashboards>
   <windows source-height='30'>
@@ -1019,7 +1019,7 @@
         <viewpoint name='State gap' />
       </viewpoints>
       <active id='-1' />
-      <simple-id uuid='{52C24226-586D-4441-8844-B6A2B10182E8}' />
+      <simple-id uuid='{82599335-05DD-432E-9001-B0244D970FD2}' />
     </window>
     <window class='worksheet' name='State tiles'>
       <cards>
@@ -1042,7 +1042,7 @@
           </strip>
         </edge>
       </cards>
-      <simple-id uuid='{9054DFA4-25AF-4CE7-9D88-EBC3F299F0F2}' />
+      <simple-id uuid='{DAF14BE5-8649-458B-8496-8857EF911965}' />
     </window>
     <window class='worksheet' name='Tile sparklines'>
       <cards>
@@ -1065,7 +1065,7 @@
           </strip>
         </edge>
       </cards>
-      <simple-id uuid='{6CD3E57E-E1C3-4092-BC0D-8622801B5122}' />
+      <simple-id uuid='{11AB450A-E752-4130-8C6B-F0756D56677D}' />
     </window>
     <window class='worksheet' name='County strip'>
       <cards>
@@ -1088,7 +1088,7 @@
           </strip>
         </edge>
       </cards>
-      <simple-id uuid='{A6FA2FB9-FAE1-42FF-AB1A-D72C3BF48C59}' />
+      <simple-id uuid='{DFFEB306-74F8-44A6-BCD4-D22F0F32EE04}' />
     </window>
     <window class='worksheet' name='Income scatter'>
       <cards>
@@ -1111,7 +1111,7 @@
           </strip>
         </edge>
       </cards>
-      <simple-id uuid='{F2C32330-2A8D-4DB2-B191-1236065B162F}' />
+      <simple-id uuid='{15A17372-CF09-4155-95B9-85167ADA8D6C}' />
     </window>
     <window class='worksheet' name='State gap'>
       <cards>
@@ -1134,7 +1134,7 @@
           </strip>
         </edge>
       </cards>
-      <simple-id uuid='{BF765D68-54AF-4F8E-B989-38A29CEE1B64}' />
+      <simple-id uuid='{B0A8911A-7DFC-400F-8F4F-E362E1EF7E25}' />
     </window>
   </windows>
 </workbook>

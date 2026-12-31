@@ -636,7 +636,7 @@
         <rows>[federated.cpyr0].[none:grade:nk]</rows>
         <cols>[federated.cpyr0].[sum:signed:qk]</cols>
       </table>
-      <simple-id uuid='{D703F9CF-9BF8-4B17-ADBE-444A67F9B7F3}' />
+      <simple-id uuid='{2B9563AC-F956-4839-9EE2-72EFEF52DE7C}' />
     </worksheet>
     <worksheet name='Sport or trad state'>
       <layout-options>
@@ -729,15 +729,15 @@
             <style>
               <style-rule element='mark'>
                 <format attr='mark-labels-show' value='true' />
-                <encoding attr='color' field='[federated.cstates0].[sum:sport_share:qk]' type='interpolated' max='1' min='0' range-type='fixed'>
+                <encoding attr='color' field='[federated.cstates0].[sum:sport_share:qk]' type='interpolated'>
                   <map to='#3b9ad6'>
-                    <bucket>0</bucket>
+                    <bucket>0.0</bucket>
                   </map>
                   <map to='#5a5048'>
-                    <bucket>1</bucket>
+                    <bucket>0.5</bucket>
                   </map>
                   <map to='#df7a2c'>
-                    <bucket>2</bucket>
+                    <bucket>1.0</bucket>
                   </map>
                 </encoding>
               </style-rule>
@@ -747,7 +747,7 @@
         <rows>[federated.cstates0].[none:row:ok]</rows>
         <cols>[federated.cstates0].[none:col:ok]</cols>
       </table>
-      <simple-id uuid='{A6837082-C1AD-4F15-8E6E-F33CDF74008B}' />
+      <simple-id uuid='{5DCD109B-7835-4A69-97F3-BCC3C0AEF182}' />
     </worksheet>
     <worksheet name='Stars by grade'>
       <layout-options>
@@ -822,7 +822,7 @@
         <rows>[federated.cridge0].[none:grade:nk] / [federated.cridge0].[sum:share:qk]</rows>
         <cols>[federated.cridge0].[none:stars:qk]</cols>
       </table>
-      <simple-id uuid='{F338973E-8384-4E09-ACF6-44B255B3C1B1}' />
+      <simple-id uuid='{4CE80C8B-7CD6-43E2-AB2E-BA1F4C58A45F}' />
     </worksheet>
     <worksheet name='Shared climbers'>
       <layout-options>
@@ -893,13 +893,13 @@
                 <format attr='mark-labels-show' value='true' />
                 <encoding attr='color' field='[federated.cmatrix0].[sum:climbers:qk]' type='interpolated'>
                   <map to='#2c231a'>
-                    <bucket>0</bucket>
+                    <bucket>0.0</bucket>
                   </map>
                   <map to='#df7a2c'>
-                    <bucket>1</bucket>
+                    <bucket>2526.0</bucket>
                   </map>
                   <map to='#f7c58f'>
-                    <bucket>2</bucket>
+                    <bucket>5052.0</bucket>
                   </map>
                 </encoding>
               </style-rule>
@@ -909,7 +909,7 @@
         <rows>[federated.cmatrix0].[none:state_a:nk]</rows>
         <cols>[federated.cmatrix0].[none:state_b:nk]</cols>
       </table>
-      <simple-id uuid='{F843D700-D9E3-41CC-8DAC-EB41E2165D01}' />
+      <simple-id uuid='{3A192E23-8201-4FBE-AE37-3FF60BE5712F}' />
     </worksheet>
     <worksheet name='The classics'>
       <layout-options>
@@ -1019,7 +1019,7 @@
         <rows>[federated.cclassics0].[sum:weighted:qk]</rows>
         <cols>[federated.cclassics0].[sum:grade_num:qk]</cols>
       </table>
-      <simple-id uuid='{F3656DEF-2BBC-480B-B3CB-4B654C5ABB51}' />
+      <simple-id uuid='{9415CA42-D2A1-4451-8E61-2C53D7AB68C2}' />
     </worksheet>
   </worksheets>
   <dashboards>
@@ -1080,7 +1080,7 @@
           </zone-style>
         </zone>
       </zones>
-      <simple-id uuid='{5D79E8AA-86A6-44EB-B4DB-0149B8B5F7DE}' />
+      <simple-id uuid='{D767211B-8354-4A14-B496-5428639145C6}' />
     </dashboard>
   </dashboards>
   <windows source-height='30'>
@@ -1093,7 +1093,7 @@
         <viewpoint name='The classics' />
       </viewpoints>
       <active id='-1' />
-      <simple-id uuid='{E5DCE89D-C12C-4CFA-8D3A-0F88ECA32F22}' />
+      <simple-id uuid='{F0838D62-E129-4130-80C4-8E11F01F7BB5}' />
     </window>
     <window class='worksheet' name='Grade pyramid'>
       <cards>
@@ -1116,7 +1116,7 @@
           </strip>
         </edge>
       </cards>
-      <simple-id uuid='{88173B54-DB61-414D-8BB2-B841A9AF61D5}' />
+      <simple-id uuid='{B3459219-6F30-404C-B823-76C6877F1CAF}' />
     </window>
     <window class='worksheet' name='Sport or trad state'>
       <cards>
@@ -1139,7 +1139,7 @@
           </strip>
         </edge>
       </cards>
-      <simple-id uuid='{0C1199F5-4B10-44FF-AE7B-3797AFBCA1F1}' />
+      <simple-id uuid='{056C7BEC-4107-4E41-A904-57EA5146451A}' />
     </window>
     <window class='worksheet' name='Stars by grade'>
       <cards>
@@ -1162,7 +1162,7 @@
           </strip>
         </edge>
       </cards>
-      <simple-id uuid='{3D30C670-B5D8-4ACC-81BB-79D2B1FB0051}' />
+      <simple-id uuid='{28DC60EE-C4B1-4077-AB2E-997B6437B155}' />
     </window>
     <window class='worksheet' name='Shared climbers'>
       <cards>
@@ -1185,7 +1185,7 @@
           </strip>
         </edge>
       </cards>
-      <simple-id uuid='{154D57A3-9E7F-44C8-A32A-07C4BCDBBDDD}' />
+      <simple-id uuid='{C16D4311-C4CF-4910-A415-32E67F868390}' />
     </window>
     <window class='worksheet' name='The classics'>
       <cards>
@@ -1208,7 +1208,7 @@
           </strip>
         </edge>
       </cards>
-      <simple-id uuid='{68AF5B6C-DB58-46F8-8417-15D58A8DC3FF}' />
+      <simple-id uuid='{DF104D5F-DE3F-4B0D-8F62-B403BD3EDDB7}' />
     </window>
   </windows>
 </workbook>

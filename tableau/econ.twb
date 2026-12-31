@@ -531,7 +531,7 @@
         <rows>[federated.erace0].[none:rank:ok]</rows>
         <cols>[federated.erace0].[sum:gdp_trillions:qk]</cols>
       </table>
-      <simple-id uuid='{7892D532-C26B-489C-AE1C-C459DB4F470E}' />
+      <simple-id uuid='{F3FC9D11-E493-4E42-8928-6315CD33C6CB}' />
     </worksheet>
     <worksheet name='Growth stripes'>
       <layout-options>
@@ -603,15 +603,15 @@
             </encodings>
             <style>
               <style-rule element='mark'>
-                <encoding attr='color' field='[federated.estripes0].[sum:growth:qk]' type='interpolated' max='0.25' min='-0.25' range-type='fixed'>
+                <encoding attr='color' field='[federated.estripes0].[sum:growth:qk]' type='interpolated'>
                   <map to='#4f9ee8'>
-                    <bucket>0</bucket>
+                    <bucket>-0.25</bucket>
                   </map>
                   <map to='#2a3b52'>
-                    <bucket>1</bucket>
+                    <bucket>0.0</bucket>
                   </map>
                   <map to='#e25d5a'>
-                    <bucket>2</bucket>
+                    <bucket>0.25</bucket>
                   </map>
                 </encoding>
               </style-rule>
@@ -621,7 +621,7 @@
         <rows>[federated.estripes0].[none:economy:nk]</rows>
         <cols>[federated.estripes0].[none:year:ok]</cols>
       </table>
-      <simple-id uuid='{219B8D42-8AE7-4294-87D1-FD51464E4A8E}' />
+      <simple-id uuid='{07F9B0AA-2FEB-4867-AB4F-B18B887F43F5}' />
     </worksheet>
     <worksheet name='Continent share'>
       <layout-options>
@@ -718,7 +718,7 @@
         <rows>[federated.eregions0].[sum:share:qk]</rows>
         <cols>[federated.eregions0].[none:year:qk]</cols>
       </table>
-      <simple-id uuid='{DAB34A53-8DFA-4B8D-B56F-D5C135EDDAEA}' />
+      <simple-id uuid='{2B38C2AB-C404-42F1-AAD2-D8CF5ACFE742}' />
     </worksheet>
     <worksheet name='China vs US'>
       <layout-options>
@@ -785,7 +785,7 @@
         <rows>[federated.echina0].[sum:ratio:qk]</rows>
         <cols>[federated.echina0].[none:year:qk]</cols>
       </table>
-      <simple-id uuid='{AD0559DE-C649-4841-9345-21343FD8F08F}' />
+      <simple-id uuid='{2286B8A5-0A23-4258-A85D-83AA1E25D2AC}' />
     </worksheet>
     <worksheet name='Gapminder'>
       <layout-options>
@@ -892,7 +892,7 @@
         <rows>[federated.ebubble0].[sum:log_gdp_per_person:qk]</rows>
         <cols>[federated.ebubble0].[sum:log_population:qk]</cols>
       </table>
-      <simple-id uuid='{DE866208-5497-43A8-AD61-77AA4F93CD2C}' />
+      <simple-id uuid='{20ABCF98-6D03-4A7E-BD5D-8C9EB08F78CB}' />
     </worksheet>
   </worksheets>
   <dashboards>
@@ -953,7 +953,7 @@
           </zone-style>
         </zone>
       </zones>
-      <simple-id uuid='{A8202F0B-AE1F-4CAF-B92A-974945BACFC9}' />
+      <simple-id uuid='{4D5008FF-D472-41D5-9364-A9E8216FFA04}' />
     </dashboard>
   </dashboards>
   <windows source-height='30'>
@@ -966,7 +966,7 @@
         <viewpoint name='Gapminder' />
       </viewpoints>
       <active id='-1' />
-      <simple-id uuid='{0CDA263F-3368-46CB-B052-7707F795214E}' />
+      <simple-id uuid='{61ED8DDB-8C0F-472C-B69D-F4AFD8CB3969}' />
     </window>
     <window class='worksheet' name='GDP race'>
       <cards>
@@ -989,7 +989,7 @@
           </strip>
         </edge>
       </cards>
-      <simple-id uuid='{DE3C15A2-78E7-45FB-9A9C-FCF60E389D68}' />
+      <simple-id uuid='{858DF0AE-FCC9-401C-B9AE-56DA1E2F0A92}' />
     </window>
     <window class='worksheet' name='Growth stripes'>
       <cards>
@@ -1012,7 +1012,7 @@
           </strip>
         </edge>
       </cards>
-      <simple-id uuid='{ED0F1B7B-68F6-4155-9E5A-0E8DF009905D}' />
+      <simple-id uuid='{E1245C8E-76B1-4E19-B4D2-C4AAFE978998}' />
     </window>
     <window class='worksheet' name='Continent share'>
       <cards>
@@ -1035,7 +1035,7 @@
           </strip>
         </edge>
       </cards>
-      <simple-id uuid='{C14DEBD2-11F8-4E42-BCB1-90ABA5839FEB}' />
+      <simple-id uuid='{FDB25ADD-C516-4EA9-BA20-2D5A69236936}' />
     </window>
     <window class='worksheet' name='China vs US'>
       <cards>
@@ -1058,7 +1058,7 @@
           </strip>
         </edge>
       </cards>
-      <simple-id uuid='{4DAA7E6D-692A-43F2-BAB3-87AB43F2EA90}' />
+      <simple-id uuid='{7E4CBE4E-1F1E-4BF6-85A7-23E6C2FA3B47}' />
     </window>
     <window class='worksheet' name='Gapminder'>
       <cards>
@@ -1081,7 +1081,7 @@
           </strip>
         </edge>
       </cards>
-      <simple-id uuid='{5A425E3C-0F50-4B5A-A799-85DBA159EC1B}' />
+      <simple-id uuid='{91202E35-9D30-4D44-BDF5-70C8D8333702}' />
     </window>
   </windows>
 </workbook>

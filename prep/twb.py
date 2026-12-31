@@ -110,11 +110,12 @@ class Sheet:
         if self.palette:   # (field_ref, {member: hex})
             maps = '\n'.join(f"                  <map to='{c}'>\n                    <bucket>&quot;{esc(k)}&quot;</bucket>\n                  </map>" for k, c in self.palette[1].items())
             mstyle.append(f"                <encoding attr='color' field='{self.palette[0]}' type='palette'>\n{maps}\n                </encoding>")
-        if self.gradient:  # (field_ref, [hex,...], (min,max) or None)
+        if self.gradient:  # (field_ref, [hex,...], (min,max)) -> color stops at data values
             f, colors, rng = self.gradient
-            stops = '\n'.join(f"                  <map to='{c}'>\n                    <bucket>{i}</bucket>\n                  </map>" for i, c in enumerate(colors))
-            extra = f" max='{rng[1]}' min='{rng[0]}' range-type='fixed'" if rng else ''
-            mstyle.append(f"                <encoding attr='color' field='{f}' type='interpolated'{extra}>\n{stops}\n                </encoding>")
+            mn, mx = rng
+            vals = [mn + (mx - mn) * i / (len(colors) - 1) for i in range(len(colors))]
+            stops = '\n'.join(f"                  <map to='{c}'>\n                    <bucket>{v}</bucket>\n                  </map>" for v, c in zip(vals, colors))
+            mstyle.append(f"                <encoding attr='color' field='{f}' type='interpolated'>\n{stops}\n                </encoding>")
         pane_style = ("            <style>\n              <style-rule element='mark'>\n" + '\n'.join(mstyle) + "\n              </style-rule>\n            </style>") if mstyle else ''
         sorts = '\n'.join(f"          <sort class='computed' column='{c}' direction='{d}' using='{u}' />" for c, u, d in self.sorts)
         filters = '\n'.join(f"""          <filter class='categorical' column='{c}'>
