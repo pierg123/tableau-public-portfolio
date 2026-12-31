@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Long Game: 65 Years of World GDP</title>
+<meta name="claude:search" content="World economy dashboard built on World Bank GDP and population data, 1960 to 2025. An animated bar chart race of the fifteen largest economies with a play button and year scrubber, growth stripes showing every year of nominal growth for twenty major economies as a heat strip, a streamgraph of each continent's share of world GDP, a China versus United States ratio line, and a Gapminder-style bubble chart of GDP per capita against population with a year slider. Navy and gold styling. Inspiration piece for a Tableau Public portfolio with build notes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0f1626;--panel:#15202f;--panel2:#1c2a3d;--line:#2a3b52;--ink:#edf1f7;--ink2:#9fb0c6;--acc:#c98d22;--acc2:#f0c45a;
+ --rAf:#c98d22;--rAm:#4f9ee8;--rAs:#e25d5a;--rEu:#9b7fe8;--rOc:#1fae8f}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--ink);font-family:"IBM Plex Sans",system-ui,sans-serif;font-size:15px;line-height:1.4}
+h1,h2{font-family:"Playfair Display",Georgia,serif;font-weight:900;margin:0;letter-spacing:-.01em}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.wrap{max-width:1400px;margin:0 auto;padding:22px 20px 60px}
+.hero{display:grid;grid-template-columns:1fr auto;gap:18px;align-items:end;padding:14px 0 16px;border-bottom:1px solid var(--line);position:relative}
+.hero::after{content:"";position:absolute;left:0;bottom:-2px;width:220px;height:3px;background:linear-gradient(90deg,var(--acc),transparent)}
+.kicker{color:var(--acc2);font-size:12px;letter-spacing:.25em;text-transform:uppercase;font-weight:600}
+h1{font-size:44px;line-height:1.02;margin-top:6px;max-width:800px}.sub{color:var(--ink2);margin-top:10px;max-width:760px}
+.kpis{display:flex;gap:10px;flex-wrap:wrap}
+.kpi{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px 14px;min-width:130px}
+.kpi b{display:block;font-family:"Playfair Display",serif;font-size:26px;color:var(--acc2)}.kpi span{color:var(--ink2);font-size:12px;letter-spacing:.06em;text-transform:uppercase}
+.src{color:var(--ink2);font-size:12px;margin-top:8px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px;min-width:0;margin-top:18px}
+.card h2{font-size:19px}.hint{color:var(--ink2);font-size:13px;margin:4px 0 8px}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
+@media(max-width:1000px){.grid2{grid-template-columns:1fr}}
+svg{display:block;width:100%;height:auto}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--ink2);margin:6px 0 2px;align-items:center}.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+.ramp{display:inline-block;width:120px;height:10px;border-radius:3px;background:linear-gradient(90deg,#4f9ee8,#2a3b52,#e25d5a);vertical-align:-1px;margin:0 6px}
+.tip{position:fixed;pointer-events:none;background:#0a0f1a;border:1px solid var(--acc);border-radius:8px;padding:8px 11px;font-size:13px;color:var(--ink);box-shadow:0 8px 30px rgba(0,0,0,.6);opacity:0;transition:opacity .12s;max-width:300px;z-index:9}
+.tip b{color:var(--acc2)}
+.ctl{display:flex;align-items:center;gap:12px;margin:4px 0 8px;font-size:13px;color:var(--ink2)}
+.ctl button{background:var(--acc);color:#0f1626;border:0;border-radius:999px;padding:6px 16px;font-weight:600;cursor:pointer;font-family:inherit}
+.ctl input[type=range]{flex:1;accent-color:var(--acc)}
+.ctl b{font-family:"Playfair Display",serif;font-size:22px;color:var(--acc2);min-width:64px}
+.tablebtn{margin-top:10px;font-size:12px;color:var(--ink2);background:none;border:1px solid var(--line);border-radius:6px;padding:4px 10px;cursor:pointer}
+table{width:100%;border-collapse:collapse;font-size:12px;margin-top:8px}th,td{padding:4px 6px;border-bottom:1px solid var(--line);text-align:left}th{color:var(--ink2)}
+.hidden{display:none}
+</style>
+<div class="wrap">
+<header class="hero">
+  <div>
+    <div class="kicker">World Bank · World Development Indicators · Example 4 of 4 · Economics</div>
+    <h1>The Long Game</h1>
+    <p class="sub">Sixty-five years of GDP in current US dollars for 212 economies. Press play on the race, read the growth stripes like tree rings, and watch Asia's slice of the world grow from a sliver to a third.</p>
+    <div class="src">Source: World Bank, World Development Indicators (NY.GDP.MKTP.CD and SP.POP.TOTL), packaged by DataHub (CC BY 4.0). Current dollars, not inflation-adjusted, so the race also shows the dollar's own story.</div>
+  </div>
+  <div class="kpis" id="kpis"></div>
+</header>
+
+<section class="card">
+  <h2>The Race for the Top Fifteen</h2>
+  <div class="hint">Animated bar chart race, one frame per year. Colors are continents. Drag the scrubber or press play.</div>
+  <div class="ctl"><button id="play">Play</button><b id="raceYear">1960</b><input type="range" id="raceSlider" min="1960" max="2025" value="1960"></div>
+  <div class="legend" id="leg-reg"></div>
+  <svg id="race" viewBox="0 0 1340 520"></svg>
+</section>
+
+<section class="grid2">
+  <div class="card">
+    <h2>Growth Stripes</h2>
+    <div class="hint">One row per economy, one stripe per year: nominal GDP growth in dollars. Red is growth, blue is contraction. Crises read as vertical blue seams: 1982, 1998, 2009, 2015, 2020.</div>
+    <div class="legend"><span>−25%<i class="ramp"></i>+25%</span></div>
+    <svg id="stripes" viewBox="0 0 660 520"></svg>
+  </div>
+  <div class="card">
+    <h2>Who Owns the World Economy</h2>
+    <div class="hint">Streamgraph of each continent's share of world GDP. Hover a band for the share in any year.</div>
+    <svg id="share" viewBox="0 0 660 300"></svg>
+    <h2 style="margin-top:14px;font-size:16px">China as a Share of the United States</h2>
+    <div class="hint">Ratio of the two economies, with the 2021 peak marked.</div>
+    <svg id="ratio" viewBox="0 0 660 170"></svg>
+  </div>
+</section>
+
+<section class="card">
+  <h2>Rich, Poor, Big, Small</h2>
+  <div class="hint">GDP per capita against population, both on log scales, every five years. Bubble area = total GDP. Drag the slider; hover any bubble.</div>
+  <div class="ctl"><b id="bubYear">2025</b><input type="range" id="bubSlider" min="0" max="13" value="13"></div>
+  <svg id="bubble" viewBox="0 0 1340 520"></svg>
+  <button class="tablebtn" data-toggle="t-bub">Table view (current year, top 40)</button>
+  <div id="t-bub" class="hidden"></div>
+</section>
+
+<style>
+.notes{margin-top:22px;background:var(--panel2);border:1px dashed var(--acc);border-radius:14px;padding:6px 18px 14px}
+.notes summary{cursor:pointer;font-family:"Playfair Display",serif;color:var(--acc2);font-size:16px;padding:10px 0}.notes ol{padding-left:20px}.notes li{margin:7px 0}
+.notes code{background:#0a0f1a;border:1px solid var(--line);border-radius:4px;padding:1px 5px;font-size:12.5px;color:#f7d98a}
+</style>
+<details class="notes">
+  <summary>How to build these in Tableau</summary>
+  <ol>
+    <li><b>Bar chart race.</b> Tableau's Pages shelf is the animation: put <code>Year</code> on Pages, <code>RANK_UNIQUE(SUM([GDP]))</code> on Rows (discrete, computed per Year across Country, filtered to ≤15), <code>SUM([GDP])</code> on Columns, Country on Detail and Label, Region on Color. Turn on Format → Animations (500 ms, simultaneous) and the bars slide between ranks. Show the page control as a slider with autoplay. The big year label is a text mark on a dual axis or a floating sheet with <code>ATTR([Year])</code>.</li>
+    <li><b>Growth stripes.</b> Rows: Country (sorted by 2025 GDP). Columns: Year (discrete). Square mark sized to fill, Color = <code>([GDP] / LOOKUP([GDP], -1)) - 1</code> computed along Year, on a diverging ramp blue → dark neutral → red with the center at 0 and the ends clamped at ±25% (Edit Colors → Advanced → Start/End). No labels; the pattern is the chart.</li>
+    <li><b>Continent share streamgraph.</b> Area mark, Year on Columns, <code>SUM([GDP])</code> with Percent of Total (per Year) on Rows, Region on Color, stacked. For the symmetric stream shape see the gaming example's note; a plain 100% stacked area is the native equivalent.</li>
+    <li><b>Ratio line.</b> A FIXED LOD makes the division clean: <code>{FIXED [Year]: SUM(IF [Code]='CHN' THEN [GDP] END)} / {FIXED [Year]: SUM(IF [Code]='USA' THEN [GDP] END)}</code>. Annotate the max with a Mark annotation.</li>
+    <li><b>Gapminder bubbles.</b> Columns: Population (log axis), Rows: <code>GDP / Population</code> (log axis), Size: GDP, Color: Region, Year on Pages. Enable animations; add a "trail" with Pages → Show history, marks + trails, for the last 3 pages.</li>
+    <li><b>Data.</b> Two tidy CSVs from DataHub (country, code, year, value). Join on code + year and bring in a region from the <code>country-codes</code> dataset; aggregates like "Euro area" have no region and drop out naturally.</li>
+  </ol>
+</details>
+</div>
+<div class="tip" id="tip"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script>
+const tip=document.getElementById('tip');
+function showTip(h,ev){tip.innerHTML=h;tip.style.opacity=1;moveTip(ev)}function moveTip(ev){tip.style.left=Math.min(ev.clientX+14,innerWidth-320)+'px';tip.style.top=Math.min(ev.clientY+14,innerHeight-140)+'px'}function hideTip(){tip.style.opacity=0}
+document.querySelectorAll('[data-toggle]').forEach(b=>b.addEventListener('click',()=>document.getElementById(b.dataset.toggle).classList.toggle('hidden')));
+const RC={Africa:'#c98d22',Americas:'#4f9ee8',Asia:'#e25d5a',Europe:'#9b7fe8',Oceania:'#1fae8f'};
+const fmtT=v=>v>=1e12?'$'+d3.format('.2~f')(v/1e12)+'T':v>=1e9?'$'+d3.format('.0f')(v/1e9)+'B':'$'+d3.format('.0f')(v/1e6)+'M';
+const fmtP=d3.format('+.1%'),fmtN=d3.format(',');
+fetch('econ.json').then(r=>r.json()).then(D=>{
+  const latest=D.meta.years[1];
+  document.getElementById('leg-reg').innerHTML=Object.entries(RC).map(([r,c])=>`<span><i style="background:${c}"></i>${r}</span>`).join('');
+  const raceBy=d3.group(D.race,d=>d.year);
+  const top25=raceBy.get(latest)[0], cu=D.china_us.at(-1);
+  document.getElementById('kpis').innerHTML=[[fmtT(D.meta.world_gdp_latest),`world GDP ${latest}`],[top25.name,'largest economy'],[d3.format('.0%')(cu.ratio),'China ÷ US'],[D.meta.countries,'economies']]
+    .map(([v,l])=>`<div class="kpi"><b>${v}</b><span>${l}</span></div>`).join('');
+
+  // ---------- RACE ----------
+  const RW=1340,RH=520,rm={l:150,r:110,t:10,b:10},N=15;
+  const ry=d3.scaleBand().domain(d3.range(1,N+1)).range([rm.t,RH-rm.b]).padding(.18);
+  const rsvg=d3.select('#race');
+  const rx=d3.scaleLinear().range([rm.l,RW-rm.r]);
+  const yearText=rsvg.append('text').attr('x',RW-rm.r).attr('y',RH-20).attr('text-anchor','end').attr('font-family','Playfair Display').attr('font-size',76).attr('font-weight',900).attr('fill','#2a3b52');
+  const axisG=rsvg.append('g').attr('transform',`translate(0,${rm.t})`);
+  const barsG=rsvg.append('g');
+  let year=1960,timer=null;
+  function drawRace(y,dur){year=y;const rows=raceBy.get(y)||[];rx.domain([0,d3.max(rows,d=>d.gdp)]);
+    const t=rsvg.transition().duration(dur).ease(d3.easeLinear);
+    axisG.transition(t).call(d3.axisTop(rx).ticks(6).tickFormat(v=>fmtT(v)).tickSize(-(RH-rm.t-rm.b))).on('end',null);axisG.selectAll('line').attr('stroke','#2a3b52');axisG.select('.domain').remove();axisG.selectAll('text').attr('fill','#9fb0c6').attr('font-size',10);
+    const g=barsG.selectAll('g').data(rows,d=>d.code);
+    const enter=g.enter().append('g').attr('transform',d=>`translate(0,${RH})`).attr('opacity',0);
+    enter.append('rect').attr('x',rm.l).attr('height',ry.bandwidth()).attr('rx',4).attr('fill',d=>RC[d.region]);
+    enter.append('text').attr('class','n').attr('x',rm.l-8).attr('y',ry.bandwidth()/2+4).attr('text-anchor','end').attr('font-size',13).attr('font-weight',600).attr('fill','#edf1f7');
+    enter.append('text').attr('class','v').attr('y',ry.bandwidth()/2+4).attr('font-size',11).attr('fill','#9fb0c6');
+    const all=enter.merge(g);
+    all.transition(t).attr('transform',d=>`translate(0,${ry(d.rank)})`).attr('opacity',1);
+    all.select('rect').transition(t).attr('width',d=>rx(d.gdp)-rm.l).attr('fill',d=>RC[d.region]);
+    all.select('text.n').text(d=>d.name.replace('Russian Federation','Russia').replace('Korea, Rep.','South Korea').replace('Iran, Islamic Rep.','Iran'));
+    all.select('text.v').transition(t).attr('x',d=>rx(d.gdp)+6).tween('text',function(d){const self=this;const i=d3.interpolateNumber(+self.dataset.v||d.gdp,d.gdp);return tt=>{self.dataset.v=i(tt);self.textContent=fmtT(i(tt))}});
+    g.exit().transition(t).attr('transform',`translate(0,${RH})`).attr('opacity',0).remove();
+    all.on('mousemove',(ev,d)=>showTip(`<b>${d.name}</b> · ${y}<br>#${d.rank} · ${fmtT(d.gdp)} · ${d.region}`,ev)).on('mouseleave',hideTip);
+    yearText.text(y);document.getElementById('raceYear').textContent=y;document.getElementById('raceSlider').value=y}
+  drawRace(1960,0);
+  const slider=document.getElementById('raceSlider'),play=document.getElementById('play');
+  slider.addEventListener('input',e=>{stop();drawRace(+e.target.value,250)});
+  function stop(){if(timer){clearInterval(timer);timer=null;play.textContent='Play'}}
+  play.addEventListener('click',()=>{if(timer)return stop();if(year>=latest)drawRace(1960,0);play.textContent='Pause';timer=setInterval(()=>{if(year>=latest)return stop();drawRace(year+1,420)},450)});
+
+  // ---------- STRIPES ----------
+  const codes=[...new Set(D.stripes.map(s=>s.code))]; const latestGdp=Object.fromEntries(raceBy.get(latest).map(d=>[d.code,d.gdp]));
+  const allLatest=Object.fromEntries(D.bubble.filter(b=>b.year===latest).map(b=>[b.code,b.gdp]));
+  codes.sort((a,b)=>(allLatest[b]||0)-(allLatest[a]||0));
+  const names=Object.fromEntries(D.stripes.map(s=>[s.code,s.name.replace('Russian Federation','Russia').replace('Korea, Rep.','South Korea')]));
+  const SW=660,SH=520,sm={l:92,r:10,t:26,b:8};
+  const sx=d3.scaleBand().domain(d3.range(1961,latest+1)).range([sm.l,SW-sm.r]).paddingInner(.08),sy=d3.scaleBand().domain(codes).range([sm.t,SH-sm.b]).paddingInner(.14);
+  const sc=d3.scaleDiverging(t=>d3.interpolateRgbBasis(['#4f9ee8','#2a3b52','#e25d5a'])(t)).domain([-.25,0,.25]).clamp(true);
+  const ssvg=d3.select('#stripes');
+  ssvg.append('g').selectAll('text').data(codes).join('text').attr('x',sm.l-6).attr('y',c=>sy(c)+sy.bandwidth()/2+3.5).attr('text-anchor','end').attr('font-size',10.5).attr('fill','#edf1f7').text(c=>names[c]);
+  ssvg.append('g').selectAll('text').data([1970,1980,1990,2000,2010,2020]).join('text').attr('x',y=>sx(y)+sx.bandwidth()/2).attr('y',sm.t-8).attr('text-anchor','middle').attr('font-size',10).attr('fill','#9fb0c6').text(y=>y);
+  ssvg.append('g').selectAll('rect').data(D.stripes).join('rect').attr('x',d=>sx(d.year)).attr('y',d=>sy(d.code)).attr('width',sx.bandwidth()).attr('height',sy.bandwidth()).attr('rx',1).attr('fill',d=>sc(d.growth))
+    .on('mousemove',(ev,d)=>showTip(`<b>${names[d.code]}</b> · ${d.year}<br>${fmtP(d.growth)} nominal, in current dollars`,ev)).on('mouseleave',hideTip);
+
+  // ---------- SHARE STREAM ----------
+  const REG=['Asia','Europe','Americas','Africa','Oceania'];
+  const shr={};D.regions.forEach(r=>{(shr[r.year]??={})[r.region]=r.gdp});
+  const years=d3.range(1960,latest+1);
+  const srows=years.map(y=>{const t=d3.sum(REG,r=>shr[y]?.[r]||0);return {year:y,...Object.fromEntries(REG.map(r=>[r,(shr[y]?.[r]||0)/t]))}});
+  const HW=660,HH=300,hm={l:36,r:100,t:10,b:26};
+  const hx=d3.scaleLinear().domain([1960,latest]).range([hm.l,HW-hm.r]);
+  const stack=d3.stack().keys(REG).offset(d3.stackOffsetWiggle).order(d3.stackOrderNone)(srows);
+  const hy=d3.scaleLinear().domain([d3.min(stack,s=>d3.min(s,d=>d[0])),d3.max(stack,s=>d3.max(s,d=>d[1]))]).range([HH-hm.b,hm.t]);
+  const hsvg=d3.select('#share');
+  hsvg.append('g').attr('transform',`translate(0,${HH-hm.b+6})`).call(d3.axisBottom(hx).ticks(7,'d').tickSize(0)).call(g=>{g.select('.domain').remove();g.selectAll('text').attr('fill','#9fb0c6').attr('font-size',10)});
+  const hb=hsvg.append('g').selectAll('path').data(stack).join('path').attr('d',d3.area().x(d=>hx(d.data.year)).y0(d=>hy(d[0])).y1(d=>hy(d[1])).curve(d3.curveBasis)).attr('fill',s=>RC[s.key]).attr('fill-opacity',.9).attr('stroke','#0f1626').attr('stroke-width',1)
+    .on('mousemove',function(ev,s){const yr=Math.round(hx.invert(ev.offsetX*(HW/ev.currentTarget.ownerSVGElement.clientWidth)));const row=srows.find(r=>r.year===yr)||srows.at(-1);hb.attr('fill-opacity',b=>b.key===s.key?1:.35);showTip(`<b>${s.key}</b> · ${row.year}<br>${d3.format('.1%')(row[s.key])} of world GDP`,ev)}).on('mouseleave',()=>{hb.attr('fill-opacity',.9);hideTip()});
+  hsvg.append('g').selectAll('text').data(stack).join('text').attr('x',hx(latest)+5).attr('y',(s,i)=>{const d=s.at(-1);const base=hy((d[0]+d[1])/2)+4;return s.key==='Africa'?base-8:s.key==='Oceania'?base+6:base}).attr('font-size',11).attr('fill','#edf1f7').text(s=>`${s.key} ${d3.format('.0%')(srows.at(-1)[s.key])}`);
+
+  // ---------- RATIO ----------
+  const QW=660,QH=170,qm={l:36,r:30,t:14,b:24};
+  const qx=d3.scaleLinear().domain([1960,latest]).range([qm.l,QW-qm.r]),qy=d3.scaleLinear().domain([0,1]).range([QH-qm.b,qm.t]);
+  const qsvg=d3.select('#ratio');
+  qsvg.append('g').attr('transform',`translate(${qm.l},0)`).call(d3.axisLeft(qy).ticks(4,'.0%').tickSize(-(QW-qm.l-qm.r))).call(g=>{g.selectAll('line').attr('stroke','#2a3b52');g.select('.domain').remove();g.selectAll('text').attr('fill','#9fb0c6').attr('font-size',10)});
+  qsvg.append('g').attr('transform',`translate(0,${QH-qm.b+4})`).call(d3.axisBottom(qx).ticks(7,'d').tickSize(0)).call(g=>{g.select('.domain').remove();g.selectAll('text').attr('fill','#9fb0c6').attr('font-size',10)});
+  qsvg.append('path').attr('d',d3.area().x(d=>qx(d.year)).y0(qy(0)).y1(d=>qy(d.ratio)).curve(d3.curveMonotoneX)(D.china_us)).attr('fill','#e25d5a').attr('fill-opacity',.18);
+  qsvg.append('path').attr('d',d3.line().x(d=>qx(d.year)).y(d=>qy(d.ratio)).curve(d3.curveMonotoneX)(D.china_us)).attr('fill','none').attr('stroke','#e25d5a').attr('stroke-width',2.2);
+  const peak=D.china_us.reduce((a,b)=>b.ratio>a.ratio?b:a);
+  qsvg.append('circle').attr('cx',qx(peak.year)).attr('cy',qy(peak.ratio)).attr('r',4).attr('fill','#f0c45a');
+  qsvg.append('text').attr('x',qx(peak.year)-8).attr('y',qy(peak.ratio)-6).attr('text-anchor','end').attr('font-size',11).attr('fill','#f0c45a').text(`${peak.year}: ${d3.format('.0%')(peak.ratio)}`);
+  qsvg.append('text').attr('x',qx(latest)+4).attr('y',qy(cu.ratio)+4).attr('font-size',11).attr('fill','#edf1f7').text(d3.format('.0%')(cu.ratio));
+  qsvg.append('rect').attr('x',qm.l).attr('y',qm.t).attr('width',QW-qm.l-qm.r).attr('height',QH-qm.t-qm.b).attr('fill','transparent')
+    .on('mousemove',ev=>{const yr=Math.round(qx.invert(ev.offsetX*(QW/ev.currentTarget.ownerSVGElement.clientWidth)));const d=D.china_us.find(x=>x.year===yr);if(d)showTip(`<b>${yr}</b><br>China = ${d3.format('.1%')(d.ratio)} of US GDP`,ev)}).on('mouseleave',hideTip);
+
+  // ---------- BUBBLES ----------
+  const byears=[...new Set(D.bubble.map(b=>b.year))].sort();
+  const BW=1340,BH=520,bm={l:60,r:20,t:14,b:40};
+  const bx=d3.scaleLog().domain([2e4,2e9]).range([bm.l,BW-bm.r]),by=d3.scaleLog().domain([60,2.5e5]).range([BH-bm.b,bm.t]);
+  const br=d3.scaleSqrt().domain([0,d3.max(D.bubble,b=>b.gdp)]).range([2,60]);
+  const bsvg=d3.select('#bubble');
+  bsvg.append('g').attr('transform',`translate(0,${BH-bm.b})`).call(d3.axisBottom(bx).ticks(6,'~s').tickSize(-(BH-bm.t-bm.b))).call(g=>{g.selectAll('line').attr('stroke','#2a3b52');g.select('.domain').remove();g.selectAll('text').attr('fill','#9fb0c6').attr('font-size',10)});
+  bsvg.append('g').attr('transform',`translate(${bm.l},0)`).call(d3.axisLeft(by).ticks(5,'$~s').tickSize(-(BW-bm.l-bm.r))).call(g=>{g.selectAll('line').attr('stroke','#2a3b52');g.select('.domain').remove();g.selectAll('text').attr('fill','#9fb0c6').attr('font-size',10)});
+  bsvg.append('text').attr('x',BW-bm.r).attr('y',BH-6).attr('text-anchor','end').attr('fill','#9fb0c6').attr('font-size',11).text('population (log)');
+  bsvg.append('text').attr('x',bm.l+6).attr('y',bm.t+10).attr('fill','#9fb0c6').attr('font-size',11).text('GDP per person, current US$ (log)');
+  const bigYear=bsvg.append('text').attr('x',BW-bm.r-10).attr('y',BH-bm.b-16).attr('text-anchor','end').attr('font-family','Playfair Display').attr('font-size',70).attr('font-weight',900).attr('fill','#1c2a3d');
+  const bg=bsvg.append('g'), bl=bsvg.append('g').attr('pointer-events','none');
+  function drawBub(i){const y=byears[i];const rows=D.bubble.filter(b=>b.year===y&&b.gdp_pc>60&&b.pop>2e4).sort((a,b)=>b.gdp-a.gdp);
+    document.getElementById('bubYear').textContent=y;bigYear.text(y);
+    const c=bg.selectAll('circle').data(rows,d=>d.code);
+    c.enter().append('circle').attr('cx',d=>bx(d.pop)).attr('cy',d=>by(d.gdp_pc)).attr('r',0).attr('fill',d=>RC[d.region]).attr('fill-opacity',.75).attr('stroke','#0f1626').attr('stroke-width',1).merge(c)
+      .on('mousemove',(ev,d)=>showTip(`<b>${d.name}</b> · ${d.year}<br>GDP ${fmtT(d.gdp)} · ${fmtN(Math.round(d.pop))} people<br>$${fmtN(Math.round(d.gdp_pc))} per person · ${d.region}`,ev)).on('mouseleave',hideTip)
+      .transition().duration(500).attr('cx',d=>bx(d.pop)).attr('cy',d=>by(d.gdp_pc)).attr('r',d=>br(d.gdp));
+    c.exit().transition().duration(300).attr('r',0).remove();
+    const lab=rows.slice(0,10);
+    bl.selectAll('text').data(lab,d=>d.code).join(e=>e.append('text').attr('font-size',11).attr('fill','#edf1f7').attr('text-anchor','middle'))
+      .text(d=>d.name.replace('Russian Federation','Russia').replace('Korea, Rep.','S. Korea')).transition().duration(500).attr('x',d=>bx(d.pop)).attr('y',d=>by(d.gdp_pc)-br(d.gdp)-4);
+    document.getElementById('t-bub').innerHTML='<table><tr><th>#</th><th>Economy</th><th>Region</th><th>GDP</th><th>Population</th><th>Per person</th></tr>'+rows.slice(0,40).map((d,i)=>`<tr><td>${i+1}</td><td>${d.name}</td><td>${d.region}</td><td>${fmtT(d.gdp)}</td><td>${fmtN(Math.round(d.pop))}</td><td>$${fmtN(Math.round(d.gdp_pc))}</td></tr>`).join('')+'</table>'}
+  const bs=document.getElementById('bubSlider');bs.max=byears.length-1;bs.value=byears.length-1;bs.addEventListener('input',e=>drawBub(+e.target.value));drawBub(byears.length-1);
+});
+</script>
+</body>
+</html>

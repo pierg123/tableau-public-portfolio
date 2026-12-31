@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The County Line: Life Expectancy Across 3,068 US Counties</title>
+<meta name="claude:search" content="Public health dashboard built on County Health Rankings 2025 data. A tile grid map of the United States where every state tile holds a sparkline of premature death since 1999, a strip plot of every county's life expectancy by state, a bubble scatter of income against life expectancy, and range bars showing the gap between each state's best and worst county. Dark teal styling. Inspiration piece for a Tableau Public portfolio with build notes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#121a1f;--panel:#182329;--panel2:#1f2d35;--line:#2b3b44;--ink:#e9f1f4;--ink2:#9db2bc;--acc:#22a3b3;--acc2:#5fd3e0;--hi:#e06c75;--gold:#c98d22}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--ink);font-family:"Source Sans 3",system-ui,sans-serif;font-size:15px;line-height:1.4}
+h1,h2{font-family:Fraunces,Georgia,serif;font-weight:800;margin:0;letter-spacing:-.01em}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.wrap{max-width:1400px;margin:0 auto;padding:22px 20px 60px}
+.hero{display:grid;grid-template-columns:1fr auto;gap:18px;align-items:end;padding:14px 0 16px;border-bottom:1px solid var(--line)}
+.kicker{color:var(--acc2);font-size:12px;letter-spacing:.25em;text-transform:uppercase;font-weight:600}
+h1{font-size:42px;line-height:1.02;margin-top:6px;max-width:760px}.sub{color:var(--ink2);margin-top:10px;max-width:760px}
+.kpis{display:flex;gap:10px;flex-wrap:wrap}
+.kpi{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px 14px;min-width:130px}
+.kpi b{display:block;font-family:Fraunces,serif;font-size:26px;color:var(--acc2)}.kpi span{color:var(--ink2);font-size:12px;letter-spacing:.06em;text-transform:uppercase}
+.src{color:var(--ink2);font-size:12px;margin-top:8px}
+</style>
+<div class="wrap">
+<header class="hero">
+  <div>
+    <div class="kicker">County Health Rankings 2025 · Example 1 of 4 · Health</div>
+    <h1>The County Line</h1>
+    <p class="sub">How long you live depends on which county you live in. Every tile below is a state; inside it, a quarter-century of premature death. Click a state to follow its counties through the rest of the page.</p>
+    <div class="src">Source: County Health Rankings &amp; Roadmaps 2025 analytic and trends data (University of Wisconsin Population Health Institute). Life expectancy from NCHS death records 2020–2022.</div>
+  </div>
+  <div class="kpis" id="kpis"></div>
+</header>
+
+<style>
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px;min-width:0;margin-top:18px}
+.card h2{font-size:19px;color:var(--ink)}.hint{color:var(--ink2);font-size:13px;margin:4px 0 8px}
+.grid2{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:18px}
+@media(max-width:1000px){.grid2{grid-template-columns:1fr}}
+svg{display:block;width:100%;height:auto}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--ink2);margin:6px 0 2px;align-items:center}.legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:-1px}
+.ramp{display:inline-block;width:110px;height:10px;border-radius:3px;background:linear-gradient(90deg,#163b47,#22a3b3,#9cf0f7);vertical-align:-1px;margin:0 6px}
+.tip{position:fixed;pointer-events:none;background:#0b1114;border:1px solid var(--acc);border-radius:8px;padding:8px 11px;font-size:13px;color:var(--ink);box-shadow:0 8px 30px rgba(0,0,0,.5);opacity:0;transition:opacity .12s;max-width:300px;z-index:9}
+.tip b{color:var(--acc2)}
+.tile{cursor:pointer}.tile rect{transition:stroke-width .15s}
+.tablebtn{margin-top:10px;font-size:12px;color:var(--ink2);background:none;border:1px solid var(--line);border-radius:6px;padding:4px 10px;cursor:pointer}
+table{width:100%;border-collapse:collapse;font-size:12px;margin-top:8px}th,td{padding:4px 6px;border-bottom:1px solid var(--line);text-align:left}th{color:var(--ink2)}
+.hidden{display:none}
+.sel{display:inline-block;background:var(--panel2);border:1px solid var(--acc);border-radius:999px;padding:2px 10px;font-size:12px;color:var(--acc2);margin-left:8px}
+</style>
+<section class="grid2">
+  <div class="card">
+    <h2>Fifty-One Tiles, One Sparkline Each <span class="sel" id="selLabel">New Jersey selected</span></h2>
+    <div class="hint">Tile color = median county life expectancy in the state. The line inside is years of potential life lost before 75 per 100,000, 1999–2022 (3-year spans). Nearly every line turns up after 2019.</div>
+    <div class="legend"><span>shorter lives<i class="ramp"></i>longer lives</span><span><i style="background:var(--hi)"></i>selected state</span></div>
+    <svg id="tiles" viewBox="0 0 760 540"></svg>
+  </div>
+  <div class="card">
+    <h2>Every County, Lined Up by State</h2>
+    <div class="hint">Strip plot: one dot per county, states sorted by median. The tick is the state median. Hover a dot for the county.</div>
+    <svg id="strip" viewBox="0 0 620 1040"></svg>
+  </div>
+</section>
+
+<section class="grid2">
+  <div class="card">
+    <h2>Money and Years</h2>
+    <div class="hint">Median household income against life expectancy, bubble area = population. Log income axis. The selected state's counties are lit; everything else is context.</div>
+    <svg id="scatter" viewBox="0 0 700 460"></svg>
+    <button class="tablebtn" data-toggle="t-counties">Table view (selected state)</button>
+    <div id="t-counties" class="hidden"></div>
+  </div>
+  <div class="card">
+    <h2>The Gap Inside Each State</h2>
+    <div class="hint">Range bars from the worst county to the best county in each state, sorted by the size of the gap. Named at both ends for the selected state.</div>
+    <svg id="gap" viewBox="0 0 620 640"></svg>
+  </div>
+</section>
+
+<style>
+.notes{margin-top:22px;background:var(--panel2);border:1px dashed var(--acc);border-radius:14px;padding:6px 18px 14px}
+.notes summary{cursor:pointer;font-family:Fraunces,serif;color:var(--acc2);font-size:16px;padding:10px 0}.notes ol{padding-left:20px}.notes li{margin:7px 0}
+.notes code{background:#0b1114;border:1px solid var(--line);border-radius:4px;padding:1px 5px;font-size:12.5px;color:#9cf0f7}
+</style>
+<details class="notes">
+  <summary>How to build these in Tableau</summary>
+  <ol>
+    <li><b>Tile grid map with sparklines.</b> Join a <code>tile_positions.csv</code> (state, col, row; the one used here is in the repo's assets) to the state table. Sheet 1: <code>Col</code> on Columns and <code>Row</code> on Rows as discrete, Square mark sized to fill, Color = median life expectancy (single-hue ramp #163b47 → #9cf0f7). Sheet 2 is the sparkline: the same Col/Row headers, with <code>Year</code> on Columns and <code>YPLL</code> on Rows inside each cell, Line mark, axes hidden, "Independent axis ranges" per cell. Float sheet 2 over sheet 1 with a transparent background, or use a single sheet with the square as a dual-axis Gantt behind the line. The click-to-select is a Set action on State.</li>
+    <li><b>Strip plot.</b> Rows: State sorted by <code>MEDIAN([Life Expectancy])</code>; Columns: <code>Life Expectancy</code> continuous; Circle mark with 60% opacity and size small; Detail = County. Add the median tick as a second mark on a dual axis: <code>WINDOW_MEDIAN(SUM([Life Expectancy]))</code> computed along County, Gantt bar mark. Color: the State set (in/out) so the selected state turns coral.</li>
+    <li><b>Bubble scatter with log axis.</b> Columns: Income (right-click axis → Logarithmic). Rows: Life Expectancy. Size = Population. Color: State set in/out, out-of-set at 25% opacity. Trend line from Analytics pane, logarithmic model.</li>
+    <li><b>Range bars.</b> Rows: State sorted by <code>MAX([Life])-MIN([Life])</code> descending. Columns: <code>MIN([Life])</code> as a Gantt bar with Size = <code>MAX([Life])-MIN([Life])</code>. Round ends: use a Line mark with Measure Names on Path instead. End labels: two label calcs that only return text when the state is in the selection set.</li>
+    <li><b>Data.</b> `analytic_data2025_v3.csv` has one row per county with 790 columns; keep the ~20 you need in Tableau Prep or with a SELECT. The trends CSV stores this measure's value in the CI columns, not <code>rawvalue</code>; use <code>(cilow+cihigh)/2</code>.</li>
+  </ol>
+</details>
+</div>
+<div class="tip" id="tip"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script>
+const tip=document.getElementById('tip');
+function showTip(h,ev){tip.innerHTML=h;tip.style.opacity=1;moveTip(ev)}function moveTip(ev){tip.style.left=Math.min(ev.clientX+14,innerWidth-320)+'px';tip.style.top=Math.min(ev.clientY+14,innerHeight-140)+'px'}function hideTip(){tip.style.opacity=0}
+document.querySelectorAll('[data-toggle]').forEach(b=>b.addEventListener('click',()=>document.getElementById(b.dataset.toggle).classList.toggle('hidden')));
+const NAMES={AL:'Alabama',AK:'Alaska',AZ:'Arizona',AR:'Arkansas',CA:'California',CO:'Colorado',CT:'Connecticut',DE:'Delaware',DC:'District of Columbia',FL:'Florida',GA:'Georgia',HI:'Hawaii',ID:'Idaho',IL:'Illinois',IN:'Indiana',IA:'Iowa',KS:'Kansas',KY:'Kentucky',LA:'Louisiana',ME:'Maine',MD:'Maryland',MA:'Massachusetts',MI:'Michigan',MN:'Minnesota',MS:'Mississippi',MO:'Missouri',MT:'Montana',NE:'Nebraska',NV:'Nevada',NH:'New Hampshire',NJ:'New Jersey',NM:'New Mexico',NY:'New York',NC:'North Carolina',ND:'North Dakota',OH:'Ohio',OK:'Oklahoma',OR:'Oregon',PA:'Pennsylvania',RI:'Rhode Island',SC:'South Carolina',SD:'South Dakota',TN:'Tennessee',TX:'Texas',UT:'Utah',VT:'Vermont',VA:'Virginia',WA:'Washington',WV:'West Virginia',WI:'Wisconsin',WY:'Wyoming'};
+const TILE={AK:[0,0],ME:[10,0],VT:[9,1],NH:[10,1],WA:[1,2],ID:[2,2],MT:[3,2],ND:[4,2],MN:[5,2],WI:[6,2],MI:[7,2],NY:[9,2],MA:[10,2],RI:[11,2],OR:[1,3],NV:[2,3],WY:[3,3],SD:[4,3],IA:[5,3],IL:[6,3],IN:[7,3],OH:[8,3],PA:[9,3],NJ:[10,3],CT:[11,3],CA:[1,4],UT:[2,4],CO:[3,4],NE:[4,4],MO:[5,4],KY:[6,4],WV:[7,4],VA:[8,4],MD:[9,4],DE:[10,4],AZ:[2,5],NM:[3,5],KS:[4,5],AR:[5,5],TN:[6,5],NC:[7,5],SC:[8,5],DC:[9,5],OK:[4,6],LA:[5,6],MS:[6,6],AL:[7,6],GA:[8,6],HI:[0,7],TX:[4,7],FL:[9,7]};
+const fmt1=d3.format('.1f'),fmtK=d3.format('$,.0f'),fmtP=d3.format('.0%');
+let selected='NJ';
+fetch('health.json').then(r=>r.json()).then(D=>{
+  const C=D.counties, S=D.states, byState=Object.fromEntries(S.map(s=>[s.st,s]));
+  const trend=d3.group(D.trend,d=>d.st);
+  const allLife=C.map(c=>c.life); const best=C.reduce((a,b)=>a.life>b.life?a:b), worst=C.reduce((a,b)=>a.life<b.life?a:b);
+  document.getElementById('kpis').innerHTML=[[D.meta.counties.toLocaleString(),'counties'],[fmt1(best.life),`longest: ${best.name}, ${best.st}`],[fmt1(worst.life),`shortest: ${worst.name}, ${worst.st}`],[fmt1(best.life-worst.life)+' yrs','spread']]
+    .map(([v,l])=>`<div class="kpi"><b>${v}</b><span>${l}</span></div>`).join('');
+  const lifeColor=d3.scaleSequential(d3.interpolateRgbBasis(['#163b47','#22a3b3','#9cf0f7'])).domain(d3.extent(S,s=>s.life_med));
+
+  // ---------- TILES ----------
+  const T=60, tsvg=d3.select('#tiles'); const yr=d3.extent(D.trend,d=>d.year), yv=d3.extent(D.trend,d=>d.ypll);
+  const tx=d3.scaleLinear().domain(yr).range([6,T-6]), ty=d3.scaleLinear().domain(yv).range([T-7,24]);
+  const line=d3.line().x(d=>tx(d.year)).y(d=>ty(d.ypll)).curve(d3.curveMonotoneX);
+  const tiles=tsvg.append('g').selectAll('g').data(S.filter(s=>TILE[s.st])).join('g').attr('class','tile').attr('transform',s=>`translate(${TILE[s.st][0]*(T+3)+8},${TILE[s.st][1]*(T+3)+8})`);
+  tiles.append('rect').attr('width',T).attr('height',T).attr('rx',6).attr('fill',s=>lifeColor(s.life_med)).attr('stroke','#121a1f').attr('stroke-width',2);
+  tiles.append('text').attr('x',7).attr('y',16).attr('font-size',12).attr('font-weight',700).attr('fill',s=>s.life_med>78.5?'#0b1114':'#e9f1f4').text(s=>s.st);
+  tiles.append('text').attr('x',T-6).attr('y',16).attr('text-anchor','end').attr('font-size',9.5).attr('fill',s=>s.life_med>78.5?'#0b1114':'#cfe3e9').text(s=>fmt1(s.life_med));
+  tiles.append('path').attr('d',s=>line(trend.get(s.st)||[])).attr('fill','none').attr('stroke',s=>s.life_med>78.5?'#0b1114':'#e9f1f4').attr('stroke-width',2.2).attr('opacity',1);
+  tiles.on('mousemove',(ev,s)=>{const tr=trend.get(s.st)||[];const f=tr[0],l=tr.at(-1);showTip(`<b>${NAMES[s.st]}</b> · ${s.counties} counties<br>median county life expectancy ${fmt1(s.life_med)}<br>YPLL per 100k: ${f?Math.round(f.ypll).toLocaleString()+' ('+f.year+') → '+Math.round(l.ypll).toLocaleString()+' ('+l.year+')':'no trend'}`,ev)}).on('mouseleave',hideTip)
+    .on('click',(ev,s)=>{selected=s.st;update()});
+
+  // ---------- STRIP ----------
+  const SW=620,SH=1040,sm={l:46,r:20,t:26,b:10};
+  const order=S.slice().sort((a,b)=>b.life_med-a.life_med).map(s=>s.st);
+  const sy=d3.scaleBand().domain(order).range([sm.t,SH-sm.b]);
+  const sx=d3.scaleLinear().domain([d3.min(allLife)-.5,d3.max(allLife)+.5]).range([sm.l,SW-sm.r]);
+  const ssvg=d3.select('#strip');
+  ssvg.append('g').attr('transform',`translate(0,${sm.t-8})`).call(d3.axisTop(sx).ticks(8).tickSize(-(SH-sm.t-sm.b+8))).call(g=>{g.selectAll('line').attr('stroke','#2b3b44');g.select('.domain').remove();g.selectAll('text').attr('fill','#9db2bc').attr('font-size',10)});
+  ssvg.append('g').selectAll('text').data(order).join('text').attr('x',sm.l-6).attr('y',st=>sy(st)+sy.bandwidth()/2+3.5).attr('text-anchor','end').attr('font-size',10).attr('fill','#9db2bc').text(st=>st);
+  const dots=ssvg.append('g').selectAll('circle').data(C).join('circle').attr('cx',c=>sx(c.life)).attr('cy',c=>sy(c.st)+sy.bandwidth()/2+(Math.random()-.5)*sy.bandwidth()*.5).attr('r',2.6)
+    .on('mousemove',(ev,c)=>showTip(`<b>${c.name}, ${c.st}</b><br>life expectancy ${fmt1(c.life)}<br>income ${fmtK(c.income)} · pop ${Math.round(c.pop).toLocaleString()}`,ev)).on('mouseleave',hideTip);
+  ssvg.append('g').selectAll('rect').data(S).join('rect').attr('x',s=>sx(s.life_med)-1).attr('y',s=>sy(s.st)+2).attr('width',2).attr('height',sy.bandwidth()-4).attr('fill','#c98d22');
+
+  // ---------- SCATTER ----------
+  const PW=700,PH=460,pm={l:50,r:20,t:16,b:40};
+  const px=d3.scaleLog().domain(d3.extent(C,c=>c.income)).nice().range([pm.l,PW-pm.r]);
+  const py=d3.scaleLinear().domain(d3.extent(C,c=>c.life)).nice().range([PH-pm.b,pm.t]);
+  const pr=d3.scaleSqrt().domain([0,d3.max(C,c=>c.pop)]).range([1.2,22]);
+  const psvg=d3.select('#scatter');
+  psvg.append('g').attr('transform',`translate(0,${PH-pm.b})`).call(d3.axisBottom(px).ticks(6,'$~s').tickSize(-(PH-pm.t-pm.b))).call(g=>{g.selectAll('line').attr('stroke','#2b3b44');g.select('.domain').remove();g.selectAll('text').attr('fill','#9db2bc').attr('font-size',10)});
+  psvg.append('g').attr('transform',`translate(${pm.l},0)`).call(d3.axisLeft(py).ticks(6).tickSize(-(PW-pm.l-pm.r))).call(g=>{g.selectAll('line').attr('stroke','#2b3b44');g.select('.domain').remove();g.selectAll('text').attr('fill','#9db2bc').attr('font-size',10)});
+  psvg.append('text').attr('x',PW-pm.r).attr('y',PH-6).attr('text-anchor','end').attr('fill','#9db2bc').attr('font-size',11).text('median household income (log)');
+  psvg.append('text').attr('x',pm.l+4).attr('y',pm.t+10).attr('fill','#9db2bc').attr('font-size',11).text('life expectancy, years');
+  // log-linear fit
+  const pts=C.filter(c=>c.income>0); const mx=d3.mean(pts,c=>Math.log(c.income)),my=d3.mean(pts,c=>c.life);
+  const b1=d3.sum(pts,c=>(Math.log(c.income)-mx)*(c.life-my))/d3.sum(pts,c=>(Math.log(c.income)-mx)**2), b0=my-b1*mx;
+  psvg.append('path').attr('d',d3.line()(px.domain().map(x=>[px(x),py(b0+b1*Math.log(x))]))).attr('stroke','#c98d22').attr('stroke-dasharray','5 4').attr('fill','none').attr('stroke-width',1.5);
+  const bubbles=psvg.append('g').selectAll('circle').data(C.slice().sort((a,b)=>b.pop-a.pop)).join('circle').attr('cx',c=>px(c.income)).attr('cy',c=>py(c.life)).attr('r',c=>pr(c.pop)).attr('stroke','#121a1f').attr('stroke-width',.6)
+    .on('mousemove',(ev,c)=>showTip(`<b>${c.name}, ${c.st}</b><br>life expectancy ${fmt1(c.life)} · income ${fmtK(c.income)}<br>obesity ${fmtP(c.obesity)} · uninsured ${fmtP(c.uninsured)} · child poverty ${fmtP(c.child_pov)}`,ev)).on('mouseleave',hideTip);
+  const plabels=psvg.append('g').attr('pointer-events','none');
+
+  // ---------- GAP ----------
+  const GW=620,GH=640,gm={l:40,r:20,t:24,b:24};
+  const gorder=S.slice().sort((a,b)=>(b.life_max-b.life_min)-(a.life_max-a.life_min));
+  const gy=d3.scaleBand().domain(gorder.map(s=>s.st)).range([gm.t,GH-gm.b]).padding(.35);
+  const gx=d3.scaleLinear().domain([d3.min(S,s=>s.life_min)-.5,d3.max(S,s=>s.life_max)+.5]).range([gm.l,GW-gm.r]);
+  const gsvg=d3.select('#gap');
+  gsvg.append('g').attr('transform',`translate(0,${gm.t-8})`).call(d3.axisTop(gx).ticks(8).tickSize(-(GH-gm.t-gm.b+8))).call(g=>{g.selectAll('line').attr('stroke','#2b3b44');g.select('.domain').remove();g.selectAll('text').attr('fill','#9db2bc').attr('font-size',10)});
+  gsvg.append('g').selectAll('text').data(gorder).join('text').attr('x',gm.l-6).attr('y',s=>gy(s.st)+gy.bandwidth()/2+3).attr('text-anchor','end').attr('font-size',9.5).attr('fill','#9db2bc').text(s=>s.st);
+  const gbars=gsvg.append('g').selectAll('line').data(gorder).join('line').attr('x1',s=>gx(s.life_min)).attr('x2',s=>gx(s.life_max)).attr('y1',s=>gy(s.st)+gy.bandwidth()/2).attr('y2',s=>gy(s.st)+gy.bandwidth()/2).attr('stroke-width',gy.bandwidth()).attr('stroke-linecap','round')
+    .on('mousemove',(ev,s)=>showTip(`<b>${NAMES[s.st]}</b> · gap ${fmt1(s.life_max-s.life_min)} years<br>${s.worst}: ${fmt1(s.life_min)}<br>${s.best}: ${fmt1(s.life_max)}`,ev)).on('mouseleave',hideTip);
+  const glabels=gsvg.append('g').attr('pointer-events','none');
+
+  function update(){
+    document.getElementById('selLabel').textContent=NAMES[selected]+' selected';
+    tiles.select('rect').attr('stroke',s=>s.st===selected?'#e06c75':'#121a1f').attr('stroke-width',s=>s.st===selected?3:2);
+    dots.attr('fill',c=>c.st===selected?'#e06c75':'#22a3b3').attr('fill-opacity',c=>c.st===selected?.95:.55).attr('r',c=>c.st===selected?3.4:2.6).filter(c=>c.st===selected).raise();
+    bubbles.attr('fill',c=>c.st===selected?'#e06c75':'#22a3b3').attr('fill-opacity',c=>c.st===selected?.9:.22).filter(c=>c.st===selected).raise();
+    const sel=C.filter(c=>c.st===selected).sort((a,b)=>b.pop-a.pop);
+    const lab=sel.filter((c,i)=>i<3||c.life===d3.max(sel,x=>x.life)||c.life===d3.min(sel,x=>x.life));
+    plabels.selectAll('text').data(lab,d=>d.fips).join('text').attr('x',c=>px(c.income)+pr(c.pop)+3).attr('y',c=>py(c.life)+3).attr('font-size',10).attr('fill','#e9f1f4').text(c=>c.name.replace(' County',''));
+    gbars.attr('stroke',s=>s.st===selected?'#e06c75':'#22a3b3').attr('stroke-opacity',s=>s.st===selected?1:.5);
+    const s=byState[selected];
+    glabels.selectAll('text').data([{x:gx(s.life_min)-8,a:'end',t:`${s.worst.replace(' County','')} ${fmt1(s.life_min)}`},{x:gx(s.life_max)+8,a:'start',t:`${s.best.replace(' County','')} ${fmt1(s.life_max)}`}]).join('text')
+      .attr('x',d=>d.x).attr('y',gy(selected)+gy.bandwidth()/2+3).attr('text-anchor',d=>d.a).attr('font-size',10).attr('fill','#e9f1f4').text(d=>d.t);
+    document.getElementById('t-counties').innerHTML='<table><tr><th>County</th><th>Life exp.</th><th>Income</th><th>Obesity</th><th>Uninsured</th><th>Population</th></tr>'+sel.sort((a,b)=>b.life-a.life).map(c=>`<tr><td>${c.name}</td><td>${fmt1(c.life)}</td><td>${fmtK(c.income)}</td><td>${fmtP(c.obesity)}</td><td>${fmtP(c.uninsured)}</td><td>${Math.round(c.pop).toLocaleString()}</td></tr>`).join('')+'</table>';
+  }
+  update();
+});
+</script>
+</body>
+</html>

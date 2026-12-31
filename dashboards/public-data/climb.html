@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vertical America: 100,000 Rock Climbs, Rated by 54,000 Climbers</title>
+<meta name="claude:search" content="Rock climbing dashboard built on OpenBeta's open climbing data: a back-to-back grade pyramid of sport versus trad routes by YDS grade, a tile grid map of the United States colored by each state's sport-to-trad balance, a ridgeline plot of star ratings by grade, a chord diagram of climbers who log routes in more than one state, and a dot plot of the most loved classic routes. Sandstone orange on dark. Inspiration piece for a Tableau Public portfolio with build notes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#1c1510;--panel:#241c15;--panel2:#2c231a;--line:#3f3226;--ink:#f6ebdd;--ink2:#b9a58e;--acc:#df7a2c;--acc2:#f0a05a;--sport:#df7a2c;--trad:#3b9ad6;--boulder:#78a52e;--tr:#c86ab9;--alpine:#b89a1e}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--ink);font-family:Archivo,system-ui,sans-serif;font-size:15px;line-height:1.4}
+h1,h2{font-family:"Archivo Black",Archivo,sans-serif;font-weight:400;margin:0;letter-spacing:-.01em}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.wrap{max-width:1400px;margin:0 auto;padding:22px 20px 60px}
+.hero{display:grid;grid-template-columns:1fr auto;gap:18px;align-items:end;padding:14px 0 16px;border-bottom:1px solid var(--line);position:relative}
+.hero::after{content:"";position:absolute;left:0;bottom:-2px;width:220px;height:3px;background:linear-gradient(90deg,var(--acc),transparent)}
+.kicker{color:var(--acc2);font-size:12px;letter-spacing:.25em;text-transform:uppercase;font-weight:600}
+h1{font-size:40px;line-height:1.04;margin-top:6px;max-width:800px;text-transform:uppercase}.sub{color:var(--ink2);margin-top:10px;max-width:760px}
+.kpis{display:flex;gap:10px;flex-wrap:wrap}
+.kpi{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px 14px;min-width:130px}
+.kpi b{display:block;font-family:"Archivo Black",sans-serif;font-size:24px;color:var(--acc2)}.kpi span{color:var(--ink2);font-size:12px;letter-spacing:.06em;text-transform:uppercase}
+.src{color:var(--ink2);font-size:12px;margin-top:8px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px;min-width:0;margin-top:18px}
+.card h2{font-size:18px}.hint{color:var(--ink2);font-size:13px;margin:4px 0 8px}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}.grid3{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:18px}
+@media(max-width:1000px){.grid2,.grid3{grid-template-columns:1fr}}
+svg{display:block;width:100%;height:auto}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--ink2);margin:6px 0 2px;align-items:center}.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+.ramp{display:inline-block;width:110px;height:10px;border-radius:3px;background:linear-gradient(90deg,#3b9ad6,#5a5048,#df7a2c);vertical-align:-1px;margin:0 6px}
+.tip{position:fixed;pointer-events:none;background:#110d09;border:1px solid var(--acc);border-radius:8px;padding:8px 11px;font-size:13px;color:var(--ink);box-shadow:0 8px 30px rgba(0,0,0,.6);opacity:0;transition:opacity .12s;max-width:300px;z-index:9}
+.tip b{color:var(--acc2)}
+.tablebtn{margin-top:10px;font-size:12px;color:var(--ink2);background:none;border:1px solid var(--line);border-radius:6px;padding:4px 10px;cursor:pointer}
+table{width:100%;border-collapse:collapse;font-size:12px;margin-top:8px}th,td{padding:4px 6px;border-bottom:1px solid var(--line);text-align:left}th{color:var(--ink2)}
+.hidden{display:none}
+</style>
+<div class="wrap">
+<header class="hero">
+  <div>
+    <div class="kicker">OpenBeta climbing data · Example 3 of 4 · Rock climbing</div>
+    <h1>Vertical America</h1>
+    <p class="sub">What 1.9 million star ratings say about where Americans climb, how hard, and which routes they keep coming back for. Sport climbing is orange, traditional climbing is blue, the whole way down the page.</p>
+    <div class="src">Source: OpenBeta user-ratings dataset (CC0), ratings by state extracted from Mountain Project, plus OpenBeta's boulder stars and safety file. Grades are Yosemite Decimal System for routes and V-scale for boulders.</div>
+  </div>
+  <div class="kpis" id="kpis"></div>
+</header>
+
+<section class="grid3">
+  <div class="card">
+    <h2>The Grade Pyramid</h2>
+    <div class="hint">Back-to-back bars: sport routes to the right, trad routes to the left, by YDS grade. The pyramid shows where the routes are, not where the climbers are. Hover for counts.</div>
+    <div class="legend"><span><i style="background:var(--trad)"></i>Trad</span><span><i style="background:var(--sport)"></i>Sport</span></div>
+    <svg id="pyr" viewBox="0 0 700 440"></svg>
+  </div>
+  <div class="card">
+    <h2>Sport State or Trad State?</h2>
+    <div class="hint">Tile grid map colored by the balance of sport versus trad routes; size of the inner square = routes with ratings. States without data are blank. Click a state to highlight it in the chord diagram.</div>
+    <div class="legend"><span>trad country<i class="ramp"></i>sport country</span></div>
+    <svg id="tiles" viewBox="0 0 640 440"></svg>
+  </div>
+</section>
+
+<section class="grid2">
+  <div class="card">
+    <h2>Do Harder Routes Get More Stars?</h2>
+    <div class="hint">Ridgeline: the distribution of average star rating for routes at each grade (5.5 to 5.14+, routes with 5+ votes). Peaks drift right as grades go up: hard routes are better routes, or at least better loved.</div>
+    <svg id="ridge" viewBox="0 0 660 460"></svg>
+  </div>
+  <div class="card">
+    <h2>Where Climbers Cross State Lines</h2>
+    <div class="hint">Chord diagram of the ten biggest climbing states. A ribbon's width is how many climbers have rated routes in both states. Hover a state.</div>
+    <svg id="chord" viewBox="0 0 560 460"></svg>
+  </div>
+</section>
+
+<section class="card">
+  <h2>The Classics</h2>
+  <div class="hint">Routes with 30+ votes, ranked by a Bayesian-weighted star rating so that 40 votes of 4.9 beats 400 votes of 4.6 only when it deserves to. Grade across, rating up, dot size = votes. Hover a dot.</div>
+  <svg id="classics" viewBox="0 0 1340 360"></svg>
+  <button class="tablebtn" data-toggle="t-classics">Table view</button>
+  <div id="t-classics" class="hidden"></div>
+</section>
+
+<style>
+.notes{margin-top:22px;background:var(--panel2);border:1px dashed var(--acc);border-radius:14px;padding:6px 18px 14px}
+.notes summary{cursor:pointer;font-family:"Archivo Black",sans-serif;color:var(--acc2);font-size:15px;padding:10px 0}.notes ol{padding-left:20px}.notes li{margin:7px 0}
+.notes code{background:#110d09;border:1px solid var(--line);border-radius:4px;padding:1px 5px;font-size:12.5px;color:#f7c58f}
+</style>
+<details class="notes">
+  <summary>How to build these in Tableau</summary>
+  <ol>
+    <li><b>Grade pyramid.</b> A population-pyramid: Rows = Grade (sorted 5.5 → 5.14), Columns = <code>IF [Type]='trad' THEN -[Routes] ELSE [Routes] END</code> on one continuous axis, Type on Color. Format the axis with a custom number format <code>#,##0;#,##0</code> so the left side shows positive labels. Center grade labels: a third column with a fixed-width text mark, or hide the row header and float a text sheet.</li>
+    <li><b>Tile map with a diverging fill.</b> Same tile positions file as the health example. Color = <code>SUM([Sport])/(SUM([Sport])+SUM([Trad]))</code> on a diverging ramp centered at 0.5 (blue → neutral gray → orange). The inner square is a second Square mark on a dual axis with Size = routes; synchronize and hide the second axis.</li>
+    <li><b>Ridgeline.</b> One sheet, Grade band on Rows (discrete), <code>Star bin</code> on Columns (continuous), <code>COUNT()</code> normalised per row with a table calc (<code>SUM([N]) / WINDOW_MAX(SUM([N]))</code> along Star bin). Area mark. To make rows overlap, set the row height small and the mark's y-range to exceed it: in Tableau this is faked by fixing the axis range at 0–0.6 so peaks spill into the row above, and ordering rows so the back rows draw first.</li>
+    <li><b>Chord.</b> Same densified-polygon recipe as the tournament chord: a scaffold of points per pair, angles from cumulative shared-climber counts. 10 states × 9 = 45 pairs × 60 points is a 2,700-row scaffold, small enough to pre-compute in SQL and store.</li>
+    <li><b>Classics dot plot.</b> Columns = numeric grade (<code>5.10b → 10.25</code> via a lookup), Rows = Bayesian score <code>(votes*stars + 20*global_mean)/(votes+20)</code>, Size = votes, Color = Type. Label the top 12 with a rank calc. Jitter on grade with <code>RANDOM()</code> on Detail is fine here since grade is categorical in reality.</li>
+    <li><b>Data.</b> The ratings zips are one CSV per state (users, rating, route_id, name, grade, type). A quick Python or Tableau Prep union adds the state from the filename; the <code>type</code> column is a JSON-ish dict, parse it with <code>CONTAINS([type],'sport')</code>.</li>
+  </ol>
+</details>
+</div>
+<div class="tip" id="tip"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script>
+const tip=document.getElementById('tip');
+function showTip(h,ev){tip.innerHTML=h;tip.style.opacity=1;moveTip(ev)}function moveTip(ev){tip.style.left=Math.min(ev.clientX+14,innerWidth-320)+'px';tip.style.top=Math.min(ev.clientY+14,innerHeight-140)+'px'}function hideTip(){tip.style.opacity=0}
+document.querySelectorAll('[data-toggle]').forEach(b=>b.addEventListener('click',()=>document.getElementById(b.dataset.toggle).classList.toggle('hidden')));
+const fmtN=d3.format(','),fmt2=d3.format('.2f');
+const NAMES={AL:'Alabama',AK:'Alaska',AZ:'Arizona',AR:'Arkansas',CA:'California',CO:'Colorado',CT:'Connecticut',DE:'Delaware',DC:'DC',FL:'Florida',GA:'Georgia',HI:'Hawaii',ID:'Idaho',IL:'Illinois',IN:'Indiana',IA:'Iowa',KS:'Kansas',KY:'Kentucky',LA:'Louisiana',ME:'Maine',MD:'Maryland',MA:'Massachusetts',MI:'Michigan',MN:'Minnesota',MS:'Mississippi',MO:'Missouri',MT:'Montana',NE:'Nebraska',NV:'Nevada',NH:'New Hampshire',NJ:'New Jersey',NM:'New Mexico',NY:'New York',NC:'North Carolina',ND:'North Dakota',OH:'Ohio',OK:'Oklahoma',OR:'Oregon',PA:'Pennsylvania',RI:'Rhode Island',SC:'South Carolina',SD:'South Dakota',TN:'Tennessee',TX:'Texas',UT:'Utah',VT:'Vermont',VA:'Virginia',WA:'Washington',WV:'West Virginia',WI:'Wisconsin',WY:'Wyoming'};
+const TILE={AK:[0,0],ME:[10,0],VT:[9,1],NH:[10,1],WA:[1,2],ID:[2,2],MT:[3,2],ND:[4,2],MN:[5,2],WI:[6,2],MI:[7,2],NY:[9,2],MA:[10,2],RI:[11,2],OR:[1,3],NV:[2,3],WY:[3,3],SD:[4,3],IA:[5,3],IL:[6,3],IN:[7,3],OH:[8,3],PA:[9,3],NJ:[10,3],CT:[11,3],CA:[1,4],UT:[2,4],CO:[3,4],NE:[4,4],MO:[5,4],KY:[6,4],WV:[7,4],VA:[8,4],MD:[9,4],DE:[10,4],AZ:[2,5],NM:[3,5],KS:[4,5],AR:[5,5],TN:[6,5],NC:[7,5],SC:[8,5],DC:[9,5],OK:[4,6],LA:[5,6],MS:[6,6],AL:[7,6],GA:[8,6],HI:[0,7],TX:[4,7],FL:[9,7]};
+const TC={sport:'#df7a2c',trad:'#3b9ad6',boulder:'#78a52e',tr:'#c86ab9',alpine:'#b89a1e',other:'#8a7a66'};
+const gradeLabel=g=>{const n=Math.floor(g),f=g-n;return '5.'+n+({0:'a',0.25:'b',0.5:'c',0.75:'d'}[Math.round(f*4)/4]||'')};
+let selected='CO';
+fetch('climb.json').then(r=>r.json()).then(D=>{
+  const S=D.states, byS=Object.fromEntries(S.map(s=>[s.st,s]));
+  document.getElementById('kpis').innerHTML=[[fmtN(D.meta.ratings),'star ratings'],[fmtN(D.meta.routes),'routes'],[fmtN(D.meta.users),'climbers'],[D.meta.states,'states']]
+    .map(([v,l])=>`<div class="kpi"><b>${v}</b><span>${l}</span></div>`).join('');
+
+  // ---------- PYRAMID ----------
+  const grades=d3.range(5,16); const py={};D.pyramid.forEach(r=>{(py[r.yds_i]??={})[r.type1]=r.routes});
+  const PW=700,PH=440,pm={l:20,r:20,t:30,b:10},mid=PW/2,lab=58;
+  const px=d3.scaleLinear().domain([0,d3.max(D.pyramid,r=>r.routes)]).range([0,mid-lab/2-pm.l-46]);
+  const pyy=d3.scaleBand().domain(grades.slice().reverse()).range([pm.t,PH-pm.b]).padding(.25);
+  const psvg=d3.select('#pyr');
+  psvg.append('text').attr('x',mid-lab/2-6).attr('y',pm.t-10).attr('text-anchor','end').attr('fill','#3b9ad6').attr('font-size',12).attr('font-weight',600).text('← trad routes');
+  psvg.append('text').attr('x',mid+lab/2+6).attr('y',pm.t-10).attr('fill','#df7a2c').attr('font-size',12).attr('font-weight',600).text('sport routes →');
+  const prow=psvg.append('g').selectAll('g').data(grades).join('g').attr('transform',g=>`translate(0,${pyy(g)})`);
+  prow.append('rect').attr('x',g=>mid-lab/2-2-px(py[g]?.trad||0)).attr('width',g=>px(py[g]?.trad||0)).attr('height',pyy.bandwidth()).attr('rx',3).attr('fill','#3b9ad6');
+  prow.append('rect').attr('x',mid+lab/2+2).attr('width',g=>px(py[g]?.sport||0)).attr('height',pyy.bandwidth()).attr('rx',3).attr('fill','#df7a2c');
+  prow.append('text').attr('x',mid).attr('y',pyy.bandwidth()/2+4).attr('text-anchor','middle').attr('font-size',12).attr('font-weight',600).attr('fill','#f6ebdd').text(g=>g>=15?'5.15':'5.'+g);
+  prow.append('text').attr('x',g=>mid-lab/2-8-px(py[g]?.trad||0)).attr('y',pyy.bandwidth()/2+4).attr('text-anchor','end').attr('font-size',10).attr('fill','#b9a58e').text(g=>fmtN(py[g]?.trad||0));
+  prow.append('text').attr('x',g=>mid+lab/2+8+px(py[g]?.sport||0)).attr('y',pyy.bandwidth()/2+4).attr('font-size',10).attr('fill','#b9a58e').text(g=>fmtN(py[g]?.sport||0));
+  prow.on('mousemove',(ev,g)=>showTip(`<b>5.${g}</b><br>${fmtN(py[g]?.sport||0)} sport · ${fmtN(py[g]?.trad||0)} trad`,ev)).on('mouseleave',hideTip);
+
+  // ---------- TILES ----------
+  const T=50,tsvg=d3.select('#tiles');
+  const div=d3.scaleDiverging(t=>d3.interpolateRgbBasis(['#3b9ad6','#5a5048','#df7a2c'])(t)).domain([0,.5,1]);
+  const tsz=d3.scaleSqrt().domain([0,d3.max(S,s=>s.routes)]).range([6,T-8]);
+  const tiles=tsvg.append('g').selectAll('g').data(Object.keys(TILE)).join('g').attr('transform',st=>`translate(${TILE[st][0]*(T+3)+6},${TILE[st][1]*(T+3)+6})`).style('cursor',st=>byS[st]?'pointer':'default');
+  tiles.append('rect').attr('width',T).attr('height',T).attr('rx',5).attr('fill',st=>byS[st]?div(byS[st].sport/(byS[st].sport+byS[st].trad||1)):'#241c15').attr('fill-opacity',st=>byS[st]?.35:1).attr('stroke',st=>byS[st]?'#1c1510':'#2c231a').attr('stroke-width',2);
+  tiles.filter(st=>byS[st]).append('rect').attr('x',st=>T/2-tsz(byS[st].routes)/2).attr('y',st=>T/2-tsz(byS[st].routes)/2).attr('width',st=>tsz(byS[st].routes)).attr('height',st=>tsz(byS[st].routes)).attr('rx',3).attr('fill',st=>div(byS[st].sport/(byS[st].sport+byS[st].trad||1)));
+  tiles.append('text').attr('x',5).attr('y',13).attr('font-size',11).attr('font-weight',700).attr('fill',st=>byS[st]?'#f6ebdd':'#5a5048').text(st=>st);
+  tiles.on('mousemove',(ev,st)=>{const s=byS[st];if(!s)return showTip(`<b>${NAMES[st]}</b><br>no ratings in the dataset`,ev);showTip(`<b>${NAMES[st]}</b> · ${fmtN(s.routes)} routes<br>${fmtN(s.sport)} sport · ${fmtN(s.trad)} trad · ${fmtN(s.boulder)} boulder<br>median grade ${s.median_yds?gradeLabel(s.median_yds):'n/a'} · ${fmtN(s.users)} climbers`,ev)}).on('mouseleave',hideTip)
+    .on('click',(ev,st)=>{if(byS[st]){selected=st;focusChord()}});
+
+  // ---------- RIDGE ----------
+  const bands=d3.range(5,15); const rd={};D.ridge.forEach(r=>{(rd[r.band]??={})[r.sbin]=r.n});
+  const RW=660,RH=460,rm={l:60,r:20,t:30,b:30},step=(RH-rm.t-rm.b)/bands.length;
+  const rx=d3.scaleLinear().domain([1,4]).range([rm.l,RW-rm.r]);
+  const rsvg=d3.select('#ridge');
+  rsvg.append('g').attr('transform',`translate(0,${RH-rm.b+4})`).call(d3.axisBottom(rx).ticks(7).tickSize(0)).call(g=>{g.select('.domain').remove();g.selectAll('text').attr('fill','#b9a58e').attr('font-size',11)});
+  rsvg.append('text').attr('x',RW-rm.r).attr('y',RH-2).attr('text-anchor','end').attr('fill','#b9a58e').attr('font-size',11).text('average stars (0–4)');
+  const rcol=d3.scaleSequential(d3.interpolateRgbBasis(['#7a4a24','#df7a2c','#f7c58f'])).domain([5,14]);
+  bands.slice().reverse().forEach((b,i)=>{const base=rm.t+(bands.indexOf(b)+1)*step; const pts=d3.range(1,4.01,.25).map(x=>({x,y:(rd[b]?.[x]||0)}));const mx=d3.max(pts,p=>p.y)||1;const ry=d3.scaleLinear().domain([0,mx]).range([base,base-step*2.2]);
+    const area=d3.area().x(p=>rx(p.x)).y0(base).y1(p=>ry(p.y)).curve(d3.curveCatmullRom.alpha(.6));
+    const g=rsvg.append('g');
+    g.append('path').attr('d',area(pts)).attr('fill',rcol(b)).attr('fill-opacity',.85).attr('stroke','#1c1510').attr('stroke-width',1.2)
+      .on('mousemove',(ev,d)=>{const tot=d3.sum(pts,p=>p.y);const mean=d3.sum(pts,p=>p.x*p.y)/tot;showTip(`<b>5.${b}${b===14?'+':''}</b><br>${fmtN(tot)} routes with 5+ votes<br>mean rating ${fmt2(mean)}`,ev)}).on('mouseleave',hideTip);
+    g.append('text').attr('x',rm.l-8).attr('y',base-2).attr('text-anchor','end').attr('font-size',11).attr('font-weight',600).attr('fill','#f6ebdd').text('5.'+b+(b===14?'+':''));
+  });
+
+  // ---------- CHORD ----------
+  const top=D.meta.top_states, idx=Object.fromEntries(top.map((s,i)=>[s,i])), n=top.length, M=Array.from({length:n},()=>new Array(n).fill(0));
+  D.chord.forEach(c=>{M[idx[c.a]][idx[c.b]]=c.users;M[idx[c.b]][idx[c.a]]=c.users});
+  const CW=560,CH=460,cR=Math.min(CW,CH)/2,outer=cR-40,inner=outer-14;
+  const csvg=d3.select('#chord').append('g').attr('transform',`translate(${CW/2},${CH/2})`);
+  const ch=d3.chord().padAngle(.04).sortSubgroups(d3.descending)(M);
+  const scol=d3.scaleOrdinal().domain(top).range(['#df7a2c','#3b9ad6','#78a52e','#c86ab9','#b89a1e','#e36b6b','#5fb7a6','#9b7fe8','#d9a066','#8a7a66']);
+  const ribbons=csvg.append('g').attr('fill-opacity',.65).selectAll('path').data(ch).join('path').attr('d',d3.ribbon().radius(inner-2)).attr('fill',d=>scol(top[d.source.index])).attr('stroke','#1c1510').attr('stroke-width',.5)
+    .on('mousemove',(ev,d)=>showTip(`<b>${NAMES[top[d.source.index]]} ↔ ${NAMES[top[d.target.index]]}</b><br>${fmtN(d.source.value)} climbers rated routes in both`,ev)).on('mouseleave',hideTip);
+  const garc=csvg.append('g').selectAll('g').data(ch.groups).join('g');
+  garc.append('path').attr('d',d3.arc().innerRadius(inner).outerRadius(outer)).attr('fill',d=>scol(top[d.index])).attr('stroke','#1c1510');
+  garc.append('text').each(d=>{d.angle=(d.startAngle+d.endAngle)/2}).attr('dy','.35em').attr('font-size',12).attr('font-weight',600).attr('fill','#f6ebdd')
+    .attr('transform',d=>`rotate(${d.angle*180/Math.PI-90}) translate(${outer+6}) ${d.angle>Math.PI?'rotate(180)':''}`).attr('text-anchor',d=>d.angle>Math.PI?'end':null).text(d=>top[d.index]);
+  garc.on('mousemove',(ev,d)=>{const s=byS[top[d.index]];showTip(`<b>${NAMES[s.st]}</b> · ${fmtN(s.users)} climbers<br>${fmtN(d.value)} cross-state climber links`,ev);selected=top[d.index];focusChord()}).on('mouseleave',hideTip);
+  function focusChord(){const i=idx[selected];ribbons.attr('fill-opacity',d=>i==null?.65:(d.source.index===i||d.target.index===i)?.85:.08);
+    tiles.select('rect').attr('stroke',st=>st===selected?'#f6ebdd':byS[st]?'#1c1510':'#2c231a').attr('stroke-width',st=>st===selected?2.5:2)}
+  focusChord();
+
+  // ---------- CLASSICS ----------
+  const cl=D.classics.filter(c=>c.yds!=null); const KW=1340,KH=360,km={l:50,r:20,t:16,b:36};
+  const kx=d3.scaleLinear().domain([d3.min(cl,c=>c.yds)-.4,d3.max(cl,c=>c.yds)+.6]).range([km.l,KW-km.r]);
+  const ky=d3.scaleLinear().domain([d3.min(cl,c=>c.bayes)-.02,d3.max(cl,c=>c.bayes)+.02]).range([KH-km.b,km.t]);
+  const kr=d3.scaleSqrt().domain([0,d3.max(cl,c=>c.votes)]).range([3,16]);
+  const ksvg=d3.select('#classics');
+  const ticks=d3.range(Math.ceil(kx.domain()[0]),Math.floor(kx.domain()[1])+1);
+  ksvg.append('g').attr('transform',`translate(0,${KH-km.b})`).call(d3.axisBottom(kx).tickValues(ticks).tickFormat(t=>'5.'+t).tickSize(-(KH-km.t-km.b))).call(g=>{g.selectAll('line').attr('stroke','#3f3226');g.select('.domain').remove();g.selectAll('text').attr('fill','#b9a58e').attr('font-size',11)});
+  ksvg.append('g').attr('transform',`translate(${km.l},0)`).call(d3.axisLeft(ky).ticks(4).tickSize(0)).call(g=>{g.select('.domain').remove();g.selectAll('text').attr('fill','#b9a58e').attr('font-size',10)});
+  const nodes=cl.map(c=>({...c,x:kx(c.yds),y:ky(c.bayes),r:kr(c.votes)}));
+  d3.forceSimulation(nodes).force('x',d3.forceX(d=>kx(d.yds)).strength(.6)).force('y',d3.forceY(d=>ky(d.bayes)).strength(1)).force('c',d3.forceCollide(d=>d.r+1)).stop().tick(120);
+  ksvg.append('g').selectAll('circle').data(nodes).join('circle').attr('cx',d=>d.x).attr('cy',d=>d.y).attr('r',d=>d.r).attr('fill',d=>TC[d.type1]||TC.other).attr('fill-opacity',.9).attr('stroke','#1c1510')
+    .on('mousemove',(ev,d)=>showTip(`<b>${d.name}</b> · ${d.grade} ${d.type1}<br>${NAMES[d.st]} · ${fmt2(d.stars)} stars from ${fmtN(d.votes)} votes<br>weighted score ${fmt2(d.bayes)}`,ev)).on('mouseleave',hideTip);
+  const topN=nodes.slice().sort((a,b)=>b.bayes-a.bayes).slice(0,8);
+  ksvg.append('g').selectAll('text').data(topN).join('text').attr('x',d=>d.x+d.r+3).attr('y',d=>d.y+3).attr('font-size',10.5).attr('fill','#f6ebdd').attr('pointer-events','none').text(d=>`${d.name} (${d.st})`);
+  document.getElementById('t-classics').innerHTML='<table><tr><th>#</th><th>Route</th><th>State</th><th>Grade</th><th>Type</th><th>Stars</th><th>Votes</th><th>Weighted</th></tr>'+cl.slice().sort((a,b)=>b.bayes-a.bayes).map((c,i)=>`<tr><td>${i+1}</td><td>${c.name}</td><td>${c.st}</td><td>${c.grade}</td><td>${c.type1}</td><td>${fmt2(c.stars)}</td><td>${fmtN(c.votes)}</td><td>${fmt2(c.bayes)}</td></tr>`).join('')+'</table>';
+});
+</script>
+</body>
+</html>

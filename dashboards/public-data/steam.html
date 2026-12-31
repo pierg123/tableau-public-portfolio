@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Steam Flood: 148,000 PC Games, 2006 to 2026</title>
+<meta name="claude:search" content="Video game industry dashboard built on the open Steam Games Dataset. A streamgraph of releases per year by genre, a radial heatmap of release seasonality by month and year, a circle-packed constellation of the most-owned games, a price-versus-rating heat grid, and a long-tail chart of how many games get any reviews at all. Neon violet on near-black. Inspiration piece for a Tableau Public portfolio with build notes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0e0b14;--panel:#161222;--panel2:#1d1830;--line:#2c2544;--ink:#f0ecfa;--ink2:#a79fc4;--acc:#a66ef5;--acc2:#c9a8ff;
+ --s1:#a66ef5;--s2:#1fb886;--s3:#e8782a;--s4:#3d8ee6;--s5:#e05a9c;--s6:#b8960c;--other:#5a5470}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif;font-size:15px;line-height:1.4}
+h1,h2{font-family:"Space Grotesk",sans-serif;font-weight:700;margin:0;letter-spacing:-.01em}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.wrap{max-width:1400px;margin:0 auto;padding:22px 20px 60px}
+.hero{display:grid;grid-template-columns:1fr auto;gap:18px;align-items:end;padding:14px 0 16px;border-bottom:1px solid var(--line);position:relative}
+.hero::after{content:"";position:absolute;left:0;bottom:-2px;width:220px;height:3px;background:linear-gradient(90deg,var(--acc),transparent)}
+.kicker{color:var(--acc2);font-size:12px;letter-spacing:.25em;text-transform:uppercase;font-weight:600}
+h1{font-size:42px;line-height:1.02;margin-top:6px;max-width:780px}.sub{color:var(--ink2);margin-top:10px;max-width:760px}
+.kpis{display:flex;gap:10px;flex-wrap:wrap}
+.kpi{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px 14px;min-width:130px}
+.kpi b{display:block;font-family:"Space Grotesk",sans-serif;font-size:26px;color:var(--acc2)}.kpi span{color:var(--ink2);font-size:12px;letter-spacing:.06em;text-transform:uppercase}
+.src{color:var(--ink2);font-size:12px;margin-top:8px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px;min-width:0;margin-top:18px}
+.card h2{font-size:19px}.hint{color:var(--ink2);font-size:13px;margin:4px 0 8px}
+.grid2{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:18px}.grid3{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
+@media(max-width:1000px){.grid2,.grid3{grid-template-columns:1fr}}
+svg{display:block;width:100%;height:auto}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--ink2);margin:6px 0 2px;align-items:center}.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+.ramp{display:inline-block;width:110px;height:10px;border-radius:3px;background:linear-gradient(90deg,#241c3a,#a66ef5,#f1e6ff);vertical-align:-1px;margin:0 6px}
+.tip{position:fixed;pointer-events:none;background:#09070f;border:1px solid var(--acc);border-radius:8px;padding:8px 11px;font-size:13px;color:var(--ink);box-shadow:0 8px 30px rgba(0,0,0,.6);opacity:0;transition:opacity .12s;max-width:300px;z-index:9}
+.tip b{color:var(--acc2)}
+.tablebtn{margin-top:10px;font-size:12px;color:var(--ink2);background:none;border:1px solid var(--line);border-radius:6px;padding:4px 10px;cursor:pointer}
+table{width:100%;border-collapse:collapse;font-size:12px;margin-top:8px}th,td{padding:4px 6px;border-bottom:1px solid var(--line);text-align:left}th{color:var(--ink2)}
+.hidden{display:none}
+</style>
+<div class="wrap">
+<header class="hero">
+  <div>
+    <div class="kicker">Steam Games Dataset · Example 2 of 4 · Gaming industry</div>
+    <h1>The Steam Flood</h1>
+    <p class="sub">Twenty years of PC game releases on one storefront. The shape of the industry is a flood: more games every year, most of them never reviewed, a few of them owned by hundreds of millions. 2026 includes announced titles and is shown as partial.</p>
+    <div class="src">Source: Steam Games Dataset by Fronkon Games (CC BY 4.0), built from the Steam Web API and SteamSpy owner estimates. Playtests, demos, soundtracks and server tools removed.</div>
+  </div>
+  <div class="kpis" id="kpis"></div>
+</header>
+
+<section class="card">
+  <h2>Releases per Year, by Genre</h2>
+  <div class="hint">Streamgraph, wiggle offset. Width at any year is that year's release count; bands are the first-listed genre. Stops at 2025, the last complete year. Hover a band.</div>
+  <div class="legend" id="leg-stream"></div>
+  <svg id="stream" viewBox="0 0 1340 380"></svg>
+</section>
+
+<section class="grid2">
+  <div class="card">
+    <h2>The Constellation of Hits</h2>
+    <div class="hint">Circle packing of the 120 most-owned games. Area = estimated owners, color = genre, brighter ring = better reviewed. Hover a circle.</div>
+    <svg id="pack" viewBox="0 0 760 620"></svg>
+  </div>
+  <div class="card">
+    <h2>When Games Ship</h2>
+    <div class="hint">Radial heatmap: each ring is a year (2014 inside, 2025 outside), each wedge a month. Shade = share of that year's releases. January is the quietest month in most years; October is the busiest.</div>
+    <div class="legend"><span>quiet month<i class="ramp"></i>busy month</span></div>
+    <svg id="radial" viewBox="0 0 560 560"></svg>
+  </div>
+</section>
+
+<section class="grid3">
+  <div class="card">
+    <h2>Price vs Reception</h2>
+    <div class="hint">Heat grid of games with 50+ reviews: price band across, share of positive reviews down. Number = games; the ring in each cell scales with median playtime.</div>
+    <div class="legend"><span>fewer games<i class="ramp"></i>more games</span></div>
+    <svg id="heat" viewBox="0 0 660 400"></svg>
+  </div>
+  <div class="card">
+    <h2>The Long Tail</h2>
+    <div class="hint">Share of each year's releases by how many reviews they ever collected. The bottom band, games with zero reviews, has grown every year since 2018.</div>
+    <div class="legend" id="leg-tail"></div>
+    <svg id="tail" viewBox="0 0 660 400"></svg>
+    <button class="tablebtn" data-toggle="t-tail">Table view</button>
+    <div id="t-tail" class="hidden"></div>
+  </div>
+</section>
+
+<style>
+.notes{margin-top:22px;background:var(--panel2);border:1px dashed var(--acc);border-radius:14px;padding:6px 18px 14px}
+.notes summary{cursor:pointer;font-family:"Space Grotesk",sans-serif;color:var(--acc2);font-size:16px;padding:10px 0}.notes ol{padding-left:20px}.notes li{margin:7px 0}
+.notes code{background:#09070f;border:1px solid var(--line);border-radius:4px;padding:1px 5px;font-size:12.5px;color:#d9c6ff}
+</style>
+<details class="notes">
+  <summary>How to build these in Tableau</summary>
+  <ol>
+    <li><b>Streamgraph.</b> Columns: Year (continuous). Rows: <code>SUM([Games])</code>. Area mark, Genre on Color, stacked. For the symmetric "wiggle" shape add a second row calc: <code>Offset = -WINDOW_SUM(SUM([Games]))/2</code> computed per year across genres, and plot <code>RUNNING_SUM(SUM([Games])) + Offset</code> as the top edge with a Gantt-style area, or simply center the stack with the Baseline option in a Sankey extension. The honest alternative that Tableau does natively: a stacked area with the axis hidden and a smooth interpolation off (steps look worse here, keep linear).</li>
+    <li><b>Circle packing.</b> Tableau's Packed Bubbles mark type does exactly this: Size = Owners, Color = Genre, Label = Name shown only for the largest (a label calc that returns the name when <code>RANK(SUM([Owners]))<=15</code>). For the "review ring", add a second packed-bubble layer with a hollow circle shape sized slightly larger and opacity tied to review score, or use a custom shape ring (see assets/shapes).</li>
+    <li><b>Radial heatmap.</b> A polar transform on a densified grid: for Year y (ring index r) and Month m, draw a polygon wedge with inner radius r, outer r+1, angles (m-1)/12 and m/12 of 2π, 12 points per edge. Color = share of year. Month labels around the rim are a separate text sheet at radius r_max+1. Fix both axes to -1.1..1.1 and square the sheet.</li>
+    <li><b>Price vs reception heat grid.</b> Rows: Rating bucket (bins on positive ratio), Columns: Price band (bins on price), Square mark, Color = <code>COUNT([Games])</code> with the violet ramp, Label = count. The playtime ring is a dual-axis Circle mark with a hollow custom shape, Size = <code>MEDIAN([Playtime])</code>.</li>
+    <li><b>Long tail.</b> 100% stacked area: Rows = <code>SUM([Games])</code> with Quick Table Calc → Percent of Total computed per Year; Review band on Color using an ordinal (single hue, light to dark) ramp since the bands are ordered.</li>
+    <li><b>Data.</b> The source CSV is 550 MB with full descriptions and screenshot URLs. Keep only the 16 columns the charts use before loading (Tableau Prep or the <code>prep_steam.py</code> in the repo) so the extract stays small.</li>
+  </ol>
+</details>
+</div>
+<div class="tip" id="tip"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script>
+const tip=document.getElementById('tip');
+function showTip(h,ev){tip.innerHTML=h;tip.style.opacity=1;moveTip(ev)}function moveTip(ev){tip.style.left=Math.min(ev.clientX+14,innerWidth-320)+'px';tip.style.top=Math.min(ev.clientY+14,innerHeight-140)+'px'}function hideTip(){tip.style.opacity=0}
+document.querySelectorAll('[data-toggle]').forEach(b=>b.addEventListener('click',()=>document.getElementById(b.dataset.toggle).classList.toggle('hidden')));
+const fmtP=d3.format('.0%'),fmtS=d3.format('.2s'),fmtN=d3.format(',');
+const VIOLET=d3.interpolateRgbBasis(['#241c3a','#a66ef5','#f1e6ff']);
+fetch('steam.json').then(r=>r.json()).then(D=>{
+  const M=D.meta;
+  document.getElementById('kpis').innerHTML=[[fmtN(M.games),'games listed 2006–2026'],[fmtP(M.no_reviews_share),'never reviewed'],[fmtP(M.free_share),'free to play'],[fmtS(M.total_owners).replace('G','B'),'estimated owner-copies']]
+    .map(([v,l])=>`<div class="kpi"><b>${v}</b><span>${l}</span></div>`).join('');
+  const GEN=['Action','Indie','Casual','Adventure','Simulation','Other'];
+  const GC={Action:'#a66ef5',Indie:'#1fb886',Casual:'#e8782a',Adventure:'#3d8ee6',Simulation:'#e05a9c',Other:'#5a5470'};
+  const g6=g=>GEN.includes(g)?g:'Other';
+  document.getElementById('leg-stream').innerHTML=GEN.map(g=>`<span><i style="background:${GC[g]}"></i>${g}</span>`).join('');
+
+  // ---------- STREAM ----------
+  const years=d3.range(2006,2026);
+  const byY={};D.stream.forEach(r=>{(byY[r.year]??={})[g6(r.g8)]=(byY[r.year]?.[g6(r.g8)]||0)+r.n});
+  const rows=years.map(y=>({year:y,...Object.fromEntries(GEN.map(g=>[g,byY[y]?.[g]||0]))}));
+  const SW=1340,SH=380,sm={l:40,r:40,t:20,b:30};
+  const series=d3.stack().keys(GEN).offset(d3.stackOffsetWiggle).order(d3.stackOrderInsideOut)(rows);
+  const sx=d3.scaleLinear().domain([2006,2025]).range([sm.l,SW-sm.r]);
+  const sy=d3.scaleLinear().domain([d3.min(series,s=>d3.min(s,d=>d[0])),d3.max(series,s=>d3.max(s,d=>d[1]))]).range([SH-sm.b,sm.t]);
+  const area=d3.area().x(d=>sx(d.data.year)).y0(d=>sy(d[0])).y1(d=>sy(d[1])).curve(d3.curveCatmullRom.alpha(.5));
+  const ssvg=d3.select('#stream');
+  ssvg.append('g').attr('transform',`translate(0,${SH-sm.b+6})`).call(d3.axisBottom(sx).ticks(20,'d').tickSize(0)).call(g=>{g.select('.domain').remove();g.selectAll('text').attr('fill','#a79fc4').attr('font-size',11)});
+  const bands=ssvg.append('g').selectAll('path').data(series).join('path').attr('d',area).attr('fill',s=>GC[s.key]).attr('fill-opacity',.92).attr('stroke','#0e0b14').attr('stroke-width',1)
+    .on('mousemove',function(ev,s){const yr=Math.round(sx.invert(ev.offsetX*(SW/ev.currentTarget.ownerSVGElement.clientWidth)));const row=rows.find(r=>r.year===yr)||rows[0];const tot=d3.sum(GEN,g=>row[g]);
+      bands.attr('fill-opacity',b=>b.key===s.key?1:.35);showTip(`<b>${s.key}</b> · ${row.year}${row.year===2026?' (partial)':''}<br>${fmtN(row[s.key])} releases · ${fmtP(row[s.key]/tot)} of ${fmtN(tot)}`,ev)})
+    .on('mouseleave',()=>{bands.attr('fill-opacity',.92);hideTip()});
+  // direct labels at the right end
+  ssvg.append('g').selectAll('text').data(series).join('text').attr('x',sx(2025)-4).attr('y',s=>{const d=s.find(d=>d.data.year===2025);return sy((d[0]+d[1])/2)+4}).attr('text-anchor','end').attr('font-size',11).attr('font-weight',600).attr('fill','#f0ecfa').attr('pointer-events','none').text(s=>{const d=s.find(d=>d.data.year===2025);return (d[1]-d[0])>sy.invert(0)*0?s.key:''}).attr('opacity',s=>{const d=s.find(d=>d.data.year===2025);return Math.abs(sy(d[0])-sy(d[1]))>14?1:0});
+
+  // ---------- PACK ----------
+  const PW=760,PH=620;
+  const root=d3.pack().size([PW-10,PH-10]).padding(3)(d3.hierarchy({children:D.hits}).sum(d=>d.owners));
+  const psvg=d3.select('#pack').append('g').attr('transform','translate(5,5)');
+  const node=psvg.selectAll('g').data(root.leaves()).join('g').attr('transform',d=>`translate(${d.x},${d.y})`);
+  node.append('circle').attr('r',d=>d.r).attr('fill',d=>GC[g6(d.data.g8)]).attr('fill-opacity',.85).attr('stroke','#f0ecfa').attr('stroke-opacity',d=>d.data.pos_ratio?Math.max(0,(d.data.pos_ratio-.6)/.4):0).attr('stroke-width',d=>Math.min(4,d.r/8));
+  node.filter(d=>d.r>22).append('text').attr('text-anchor','middle').attr('font-size',d=>Math.min(13,d.r/3.2)).attr('font-weight',600).attr('fill','#0e0b14').attr('pointer-events','none')
+    .selectAll('tspan').data(d=>{const w=d.data.name.replace(/[™®]/g,'').split(' ');const lines=[];let cur='';w.forEach(x=>{if((cur+' '+x).trim().length>Math.max(6,d.r/3.5)){lines.push(cur.trim());cur=x}else cur+=' '+x});lines.push(cur.trim());return lines.slice(0,3).map((l,i,a)=>({l,i,n:a.length}))}).join('tspan').attr('x',0).attr('dy',(d,i)=>i===0?`${-(d.n-1)*.55}em`:'1.1em').text(d=>d.l);
+  node.on('mousemove',(ev,d)=>showTip(`<b>${d.data.name}</b> (${d.data.year}) · ${d.data.genre1}<br>${fmtS(d.data.owners)} est. owners · ${d.data.pos_ratio?fmtP(d.data.pos_ratio)+' positive':'no reviews'} (${fmtS(d.data.reviews)})<br>${d.data.price?'$'+d.data.price:'free'} · ${d.data.publisher||''}`,ev)).on('mouseleave',hideTip);
+
+  // ---------- RADIAL ----------
+  const RW=560,cx=RW/2,cy=RW/2; const ryears=d3.range(2014,2026); const r0=48, rw=(RW/2-30-r0)/ryears.length;
+  const sea={};D.season.forEach(r=>{(sea[r.year]??={})[r.month]=r.n});
+  const share=ryears.flatMap(y=>{const tot=d3.sum(d3.range(1,13),m=>sea[y]?.[m]||0);return d3.range(1,13).map(m=>({y,m,n:sea[y]?.[m]||0,s:(sea[y]?.[m]||0)/tot}))});
+  const rc=d3.scaleSequential(VIOLET).domain([0.03,d3.max(share,d=>d.s)]);
+  const rsvg=d3.select('#radial').append('g').attr('transform',`translate(${cx},${cy})`);
+  const arc=d3.arc().innerRadius(d=>r0+(d.y-2014)*rw+1).outerRadius(d=>r0+(d.y-2014+1)*rw-1).startAngle(d=>(d.m-1)/12*2*Math.PI).endAngle(d=>d.m/12*2*Math.PI).padAngle(.012).cornerRadius(2);
+  rsvg.selectAll('path').data(share).join('path').attr('d',arc).attr('fill',d=>rc(d.s))
+    .on('mousemove',(ev,d)=>showTip(`<b>${d3.timeFormat('%B')(new Date(2000,d.m-1,1))} ${d.y}</b><br>${fmtN(d.n)} releases · ${fmtP(d.s)} of the year`,ev)).on('mouseleave',hideTip);
+  const MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  rsvg.selectAll('text.m').data(MON).join('text').attr('class','m').attr('x',(d,i)=>(RW/2-16)*Math.sin((i+.5)/12*2*Math.PI)).attr('y',(d,i)=>-(RW/2-16)*Math.cos((i+.5)/12*2*Math.PI)+4).attr('text-anchor','middle').attr('font-size',11).attr('fill','#a79fc4').text(d=>d);
+  rsvg.selectAll('text.y').data([2014,2019,2025]).join('text').attr('class','y').attr('x',4).attr('y',y=>-(r0+(y-2014+.5)*rw)+3).attr('font-size',9).attr('fill','#f0ecfa').attr('opacity',.8).text(y=>y);
+  rsvg.append('text').attr('text-anchor','middle').attr('font-family','Space Grotesk').attr('font-size',13).attr('fill','#c9a8ff').attr('y',-2).text('2014');
+  rsvg.append('text').attr('text-anchor','middle').attr('font-size',10).attr('fill','#a79fc4').attr('y',12).text('to 2025');
+
+  // ---------- HEAT ----------
+  const PB=['Free','<$5','$5–10','$10–20','$20–40','$40–60','$60+'],RB=['95%+','90–95','80–90','70–80','60–70','50–60','<50%'];
+  const HW=660,HH=400,hm={l:62,r:10,t:34,b:10};
+  const hx=d3.scaleBand().domain(PB).range([hm.l,HW-hm.r]).padding(.08),hy=d3.scaleBand().domain(RB).range([hm.t,HH-hm.b]).padding(.1);
+  const hc=d3.scaleSequential(VIOLET).domain([0,Math.sqrt(d3.max(D.heat,d=>d.n))]);
+  const hsvg=d3.select('#heat');
+  hsvg.append('g').selectAll('text').data(PB).join('text').attr('x',p=>hx(p)+hx.bandwidth()/2).attr('y',hm.t-10).attr('text-anchor','middle').attr('font-size',11).attr('fill','#a79fc4').text(p=>p);
+  hsvg.append('g').selectAll('text').data(RB).join('text').attr('x',hm.l-8).attr('y',r=>hy(r)+hy.bandwidth()/2+4).attr('text-anchor','end').attr('font-size',11).attr('fill','#a79fc4').text(r=>r);
+  const pr=d3.scaleSqrt().domain([0,d3.max(D.heat,d=>d.play||0)]).range([0,hy.bandwidth()/2-4]);
+  const cell=hsvg.append('g').selectAll('g').data(D.heat.filter(d=>PB.includes(d.price_band)&&RB.includes(d.rating_bucket))).join('g');
+  cell.append('rect').attr('x',d=>hx(d.price_band)).attr('y',d=>hy(d.rating_bucket)).attr('width',hx.bandwidth()).attr('height',hy.bandwidth()).attr('rx',5).attr('fill',d=>hc(Math.sqrt(d.n)));
+  cell.append('circle').attr('cx',d=>hx(d.price_band)+hx.bandwidth()/2).attr('cy',d=>hy(d.rating_bucket)+hy.bandwidth()/2).attr('r',d=>pr(d.play||0)).attr('fill','none').attr('stroke',d=>Math.sqrt(d.n)>hc.domain()[1]*.55?'#0e0b14':'#f0ecfa').attr('stroke-opacity',.5).attr('stroke-width',1.5);
+  cell.append('text').attr('x',d=>hx(d.price_band)+hx.bandwidth()/2).attr('y',d=>hy(d.rating_bucket)+hy.bandwidth()/2+4).attr('text-anchor','middle').attr('font-size',11).attr('font-weight',600).attr('fill',d=>Math.sqrt(d.n)>hc.domain()[1]*.55?'#0e0b14':'#f0ecfa').text(d=>fmtN(d.n));
+  cell.on('mousemove',(ev,d)=>showTip(`<b>${d.price_band} · ${d.rating_bucket} positive</b><br>${fmtN(d.n)} games · median playtime ${Math.round((d.play||0)/60)} h<br>${fmtS(d.owners)} est. owners in this cell`,ev)).on('mouseleave',hideTip);
+
+  // ---------- TAIL ----------
+  const TB=['0','1–9','10–99','100–999','1k–10k','10k+'];
+  const TC=['#2a2340','#453a68','#67529a','#8b6fc9','#b093ee','#d9c6ff'];
+  document.getElementById('leg-tail').innerHTML=TB.map((b,i)=>`<span><i style="background:${TC[i]}"></i>${b} reviews</span>`).join('');
+  const tyrs=d3.range(2010,2026);
+  const tby={};D.tail.forEach(r=>{(tby[r.year]??={})[r.review_band]=r.n});
+  const trows=tyrs.map(y=>{const tot=d3.sum(TB,b=>tby[y]?.[b]||0);return {year:y,tot,...Object.fromEntries(TB.map(b=>[b,(tby[y]?.[b]||0)/tot]))}});
+  const TW=660,TH=400,tm={l:40,r:60,t:16,b:30};
+  const tx=d3.scaleLinear().domain([2010,2025]).range([tm.l,TW-tm.r]),ty=d3.scaleLinear().domain([0,1]).range([TH-tm.b,tm.t]);
+  const tser=d3.stack().keys(TB)(trows);
+  const tsvg=d3.select('#tail');
+  tsvg.append('g').attr('transform',`translate(0,${TH-tm.b})`).call(d3.axisBottom(tx).ticks(8,'d').tickSize(0)).call(g=>{g.select('.domain').remove();g.selectAll('text').attr('fill','#a79fc4').attr('font-size',11)});
+  tsvg.append('g').attr('transform',`translate(${tm.l},0)`).call(d3.axisLeft(ty).ticks(5,'.0%').tickSize(0)).call(g=>{g.select('.domain').remove();g.selectAll('text').attr('fill','#a79fc4').attr('font-size',10)});
+  tsvg.append('g').selectAll('path').data(tser).join('path').attr('d',d3.area().x(d=>tx(d.data.year)).y0(d=>ty(d[0])).y1(d=>ty(d[1])).curve(d3.curveMonotoneX)).attr('fill',(s,i)=>TC[i]).attr('stroke','#0e0b14').attr('stroke-width',1)
+    .on('mousemove',(ev,s)=>{const yr=Math.round(tx.invert(ev.offsetX*(TW/ev.currentTarget.ownerSVGElement.clientWidth)));const row=trows.find(r=>r.year===yr)||trows.at(-1);showTip(`<b>${s.key} reviews</b> · ${row.year}<br>${fmtP(row[s.key])} of ${fmtN(row.tot)} releases`,ev)}).on('mouseleave',hideTip);
+  tsvg.append('g').selectAll('text').data(tser).join('text').attr('x',tx(2025)+6).attr('y',s=>{const d=s.at(-1);return ty((d[0]+d[1])/2)+4}).attr('font-size',10.5).attr('fill','#f0ecfa').text(s=>{const d=s.at(-1);return (d[1]-d[0])>.04?s.key:''});
+  document.getElementById('t-tail').innerHTML='<table><tr><th>Year</th><th>Games</th>'+TB.map(b=>`<th>${b}</th>`).join('')+'</tr>'+trows.map(r=>`<tr><td>${r.year}</td><td>${fmtN(r.tot)}</td>${TB.map(b=>`<td>${fmtP(r[b])}</td>`).join('')}</tr>`).join('')+'</table>';
+});
+</script>
+</body>
+</html>

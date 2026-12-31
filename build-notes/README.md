@@ -1,6 +1,33 @@
-# Build notes: recreating the four examples in Tableau
+# Build notes: recreating the examples in Tableau
 
-Each dashboard carries its own "How to build these in Tableau" panel. This file holds the shared pieces: the design system, the data model, and the recipes that several of the charts reuse.
+Each dashboard carries its own "How to build these in Tableau" panel. This file holds the shared pieces: the design systems, the data models, and the recipes that several of the charts reuse.
+
+## Design systems for the public-data set
+
+Each of the four has its own theme so they read as separate portfolio pieces. All four were checked with the palette validator on their own dark surface.
+
+| Dashboard | Surface | Panel | Accent | Categorical / ramp |
+|---|---|---|---|---|
+| The County Line (health) | `#121a1f` | `#182329` | teal `#22a3b3`, highlight coral `#e06c75`, median tick gold `#c98d22` | sequential `#163b47 → #22a3b3 → #9cf0f7` |
+| The Steam Flood (gaming) | `#0e0b14` | `#161222` | violet `#a66ef5` | genres: `#a66ef5 #1fb886 #e8782a #3d8ee6 #e05a9c`, Other `#5a5470`; ramp `#241c3a → #a66ef5 → #f1e6ff` |
+| Vertical America (climbing) | `#1c1510` | `#241c15` | orange `#df7a2c` | sport `#df7a2c`, trad `#3b9ad6`, boulder `#78a52e`, top-rope `#c86ab9`, alpine `#b89a1e`; diverging blue → `#5a5048` → orange |
+| The Long Game (economics) | `#0f1626` | `#15202f` | gold `#c98d22` | continents: Africa `#c98d22`, Americas `#4f9ee8`, Asia `#e25d5a`, Europe `#9b7fe8`, Oceania `#1fae8f`; growth stripes `#4f9ee8 → #2a3b52 → #e25d5a` clamped at ±25% |
+
+Fonts used on the pages (swap for Tableau-safe ones unless the title is an image): Fraunces, Space Grotesk, Archivo Black, Playfair Display for titles; Source Sans 3, Inter, Archivo, IBM Plex Sans for body.
+
+## Shared recipes for the public-data set
+
+- **Tile grid map**: `assets/state_tile_positions.csv` (State, Col, Row). Col on Columns, Row on Rows (both discrete, Row sorted descending), Square mark. Blank the headers. The same file drives both the health and climbing tile maps.
+- **Sparkline inside a tile**: a second sheet with the same Col/Row headers and Year/Value inside each cell, Line mark, independent axis ranges, floated over the squares with a transparent background. Or one sheet: Square as a Gantt behind the line on a dual axis.
+- **Bar chart race / Gapminder**: Year on the Pages shelf, Format → Animations on, show the page control with autoplay. `RANK_UNIQUE` on Rows for the race.
+- **Growth stripes**: Square mark, Year on Columns, Country on Rows, diverging color on a `LOOKUP`-based growth calc with the ends clamped at ±25%.
+- **Streamgraph**: a 100% stacked area is the native equivalent; the symmetric "wiggle" needs a centered-baseline calc (see the gaming example's note).
+- **Chord / sankey / radial**: densified polygons from a scaffold table; see the tournament set below for the full recipe.
+
+---
+
+## Earlier set: Decimation Cup 3 (tournament workbook)
+
 
 ## Design system
 
