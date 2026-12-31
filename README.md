@@ -1,47 +1,48 @@
 # Tableau Public portfolio
 
-Source material for demo dashboards on Tableau Public: public datasets, prep scripts, four interactive inspiration pieces built on a real Age of Empires II tournament workbook, and notes on rebuilding each chart in Tableau.
+Source material for demo dashboards on Tableau Public: four interactive inspiration pieces on public data (health, gaming industry, rock climbing, economics), the prep scripts that shape each dataset, image assets for Tableau, and notes on rebuilding every chart in Tableau.
+
+## The four examples
+
+| | Dashboard | Data | Techniques |
+|---|---|---|---|
+| ![](assets/previews/public-data/health_thumb.png) | **The County Line** `dashboards/public-data/health.html` | County Health Rankings 2025, 3,068 counties | Tile grid map with a sparkline in every state tile, strip plot of every county by state, log-income bubble scatter, within-state range bars, click-to-select state |
+| ![](assets/previews/public-data/steam_thumb.png) | **The Steam Flood** `dashboards/public-data/steam.html` | Steam Games Dataset, 148k games 2006–2026 | Streamgraph of releases by genre, circle-packed constellation of the 120 most-owned games, radial month × year heatmap, price × rating heat grid with playtime rings, long-tail 100% area |
+| ![](assets/previews/public-data/climb_thumb.png) | **Vertical America** `dashboards/public-data/climb.html` | OpenBeta ratings, 1.9M ratings on 100k routes | Back-to-back grade pyramid, diverging tile map (sport vs trad), ridgeline of stars by grade, chord diagram of climbers crossing state lines, Bayesian-weighted classics dot plot |
+| ![](assets/previews/public-data/econ_thumb.png) | **The Long Game** `dashboards/public-data/econ.html` | World Bank GDP + population 1960–2025, 212 economies | Animated bar chart race with play/scrub, growth stripes heat strip, continent-share streamgraph, China ÷ US ratio, Gapminder bubbles with a year slider |
+
+Every dashboard ends with a "How to build these in Tableau" panel: calculated fields, scaffold joins, table calcs and the Pages-shelf tricks for the animated ones.
 
 ## Layout
 
 ```
-dashboards/      four self-contained HTML dashboards (D3) + dc3.json they read
-  01-head-to-head-chord.html    chord diagram, sunburst, rivalry ladder
-  02-civ-meta.html              tier list, beeswarm, bump chart, butterfly
-  03-player-journey.html        sankey, barcode streak timeline, radar, small multiples
-  04-maps-and-nations.html      hex cartogram, dumbbells, segmented bars, heat grid
-data/decimation-cup-3/   CSV export of every table in the Decimation Cup 3 .twbx extract
-prep/                    export_hyper.py (twbx -> csv), build_data.py (csv -> dc3.json)
-assets/                  Tableau custom shapes, dashboard background, hex positions, previews
-build-notes/             design tokens, Tableau preference palette, shared recipes
-DATASETS.md              catalog of public datasets, health to video games
+dashboards/public-data/      the four examples + the JSON each one reads
+dashboards/decimation-cup-3/ earlier set built on a community tournament workbook (chord, sankey, hex map...)
+prep/                        fetch_public.sh (downloads the big sources), prep_*.py (source -> JSON), export_hyper.py (twbx -> csv)
+data/public/                 small sources committed (GDP, population, country codes) + README with links and licenses for the rest
+assets/backgrounds/          growth stripes poster, US tile map template, dark dashboard background
+assets/shapes/               Tableau custom shapes: genre icons, climbing type icons, hexagon, win-rate rings
+assets/state_tile_positions.csv, assets/hex_positions.csv   lookup tables for tile and hex maps
+build-notes/                 design tokens, Tableau preference palette, shared recipes
+DATASETS.md                  catalog of more public datasets, health to video games
 ```
 
-## The four examples
-
-| | Dashboard | Techniques |
-|---|---|---|
-| ![](assets/previews/01-head-to-head-chord_thumb.png) | **Head to Head** | Directed chord diagram, zoomable sunburst, stacked rivalry ladder |
-| ![](assets/previews/02-civ-meta_thumb.png) | **The Civ Meta** | Tier list with win-rate rings, force-laid beeswarm, bump chart across stages, butterfly with pick share, one slider driving every chart |
-| ![](assets/previews/03-player-journey_thumb.png) | **The Road to the Final** | Sankey, barcode timeline with streak-scaled bars, radar on click, small multiples of form |
-| ![](assets/previews/04-maps-and-nations_thumb.png) | **Maps and Nations** | Hex tile cartogram, dumbbell, Marimekko-style segmented bars, civ x map heat grid |
-
-Open any file in `dashboards/` through a local web server (they fetch `dc3.json`):
+Open any dashboard through a local web server (they fetch their JSON):
 
 ```
-cd dashboards && python3 -m http.server 8000
+cd dashboards/public-data && python3 -m http.server 8000
 ```
 
 ## Rebuilding the data
 
 ```
-pip install tableauhyperapi pandas
-python3 prep/export_hyper.py "Decimation Cup 3 Statistics.twbx" data/decimation-cup-3
-python3 prep/build_data.py
+pip install pandas matplotlib
+./prep/fetch_public.sh        # about 630 MB of downloads, then writes the four JSON files
 ```
 
-## Data caveats
+## Data notes
 
-`players.csv` in this repo keeps Player, Country, Legion and ELO only; Discord handles from the original sheet are left out on purpose, and the original .twbx is not committed.
-
-Player names are spelled several ways across the source sheets (fixed by an alias map in `prep/build_data.py`); 61 games have no civ recorded and 57 no map; `maps.csv` and `matches.csv` disagree on Copenhagen (9 vs 34). See `build-notes/README.md`.
+- Health: life expectancy is NCHS 2020–2022; the premature-death trend in the tiles comes from the CHR trends file, where this measure's value sits in the CI columns (used as their midpoint). Two expected columns (air pollution, rural) are absent from the 2025 analytic file.
+- Steam: playtests, demos, soundtracks and server tools are removed; 2026 includes announced titles and is treated as partial. Owner counts are SteamSpy range midpoints.
+- Climbing: the ratings dump covers 41 states; boulders are mostly in a separate file, so the route pyramid is sport and trad only. User IDs are hashed, which is what makes the cross-state chord possible.
+- Economics: current US dollars, not inflation-adjusted. Aggregates (regions, income groups) are dropped by requiring a region from the country-codes lookup.
