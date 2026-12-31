@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Decimation Cup 3: Head to Head</title>
+<meta name="claude:search" content="Tournament dashboard for an Age of Empires 2 community cup. A circular chord diagram shows which player beat which, a sunburst breaks groups into players and the civilizations they picked, and a rivalry ladder lists the longest series. Dark parchment and gold styling. Inspiration piece for a Tableau Public portfolio, with build notes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#1b1712;--panel:#231d17;--panel2:#2b241c;--line:#3d3328;--ink:#f1e7d2;--ink2:#b7a98c;--gold:#c98d22;--gold2:#e8b84a;
+ --s1:#c98d22;--s2:#3d8ee6;--s3:#e25d5a;--s4:#1fae8f;--s5:#9b7fe8;--s6:#c54f8f;--win:#1fae8f;--loss:#e25d5a}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--ink);font-family:"Source Sans 3",system-ui,sans-serif;font-size:15px;line-height:1.4}
+h1,h2,h3{font-family:Cinzel,serif;font-weight:700;letter-spacing:.03em;margin:0}
+a{color:var(--gold2)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.wrap{max-width:1380px;margin:0 auto;padding:22px 20px 60px}
+.hero{display:grid;grid-template-columns:1fr auto;gap:18px;align-items:end;padding:18px 0 14px;border-bottom:1px solid var(--line);position:relative}
+.hero::before{content:"";position:absolute;left:0;right:0;bottom:-3px;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+.kicker{font-family:Cinzel,serif;color:var(--gold2);font-size:13px;letter-spacing:.25em;text-transform:uppercase}
+h1{font-size:40px;line-height:1.05;margin-top:6px}
+.sub{color:var(--ink2);margin-top:8px;max-width:720px}
+.kpis{display:flex;gap:10px;flex-wrap:wrap}
+.kpi{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px 14px;min-width:120px;position:relative;overflow:hidden}
+.kpi::after{content:"";position:absolute;inset:auto 0 0 0;height:3px;background:var(--gold)}
+.kpi b{display:block;font-family:Cinzel,serif;font-size:26px;color:var(--gold2)}
+.kpi span{color:var(--ink2);font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+</style>
+<div class="wrap">
+<header class="hero">
+  <div>
+    <div class="kicker">Decimation Cup 3 · Example 1 of 4</div>
+    <h1>Who Beat Whom</h1>
+    <p class="sub">Every ribbon is a series of games between two players, pointed at the loser. Hover a player to isolate their wars; click to pin. The sunburst below breaks the bracket into groups, players and the civilizations they trusted.</p>
+  </div>
+  <div class="kpis" id="kpis"></div>
+</header>
+
+<style>
+.grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:18px;margin-top:18px}
+@media(max-width:980px){.grid{grid-template-columns:1fr}}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px;position:relative;min-width:0}
+.card h2{font-size:17px;color:var(--gold2)}
+.card .hint{color:var(--ink2);font-size:13px;margin:4px 0 8px}
+.legend{display:flex;gap:12px;flex-wrap:wrap;font-size:12px;color:var(--ink2);margin:6px 0 2px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+svg{display:block;width:100%;height:auto}
+.tip{position:fixed;pointer-events:none;background:#0f0c09;border:1px solid var(--gold);border-radius:8px;padding:8px 11px;font-size:13px;color:var(--ink);box-shadow:0 8px 30px rgba(0,0,0,.5);opacity:0;transition:opacity .12s;max-width:280px;z-index:9}
+.tip b{color:var(--gold2)}
+.ladder{display:grid;gap:7px;margin-top:8px}
+.rung{display:grid;grid-template-columns:1fr 60px 1fr;align-items:center;gap:8px;font-size:13px}
+.rung .n{text-align:right;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rung .n.r{text-align:left}
+.rung .bar{display:flex;height:14px;border-radius:4px;overflow:hidden;gap:2px;background:transparent}
+.rung .bar i{display:block;height:100%}
+.rung .sc{font-family:Cinzel,serif;color:var(--gold2);text-align:center;font-size:13px}
+.ladderwrap{display:grid;grid-template-columns:1fr;gap:4px}
+.tablebtn{margin-top:10px;font-size:12px;color:var(--ink2);background:none;border:1px solid var(--line);border-radius:6px;padding:4px 10px;cursor:pointer}
+table{width:100%;border-collapse:collapse;font-size:12px;margin-top:8px}
+th,td{padding:4px 6px;border-bottom:1px solid var(--line);text-align:left}
+th{color:var(--ink2);font-weight:600}
+.hidden{display:none}
+</style>
+<section class="grid">
+  <div class="card">
+    <h2>Chord of the Cup</h2>
+    <div class="hint">Arc length = games played. Ribbon width = games won in that series, arrow at the loser. Colored by group stage.</div>
+    <div class="legend" id="legend-groups"></div>
+    <svg id="chord" viewBox="0 0 760 760"></svg>
+    <button class="tablebtn" data-toggle="t-h2h">Table view</button>
+    <div id="t-h2h" class="hidden"></div>
+  </div>
+  <div>
+    <div class="card">
+      <h2>Groups, Players, Civs</h2>
+      <div class="hint">Group ring, then each player's share of games, then the civs they picked. Click a wedge to zoom, the center to go back.</div>
+      <svg id="sun" viewBox="0 0 560 560"></svg>
+    </div>
+    <div class="card" style="margin-top:18px">
+      <h2>Longest Rivalries</h2>
+      <div class="hint">Series with the most games. Teal = games won by the left player.</div>
+      <div class="ladder" id="ladder"></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.notes{margin-top:22px;background:var(--panel2);border:1px dashed var(--gold);border-radius:14px;padding:6px 18px 14px}
+.notes summary{cursor:pointer;font-family:Cinzel,serif;color:var(--gold2);font-size:16px;padding:10px 0}
+.notes ol{padding-left:20px;color:var(--ink)}
+.notes li{margin:7px 0}
+.notes code{background:#15110d;border:1px solid var(--line);border-radius:4px;padding:1px 5px;font-size:12.5px;color:#f3d79b}
+</style>
+<details class="notes">
+  <summary>How to build these in Tableau</summary>
+  <ol>
+    <li><b>Chord diagram.</b> Tableau has no native chord, so it is a <code>Polygon</code> mark drawn from densified data. Build a table with one row per <em>series × point</em> (about 60 points per ribbon) in SQL or Tableau Prep: for each winner→loser pair compute the arc start/end angles for both players (cumulative games around 360°), then generate points along two arcs joined by two quadratic Béziers that pass through the circle center. Fields: <code>Series ID</code> (path), <code>Point Order</code> (path order), <code>X</code>, <code>Y</code>. Put X on Columns, Y on Rows, Series ID on Detail, Point Order on Path, group on Color, fix both axes to −1.1..1.1 and hide them. The outer arcs are a second polygon layer on a dual axis (same scale, synchronized, so it is one axis in effect) or a separate sheet floated on top.</li>
+    <li><b>Hover isolation.</b> Add a <code>Highlight</code> action from the arc sheet to the ribbon sheet on Player; set ribbon opacity to 85% and the non-highlighted fade handles itself.</li>
+    <li><b>Sunburst.</b> Three stacked pie marks on a dual axis is the classic trick, but the cleaner way is again a densified polygon: one row per wedge × 40 points. Compute inner/outer radius by level (Group=1, Player=2, Civ=3) and angles by cumulative games. Zoom-on-click is a parameter action that sets <code>Focus Player</code>, with the angles recomputed relative to the focus.</li>
+    <li><b>Rivalry ladder.</b> A plain horizontal stacked bar, one row per series, sorted by games desc, with a <code>Wins left</code> / <code>Wins right</code> measure pair. The 2px gap is the border on the mark. Use a diverging color only if you want a center line; here they are two neutral identity colors.</li>
+    <li><b>Styling.</b> Background <code>#1b1712</code>, panels <code>#231d17</code> with a 1px <code>#3d3328</code> border (dashboard container background + border), titles in Cinzel (install the font locally; Tableau Public renders it as an image only if the viewer lacks it, so prefer a Tableau-safe serif like <em>Georgia</em> for text that must stay live, and use Cinzel only in image titles).</li>
+  </ol>
+</details>
+</div>
+<div class="tip" id="tip"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script>
+const GROUP_COLORS = {A:'#c98d22',B:'#3d8ee6',C:'#e25d5a',D:'#1fae8f',E:'#9b7fe8'};
+const tip = document.getElementById('tip');
+function showTip(html, ev){tip.innerHTML=html;tip.style.opacity=1;moveTip(ev)}
+function moveTip(ev){const x=ev.clientX+14,y=ev.clientY+14;tip.style.left=Math.min(x,innerWidth-300)+'px';tip.style.top=Math.min(y,innerHeight-120)+'px'}
+function hideTip(){tip.style.opacity=0}
+document.querySelectorAll('[data-toggle]').forEach(b=>b.addEventListener('click',()=>document.getElementById(b.dataset.toggle).classList.toggle('hidden')));
+
+fetch('dc3.json').then(r=>r.json()).then(D=>{
+  const players = D.players, byName = Object.fromEntries(players.map(p=>[p.name,p]));
+  // KPIs
+  const series = D.h2h.length;
+  const longest = d3.max(d3.rollups(D.timeline, v=>v.length, d=>[d.a,d.b].sort().join('|')), d=>d[1]);
+  document.getElementById('kpis').innerHTML = [
+    [D.meta.games,'games played'],[players.length,'players'],[D.meta.champion,'champion'],[longest,'longest series']
+  ].map(([v,l])=>`<div class="kpi"><b>${v}</b><span>${l}</span></div>`).join('');
+  document.getElementById('legend-groups').innerHTML = Object.entries(GROUP_COLORS).map(([g,c])=>`<span><i style="background:${c}"></i>Group ${g}</span>`).join('');
+
+  // ---------- CHORD ----------
+  // order players by group then wins so the colors form contiguous arcs
+  const order = players.slice().sort((a,b)=>a.group.localeCompare(b.group)||b.wins-a.wins);
+  const idx = Object.fromEntries(order.map((p,i)=>[p.name,i]));
+  const n = order.length, M = Array.from({length:n},()=>new Array(n).fill(0));
+  D.h2h.forEach(h=>{M[idx[h.winner]][idx[h.loser]] += h.games});
+  const W=760, R=W/2, outer=R-70, inner=outer-16;
+  const svg=d3.select('#chord'); const g=svg.append('g').attr('transform',`translate(${R},${R})`);
+  const chord = d3.chordDirected().padAngle(10/inner).sortSubgroups(d3.descending).sortChords(d3.descending)(M);
+  const arc=d3.arc().innerRadius(inner).outerRadius(outer);
+  const ribbon=d3.ribbonArrow().radius(inner-2).padAngle(1/inner);
+  let pinned=null;
+  const ribbons=g.append('g').attr('fill-opacity',.78).selectAll('path').data(chord).join('path')
+    .attr('d',ribbon).attr('fill',d=>GROUP_COLORS[order[d.source.index].group]).attr('stroke','#1b1712').attr('stroke-width',.6)
+    .on('mousemove',(ev,d)=>{const w=order[d.source.index].name,l=order[d.target.index].name;
+      showTip(`<b>${w}</b> beat <b>${l}</b><br>${d.source.value} game${d.source.value>1?'s':''} · ${byName[w].group==byName[l].group?'Group '+byName[w].group:'Playoffs'}`,ev)})
+    .on('mouseleave',hideTip);
+  const groups=g.append('g').selectAll('g').data(chord.groups).join('g');
+  groups.append('path').attr('d',arc).attr('fill',d=>GROUP_COLORS[order[d.index].group]).attr('stroke','#0f0c09');
+  groups.append('text').each(d=>{d.angle=(d.startAngle+d.endAngle)/2})
+    .attr('dy','.35em').attr('font-size',11).attr('fill','#f1e7d2')
+    .attr('transform',d=>`rotate(${d.angle*180/Math.PI-90}) translate(${outer+6}) ${d.angle>Math.PI?'rotate(180)':''}`)
+    .attr('text-anchor',d=>d.angle>Math.PI?'end':null).text(d=>order[d.index].name);
+  function focus(i){ribbons.attr('fill-opacity',d=>(i==null||d.source.index===i||d.target.index===i)?.85:.05);
+    groups.attr('opacity',d=>(i==null||d.index===i||M[i][d.index]||M[d.index][i])?1:.25)}
+  groups.on('mousemove',(ev,d)=>{const p=order[d.index];if(pinned==null)focus(d.index);
+      showTip(`<b>${p.name}</b> · Group ${p.group} · ${p.country}<br>${p.wins} W · ${p.losses} L · reached ${p.reach}`,ev)})
+    .on('mouseleave',()=>{hideTip();if(pinned==null)focus(null)})
+    .on('click',(ev,d)=>{pinned = pinned===d.index?null:d.index; focus(pinned)});
+  g.append('text').attr('text-anchor','middle').attr('fill','#b7a98c').attr('font-size',12).attr('y',4).text('hover · click to pin');
+  // table view
+  document.getElementById('t-h2h').innerHTML = '<table><tr><th>Winner</th><th>Loser</th><th>Games</th></tr>'+
+    D.h2h.slice().sort((a,b)=>b.games-a.games).map(h=>`<tr><td>${h.winner}</td><td>${h.loser}</td><td>${h.games}</td></tr>`).join('')+'</table>';
+
+  // ---------- SUNBURST ----------
+  const root = {name:'Cup',children:[]};
+  const gmap={};
+  players.forEach(p=>{const key='Group '+p.group;(gmap[key]??=(root.children.push({name:key,children:[]}),root.children.at(-1)));});
+  const pc = d3.group(D.player_civ, d=>d.player);
+  players.forEach(p=>{const gnode=gmap['Group '+p.group];
+    const civs=(pc.get(p.name)||[]).map(c=>({name:c.civ,value:c.games,wins:c.wins}));
+    if(!civs.length) civs.push({name:'unknown civ',value:p.games,wins:p.wins});
+    gnode.children.push({name:p.name,children:civs})});
+  const SW=560, SR=SW/2;
+  const hier=d3.hierarchy(root).sum(d=>d.value).sort((a,b)=>b.value-a.value);
+  const part=d3.partition().size([2*Math.PI,hier.height+1])(hier);
+  part.each(d=>d.current=d);
+  const sarc=d3.arc().startAngle(d=>d.x0).endAngle(d=>d.x1).padAngle(d=>Math.min((d.x1-d.x0)/2,.004)).padRadius(SR/3)
+    .innerRadius(d=>d.y0*SR/4.15+6).outerRadius(d=>Math.max(d.y0*SR/4.15+6,d.y1*SR/4.15-2));
+  const ssvg=d3.select('#sun').append('g').attr('transform',`translate(${SR},${SR})`);
+  const colorOf=d=>{let a=d;while(a.depth>1)a=a.parent;const g=a.data.name.replace('Group ','');return GROUP_COLORS[g]||'#888'};
+  const path=ssvg.append('g').selectAll('path').data(part.descendants().slice(1)).join('path')
+    .attr('fill',d=>colorOf(d)).attr('fill-opacity',d=>d.depth===1?.95:d.depth===2?.7:.45).attr('stroke','#1b1712').attr('stroke-width',1)
+    .attr('d',d=>sarc(d.current)).style('cursor','pointer')
+    .on('mousemove',(ev,d)=>{const path=d.ancestors().map(a=>a.data.name).reverse().slice(1).join(' › ');
+      const extra=d.depth===3?` · ${d.data.wins} W of ${d.value}`:d.depth===2?` · ${byName[d.data.name].wins} W · ${byName[d.data.name].losses} L`:'';
+      showTip(`<b>${path}</b><br>${d.value} games${extra}`,ev)}).on('mouseleave',hideTip).on('click',clicked);
+  const label=ssvg.append('g').attr('pointer-events','none').attr('text-anchor','middle').attr('font-size',10).attr('fill','#f1e7d2')
+    .selectAll('text').data(part.descendants().slice(1)).join('text').attr('dy','.35em')
+    .attr('fill-opacity',d=>+labelVisible(d.current)).attr('transform',d=>labelTransform(d.current)).text(d=>d.data.name.replace('Group ',''));
+  const center=ssvg.append('circle').datum(part).attr('r',SR/4.15*.95-2).attr('fill','#15110d').attr('stroke','#c98d22').style('cursor','pointer').on('click',clicked);
+  const ctext=ssvg.append('text').attr('text-anchor','middle').attr('fill','#e8b84a').attr('font-family','Cinzel').attr('font-size',13).attr('dy','.35em').text('Decimation Cup 3');
+  function clicked(ev,p){center.datum(p.parent||part);ctext.text(p.depth?p.data.name:'Decimation Cup 3');
+    part.each(d=>d.target={x0:Math.max(0,Math.min(1,(d.x0-p.x0)/(p.x1-p.x0)))*2*Math.PI,x1:Math.max(0,Math.min(1,(d.x1-p.x0)/(p.x1-p.x0)))*2*Math.PI,y0:Math.max(0,d.y0-p.depth),y1:Math.max(0,d.y1-p.depth)});
+    const t=ssvg.transition().duration(600);
+    path.transition(t).tween('data',d=>{const i=d3.interpolate(d.current,d.target);return t=>d.current=i(t)}).attrTween('d',d=>()=>sarc(d.current));
+    label.transition(t).attr('fill-opacity',d=>+labelVisible(d.target)).attrTween('transform',d=>()=>labelTransform(d.current));}
+  function labelVisible(d){return d.y1<=4&&d.y0>=1&&(d.y1-d.y0)*(d.x1-d.x0)>0.06}
+  function labelTransform(d){const x=(d.x0+d.x1)/2*180/Math.PI,y=(d.y0+d.y1)/2*SR/4.15+2;return `rotate(${x-90}) translate(${y},0) rotate(${x<180?0:180})`}
+
+  // ---------- LADDER ----------
+  const pairs=d3.rollups(D.timeline,v=>v,d=>[d.a,d.b].sort().join('|')).map(([k,v])=>{const [a,b]=k.split('|');
+    const wa=v.filter(x=>x.winner===a).length;return {a,b,wa,wb:v.length-wa,n:v.length,stage:v[0].stage}}).sort((x,y)=>y.n-x.n||y.wa-x.wa).slice(0,8);
+  document.getElementById('ladder').innerHTML=pairs.map(p=>`<div class="rung"><div class="n">${p.a}</div><div class="sc">${p.wa}–${p.wb}</div><div class="n r">${p.b}</div>
+    <div class="bar" style="grid-column:1/4"><i style="width:${p.wa/p.n*100}%;background:var(--win)"></i><i style="width:${p.wb/p.n*100}%;background:var(--loss)"></i></div></div>`).join('');
+});
+</script>
+</body>
+</html>

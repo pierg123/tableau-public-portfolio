@@ -1,0 +1,10443 @@
+{
+"meta": {
+"event": "Decimation Cup 3",
+"games": 245,
+"known_civ_games": 184,
+"players": 29,
+"champion": "JuGGer42",
+"stages": [
+"Groups",
+"Top 8",
+"Grand Finals"
+]
+},
+"players": [
+{
+"name": "8odoros",
+"country": "Greece",
+"legion": "",
+"elo": null,
+"group": "B",
+"wins": 1,
+"losses": 14,
+"games": 15,
+"reach": "Groups"
+},
+{
+"name": "Arsenikos1329",
+"country": "USA",
+"legion": "",
+"elo": null,
+"group": "C",
+"wins": 0,
+"losses": 15,
+"games": 15,
+"reach": "Groups"
+},
+{
+"name": "Baggypants",
+"country": "USA",
+"legion": "The 11th Legion",
+"elo": 747,
+"group": "E",
+"wins": 7,
+"losses": 5,
+"games": 12,
+"reach": "Groups"
+},
+{
+"name": "Brundleguy",
+"country": "-",
+"legion": "",
+"elo": null,
+"group": "B",
+"wins": 9,
+"losses": 6,
+"games": 15,
+"reach": "Groups"
+},
+{
+"name": "ButterG",
+"country": "Italy",
+"legion": "",
+"elo": null,
+"group": "A",
+"wins": 2,
+"losses": 13,
+"games": 15,
+"reach": "Groups"
+},
+{
+"name": "Crystella",
+"country": "England",
+"legion": "",
+"elo": 539,
+"group": "E",
+"wins": 3,
+"losses": 9,
+"games": 12,
+"reach": "Groups"
+},
+{
+"name": "EmperorNoob97",
+"country": "England",
+"legion": "",
+"elo": 973,
+"group": "B",
+"wins": 14,
+"losses": 6,
+"games": 20,
+"reach": "Top 8"
+},
+{
+"name": "Enox4",
+"country": "New Zealand",
+"legion": "",
+"elo": 979,
+"group": "A",
+"wins": 4,
+"losses": 11,
+"games": 15,
+"reach": "Groups"
+},
+{
+"name": "Forkan Rick",
+"country": "Iceland",
+"legion": "",
+"elo": null,
+"group": "A",
+"wins": 9,
+"losses": 6,
+"games": 15,
+"reach": "Groups"
+},
+{
+"name": "GreatestWarlord",
+"country": "USA",
+"legion": "N\u00famen\u00f3rean Legion",
+"elo": 1023,
+"group": "A",
+"wins": 17,
+"losses": 12,
+"games": 29,
+"reach": "Top 8"
+},
+{
+"name": "HereticalRob",
+"country": "England",
+"legion": "",
+"elo": null,
+"group": "D",
+"wins": 6,
+"losses": 9,
+"games": 15,
+"reach": "Groups"
+},
+{
+"name": "JH65",
+"country": "USA",
+"legion": "",
+"elo": null,
+"group": "A",
+"wins": 18,
+"losses": 5,
+"games": 23,
+"reach": "Top 8"
+},
+{
+"name": "JuGGer42",
+"country": "Hungary",
+"legion": "",
+"elo": null,
+"group": "C",
+"wins": 24,
+"losses": 3,
+"games": 27,
+"reach": "Champion"
+},
+{
+"name": "Okamare",
+"country": "USA",
+"legion": "",
+"elo": null,
+"group": "D",
+"wins": 12,
+"losses": 6,
+"games": 18,
+"reach": "Top 8"
+},
+{
+"name": "P0WMATT",
+"country": "USA",
+"legion": "The 11th Legion",
+"elo": null,
+"group": "C",
+"wins": 16,
+"losses": 11,
+"games": 27,
+"reach": "Grand Finals"
+},
+{
+"name": "PrinceFinnik",
+"country": "USA",
+"legion": "",
+"elo": null,
+"group": "B",
+"wins": 13,
+"losses": 8,
+"games": 21,
+"reach": "Top 8"
+},
+{
+"name": "Princess Dizzy",
+"country": "Wales",
+"legion": "",
+"elo": null,
+"group": "D",
+"wins": 12,
+"losses": 7,
+"games": 19,
+"reach": "Top 8"
+},
+{
+"name": "RDO",
+"country": "England",
+"legion": "Red Legion",
+"elo": null,
+"group": "C",
+"wins": 9,
+"losses": 6,
+"games": 15,
+"reach": "Groups"
+},
+{
+"name": "SilverBloom",
+"country": "USA",
+"legion": "",
+"elo": null,
+"group": "C",
+"wins": 6,
+"losses": 9,
+"games": 15,
+"reach": "Groups"
+},
+{
+"name": "SirKillAlot",
+"country": "Ireland",
+"legion": "",
+"elo": null,
+"group": "D",
+"wins": 6,
+"losses": 9,
+"games": 15,
+"reach": "Groups"
+},
+{
+"name": "SoulsKeeper",
+"country": "Romania",
+"legion": "",
+"elo": null,
+"group": "C",
+"wins": 6,
+"losses": 9,
+"games": 15,
+"reach": "Groups"
+},
+{
+"name": "Tupamaro",
+"country": "Uruguay",
+"legion": "",
+"elo": null,
+"group": "D",
+"wins": 0,
+"losses": 15,
+"games": 15,
+"reach": "Groups"
+},
+{
+"name": "Tyranno",
+"country": "England",
+"legion": "Elephantastic Legion",
+"elo": null,
+"group": "D",
+"wins": 10,
+"losses": 5,
+"games": 15,
+"reach": "Groups"
+},
+{
+"name": "airbudgoldenrec",
+"country": "USA",
+"legion": "",
+"elo": null,
+"group": "A",
+"wins": 8,
+"losses": 7,
+"games": 15,
+"reach": "Groups"
+},
+{
+"name": "dumbcube",
+"country": "USA",
+"legion": "",
+"elo": null,
+"group": "E",
+"wins": 0,
+"losses": 12,
+"games": 12,
+"reach": "Groups"
+},
+{
+"name": "fj5589",
+"country": "-",
+"legion": "",
+"elo": null,
+"group": "B",
+"wins": 9,
+"losses": 6,
+"games": 15,
+"reach": "Groups"
+},
+{
+"name": "malon",
+"country": "Belgium",
+"legion": "",
+"elo": null,
+"group": "E",
+"wins": 9,
+"losses": 6,
+"games": 15,
+"reach": "Top 8"
+},
+{
+"name": "sems",
+"country": "-",
+"legion": "",
+"elo": null,
+"group": "E",
+"wins": 11,
+"losses": 4,
+"games": 15,
+"reach": "Top 8"
+},
+{
+"name": "xCONTORTIONISTx",
+"country": "USA",
+"legion": "",
+"elo": null,
+"group": "B",
+"wins": 4,
+"losses": 11,
+"games": 15,
+"reach": "Groups"
+}
+],
+"h2h": [
+{
+"winner": "8odoros",
+"loser": "EmperorNoob97",
+"games": 1
+},
+{
+"winner": "Baggypants",
+"loser": "Crystella",
+"games": 3
+},
+{
+"winner": "Baggypants",
+"loser": "dumbcube",
+"games": 3
+},
+{
+"winner": "Baggypants",
+"loser": "malon",
+"games": 1
+},
+{
+"winner": "Brundleguy",
+"loser": "8odoros",
+"games": 3
+},
+{
+"winner": "Brundleguy",
+"loser": "PrinceFinnik",
+"games": 2
+},
+{
+"winner": "Brundleguy",
+"loser": "fj5589",
+"games": 1
+},
+{
+"winner": "Brundleguy",
+"loser": "xCONTORTIONISTx",
+"games": 3
+},
+{
+"winner": "ButterG",
+"loser": "Forkan Rick",
+"games": 2
+},
+{
+"winner": "Crystella",
+"loser": "dumbcube",
+"games": 3
+},
+{
+"winner": "EmperorNoob97",
+"loser": "8odoros",
+"games": 2
+},
+{
+"winner": "EmperorNoob97",
+"loser": "Brundleguy",
+"games": 3
+},
+{
+"winner": "EmperorNoob97",
+"loser": "GreatestWarlord",
+"games": 2
+},
+{
+"winner": "EmperorNoob97",
+"loser": "PrinceFinnik",
+"games": 2
+},
+{
+"winner": "EmperorNoob97",
+"loser": "fj5589",
+"games": 3
+},
+{
+"winner": "EmperorNoob97",
+"loser": "xCONTORTIONISTx",
+"games": 2
+},
+{
+"winner": "Enox4",
+"loser": "ButterG",
+"games": 3
+},
+{
+"winner": "Enox4",
+"loser": "JH65",
+"games": 1
+},
+{
+"winner": "Forkan Rick",
+"loser": "ButterG",
+"games": 1
+},
+{
+"winner": "Forkan Rick",
+"loser": "Enox4",
+"games": 3
+},
+{
+"winner": "Forkan Rick",
+"loser": "GreatestWarlord",
+"games": 3
+},
+{
+"winner": "Forkan Rick",
+"loser": "airbudgoldenrec",
+"games": 2
+},
+{
+"winner": "GreatestWarlord",
+"loser": "ButterG",
+"games": 3
+},
+{
+"winner": "GreatestWarlord",
+"loser": "EmperorNoob97",
+"games": 3
+},
+{
+"winner": "GreatestWarlord",
+"loser": "Enox4",
+"games": 3
+},
+{
+"winner": "GreatestWarlord",
+"loser": "P0WMATT",
+"games": 2
+},
+{
+"winner": "GreatestWarlord",
+"loser": "Princess Dizzy",
+"games": 3
+},
+{
+"winner": "GreatestWarlord",
+"loser": "airbudgoldenrec",
+"games": 3
+},
+{
+"winner": "HereticalRob",
+"loser": "Princess Dizzy",
+"games": 2
+},
+{
+"winner": "HereticalRob",
+"loser": "Tupamaro",
+"games": 3
+},
+{
+"winner": "HereticalRob",
+"loser": "Tyranno",
+"games": 1
+},
+{
+"winner": "JH65",
+"loser": "ButterG",
+"games": 3
+},
+{
+"winner": "JH65",
+"loser": "Enox4",
+"games": 2
+},
+{
+"winner": "JH65",
+"loser": "Forkan Rick",
+"games": 3
+},
+{
+"winner": "JH65",
+"loser": "GreatestWarlord",
+"games": 3
+},
+{
+"winner": "JH65",
+"loser": "JuGGer42",
+"games": 2
+},
+{
+"winner": "JH65",
+"loser": "PrinceFinnik",
+"games": 3
+},
+{
+"winner": "JH65",
+"loser": "airbudgoldenrec",
+"games": 2
+},
+{
+"winner": "JuGGer42",
+"loser": "Arsenikos1329",
+"games": 3
+},
+{
+"winner": "JuGGer42",
+"loser": "JH65",
+"games": 3
+},
+{
+"winner": "JuGGer42",
+"loser": "P0WMATT",
+"games": 6
+},
+{
+"winner": "JuGGer42",
+"loser": "RDO",
+"games": 3
+},
+{
+"winner": "JuGGer42",
+"loser": "SilverBloom",
+"games": 3
+},
+{
+"winner": "JuGGer42",
+"loser": "SoulsKeeper",
+"games": 3
+},
+{
+"winner": "JuGGer42",
+"loser": "sems",
+"games": 3
+},
+{
+"winner": "Okamare",
+"loser": "HereticalRob",
+"games": 3
+},
+{
+"winner": "Okamare",
+"loser": "Princess Dizzy",
+"games": 1
+},
+{
+"winner": "Okamare",
+"loser": "SirKillAlot",
+"games": 3
+},
+{
+"winner": "Okamare",
+"loser": "Tupamaro",
+"games": 3
+},
+{
+"winner": "Okamare",
+"loser": "Tyranno",
+"games": 2
+},
+{
+"winner": "P0WMATT",
+"loser": "Arsenikos1329",
+"games": 3
+},
+{
+"winner": "P0WMATT",
+"loser": "GreatestWarlord",
+"games": 3
+},
+{
+"winner": "P0WMATT",
+"loser": "JuGGer42",
+"games": 1
+},
+{
+"winner": "P0WMATT",
+"loser": "Okamare",
+"games": 3
+},
+{
+"winner": "P0WMATT",
+"loser": "RDO",
+"games": 2
+},
+{
+"winner": "P0WMATT",
+"loser": "SilverBloom",
+"games": 3
+},
+{
+"winner": "P0WMATT",
+"loser": "SoulsKeeper",
+"games": 1
+},
+{
+"winner": "PrinceFinnik",
+"loser": "8odoros",
+"games": 3
+},
+{
+"winner": "PrinceFinnik",
+"loser": "Brundleguy",
+"games": 1
+},
+{
+"winner": "PrinceFinnik",
+"loser": "EmperorNoob97",
+"games": 1
+},
+{
+"winner": "PrinceFinnik",
+"loser": "fj5589",
+"games": 2
+},
+{
+"winner": "PrinceFinnik",
+"loser": "malon",
+"games": 3
+},
+{
+"winner": "PrinceFinnik",
+"loser": "xCONTORTIONISTx",
+"games": 3
+},
+{
+"winner": "Princess Dizzy",
+"loser": "GreatestWarlord",
+"games": 1
+},
+{
+"winner": "Princess Dizzy",
+"loser": "HereticalRob",
+"games": 1
+},
+{
+"winner": "Princess Dizzy",
+"loser": "Okamare",
+"games": 2
+},
+{
+"winner": "Princess Dizzy",
+"loser": "SirKillAlot",
+"games": 3
+},
+{
+"winner": "Princess Dizzy",
+"loser": "Tupamaro",
+"games": 3
+},
+{
+"winner": "Princess Dizzy",
+"loser": "Tyranno",
+"games": 2
+},
+{
+"winner": "RDO",
+"loser": "Arsenikos1329",
+"games": 3
+},
+{
+"winner": "RDO",
+"loser": "P0WMATT",
+"games": 1
+},
+{
+"winner": "RDO",
+"loser": "SilverBloom",
+"games": 3
+},
+{
+"winner": "RDO",
+"loser": "SoulsKeeper",
+"games": 2
+},
+{
+"winner": "SilverBloom",
+"loser": "Arsenikos1329",
+"games": 3
+},
+{
+"winner": "SilverBloom",
+"loser": "SoulsKeeper",
+"games": 3
+},
+{
+"winner": "SirKillAlot",
+"loser": "HereticalRob",
+"games": 3
+},
+{
+"winner": "SirKillAlot",
+"loser": "Tupamaro",
+"games": 3
+},
+{
+"winner": "SoulsKeeper",
+"loser": "Arsenikos1329",
+"games": 3
+},
+{
+"winner": "SoulsKeeper",
+"loser": "P0WMATT",
+"games": 2
+},
+{
+"winner": "SoulsKeeper",
+"loser": "RDO",
+"games": 1
+},
+{
+"winner": "Tyranno",
+"loser": "HereticalRob",
+"games": 2
+},
+{
+"winner": "Tyranno",
+"loser": "Okamare",
+"games": 1
+},
+{
+"winner": "Tyranno",
+"loser": "Princess Dizzy",
+"games": 1
+},
+{
+"winner": "Tyranno",
+"loser": "SirKillAlot",
+"games": 3
+},
+{
+"winner": "Tyranno",
+"loser": "Tupamaro",
+"games": 3
+},
+{
+"winner": "airbudgoldenrec",
+"loser": "ButterG",
+"games": 3
+},
+{
+"winner": "airbudgoldenrec",
+"loser": "Enox4",
+"games": 3
+},
+{
+"winner": "airbudgoldenrec",
+"loser": "Forkan Rick",
+"games": 1
+},
+{
+"winner": "airbudgoldenrec",
+"loser": "JH65",
+"games": 1
+},
+{
+"winner": "fj5589",
+"loser": "8odoros",
+"games": 3
+},
+{
+"winner": "fj5589",
+"loser": "Brundleguy",
+"games": 2
+},
+{
+"winner": "fj5589",
+"loser": "PrinceFinnik",
+"games": 1
+},
+{
+"winner": "fj5589",
+"loser": "xCONTORTIONISTx",
+"games": 3
+},
+{
+"winner": "malon",
+"loser": "Baggypants",
+"games": 2
+},
+{
+"winner": "malon",
+"loser": "Crystella",
+"games": 3
+},
+{
+"winner": "malon",
+"loser": "dumbcube",
+"games": 3
+},
+{
+"winner": "malon",
+"loser": "sems",
+"games": 1
+},
+{
+"winner": "sems",
+"loser": "Baggypants",
+"games": 3
+},
+{
+"winner": "sems",
+"loser": "Crystella",
+"games": 3
+},
+{
+"winner": "sems",
+"loser": "dumbcube",
+"games": 3
+},
+{
+"winner": "sems",
+"loser": "malon",
+"games": 2
+},
+{
+"winner": "xCONTORTIONISTx",
+"loser": "8odoros",
+"games": 3
+},
+{
+"winner": "xCONTORTIONISTx",
+"loser": "EmperorNoob97",
+"games": 1
+}
+],
+"civs": [
+{
+"civ": "Dravidians",
+"picked": 5,
+"wins": 5,
+"losses": 0,
+"win_rate": 1.0,
+"pick_rate": 0.01358695652
+},
+{
+"civ": "Slavs",
+"picked": 1,
+"wins": 1,
+"losses": 0,
+"win_rate": 1.0,
+"pick_rate": 0.002717391304
+},
+{
+"civ": "Japanese",
+"picked": 10,
+"wins": 8,
+"losses": 2,
+"win_rate": 0.8,
+"pick_rate": 0.02717391304
+},
+{
+"civ": "Saracens",
+"picked": 8,
+"wins": 6,
+"losses": 2,
+"win_rate": 0.75,
+"pick_rate": 0.02173913043
+},
+{
+"civ": "Romans",
+"picked": 20,
+"wins": 14,
+"losses": 6,
+"win_rate": 0.7,
+"pick_rate": 0.05434782609
+},
+{
+"civ": "Mongols",
+"picked": 15,
+"wins": 11,
+"losses": 4,
+"win_rate": 0.7333333333,
+"pick_rate": 0.04076086957
+},
+{
+"civ": "Incas",
+"picked": 11,
+"wins": 8,
+"losses": 3,
+"win_rate": 0.7272727273,
+"pick_rate": 0.02989130435
+},
+{
+"civ": "Franks",
+"picked": 12,
+"wins": 8,
+"losses": 4,
+"win_rate": 0.6666666667,
+"pick_rate": 0.03260869565
+},
+{
+"civ": "Hindustanis",
+"picked": 15,
+"wins": 10,
+"losses": 5,
+"win_rate": 0.6666666667,
+"pick_rate": 0.04076086957
+},
+{
+"civ": "Huns",
+"picked": 11,
+"wins": 7,
+"losses": 4,
+"win_rate": 0.6363636364,
+"pick_rate": 0.02989130435
+},
+{
+"civ": "Berbers",
+"picked": 11,
+"wins": 7,
+"losses": 4,
+"win_rate": 0.6363636364,
+"pick_rate": 0.02989130435
+},
+{
+"civ": "Tatars",
+"picked": 5,
+"wins": 3,
+"losses": 2,
+"win_rate": 0.6,
+"pick_rate": 0.01358695652
+},
+{
+"civ": "Malay",
+"picked": 11,
+"wins": 6,
+"losses": 5,
+"win_rate": 0.5454545455,
+"pick_rate": 0.02989130435
+},
+{
+"civ": "Lithuanians",
+"picked": 8,
+"wins": 5,
+"losses": 3,
+"win_rate": 0.625,
+"pick_rate": 0.02173913043
+},
+{
+"civ": "Bengalis",
+"picked": 9,
+"wins": 5,
+"losses": 4,
+"win_rate": 0.5555555556,
+"pick_rate": 0.02445652174
+},
+{
+"civ": "Goths",
+"picked": 13,
+"wins": 7,
+"losses": 6,
+"win_rate": 0.5384615385,
+"pick_rate": 0.03532608696
+},
+{
+"civ": "Khmer",
+"picked": 15,
+"wins": 8,
+"losses": 7,
+"win_rate": 0.5333333333,
+"pick_rate": 0.04076086957
+},
+{
+"civ": "Cumans",
+"picked": 12,
+"wins": 6,
+"losses": 6,
+"win_rate": 0.5,
+"pick_rate": 0.03260869565
+},
+{
+"civ": "Armenians",
+"picked": 4,
+"wins": 2,
+"losses": 2,
+"win_rate": 0.5,
+"pick_rate": 0.01086956522
+},
+{
+"civ": "Vikings",
+"picked": 2,
+"wins": 1,
+"losses": 1,
+"win_rate": 0.5,
+"pick_rate": 0.005434782609
+},
+{
+"civ": "Bulgarians",
+"picked": 3,
+"wins": 1,
+"losses": 2,
+"win_rate": 0.3333333333,
+"pick_rate": 0.008152173913
+},
+{
+"civ": "Georgians",
+"picked": 17,
+"wins": 8,
+"losses": 9,
+"win_rate": 0.4705882353,
+"pick_rate": 0.04619565217
+},
+{
+"civ": "Spanish",
+"picked": 14,
+"wins": 6,
+"losses": 8,
+"win_rate": 0.4285714286,
+"pick_rate": 0.03804347826
+},
+{
+"civ": "Sicilians",
+"picked": 10,
+"wins": 5,
+"losses": 5,
+"win_rate": 0.5,
+"pick_rate": 0.02717391304
+},
+{
+"civ": "Turks",
+"picked": 7,
+"wins": 3,
+"losses": 4,
+"win_rate": 0.4285714286,
+"pick_rate": 0.01902173913
+},
+{
+"civ": "Gurjaras",
+"picked": 7,
+"wins": 3,
+"losses": 4,
+"win_rate": 0.4285714286,
+"pick_rate": 0.01902173913
+},
+{
+"civ": "Britons",
+"picked": 10,
+"wins": 4,
+"losses": 6,
+"win_rate": 0.4,
+"pick_rate": 0.02717391304
+},
+{
+"civ": "Byzantines",
+"picked": 13,
+"wins": 5,
+"losses": 8,
+"win_rate": 0.3846153846,
+"pick_rate": 0.03532608696
+},
+{
+"civ": "Malians",
+"picked": 8,
+"wins": 3,
+"losses": 5,
+"win_rate": 0.375,
+"pick_rate": 0.02173913043
+},
+{
+"civ": "Burgundians",
+"picked": 11,
+"wins": 4,
+"losses": 7,
+"win_rate": 0.3636363636,
+"pick_rate": 0.02989130435
+},
+{
+"civ": "Portuguese",
+"picked": 7,
+"wins": 2,
+"losses": 5,
+"win_rate": 0.2857142857,
+"pick_rate": 0.01902173913
+},
+{
+"civ": "Poles",
+"picked": 4,
+"wins": 1,
+"losses": 3,
+"win_rate": 0.25,
+"pick_rate": 0.01086956522
+},
+{
+"civ": "Koreans",
+"picked": 4,
+"wins": 1,
+"losses": 3,
+"win_rate": 0.25,
+"pick_rate": 0.01086956522
+},
+{
+"civ": "Persians",
+"picked": 9,
+"wins": 2,
+"losses": 7,
+"win_rate": 0.2222222222,
+"pick_rate": 0.02445652174
+},
+{
+"civ": "Magyars",
+"picked": 5,
+"wins": 1,
+"losses": 4,
+"win_rate": 0.2,
+"pick_rate": 0.01358695652
+},
+{
+"civ": "Bohemians",
+"picked": 11,
+"wins": 3,
+"losses": 8,
+"win_rate": 0.2727272727,
+"pick_rate": 0.02989130435
+},
+{
+"civ": "Italians",
+"picked": 5,
+"wins": 1,
+"losses": 4,
+"win_rate": 0.2,
+"pick_rate": 0.01358695652
+},
+{
+"civ": "Ethiopians",
+"picked": 16,
+"wins": 3,
+"losses": 13,
+"win_rate": 0.1875,
+"pick_rate": 0.04347826087
+},
+{
+"civ": "Vietnamese",
+"picked": 3,
+"wins": 0,
+"losses": 3,
+"win_rate": 0.0,
+"pick_rate": 0.008152173913
+},
+{
+"civ": "Mayans",
+"picked": 2,
+"wins": 0,
+"losses": 2,
+"win_rate": 0.0,
+"pick_rate": 0.005434782609
+},
+{
+"civ": "Burmese",
+"picked": 1,
+"wins": 0,
+"losses": 1,
+"win_rate": 0.0,
+"pick_rate": 0.002717391304
+},
+{
+"civ": "Celts",
+"picked": 1,
+"wins": 0,
+"losses": 1,
+"win_rate": 0.0,
+"pick_rate": 0.002717391304
+},
+{
+"civ": "Chinese",
+"picked": 1,
+"wins": 0,
+"losses": 1,
+"win_rate": 0.0,
+"pick_rate": 0.002717391304
+},
+{
+"civ": "Teutons",
+"picked": 1,
+"wins": 0,
+"losses": 1,
+"win_rate": 0.0,
+"pick_rate": 0.002717391304
+},
+{
+"civ": "Aztecs",
+"picked": 0,
+"wins": 0,
+"losses": 0,
+"win_rate": 0.0,
+"pick_rate": 0.0
+}
+],
+"civ_stage": [
+{
+"civ": "Goths",
+"stage": "Groups",
+"wins": 6,
+"losses": 4,
+"games": 10
+},
+{
+"civ": "Burgundians",
+"stage": "Groups",
+"wins": 3,
+"losses": 6,
+"games": 9
+},
+{
+"civ": "Khmer",
+"stage": "Groups",
+"wins": 7,
+"losses": 6,
+"games": 13
+},
+{
+"civ": "Persians",
+"stage": "Groups",
+"wins": 2,
+"losses": 5,
+"games": 7
+},
+{
+"civ": "Byzantines",
+"stage": "Groups",
+"wins": 5,
+"losses": 7,
+"games": 12
+},
+{
+"civ": "Georgians",
+"stage": "Groups",
+"wins": 7,
+"losses": 9,
+"games": 16
+},
+{
+"civ": "Lithuanians",
+"stage": "Groups",
+"wins": 3,
+"losses": 3,
+"games": 6
+},
+{
+"civ": "Bohemians",
+"stage": "Groups",
+"wins": 2,
+"losses": 7,
+"games": 9
+},
+{
+"civ": "Bengalis",
+"stage": "Groups",
+"wins": 4,
+"losses": 4,
+"games": 8
+},
+{
+"civ": "Malians",
+"stage": "Groups",
+"wins": 3,
+"losses": 4,
+"games": 7
+},
+{
+"civ": "Ethiopians",
+"stage": "Groups",
+"wins": 3,
+"losses": 12,
+"games": 15
+},
+{
+"civ": "Spanish",
+"stage": "Groups",
+"wins": 5,
+"losses": 5,
+"games": 10
+},
+{
+"civ": "Mongols",
+"stage": "Groups",
+"wins": 9,
+"losses": 4,
+"games": 13
+},
+{
+"civ": "Britons",
+"stage": "Groups",
+"wins": 4,
+"losses": 6,
+"games": 10
+},
+{
+"civ": "Malay",
+"stage": "Groups",
+"wins": 4,
+"losses": 3,
+"games": 7
+},
+{
+"civ": "Incas",
+"stage": "Groups",
+"wins": 6,
+"losses": 1,
+"games": 7
+},
+{
+"civ": "Mayans",
+"stage": "Groups",
+"wins": 0,
+"losses": 2,
+"games": 2
+},
+{
+"civ": "Italians",
+"stage": "Groups",
+"wins": 1,
+"losses": 4,
+"games": 5
+},
+{
+"civ": "Huns",
+"stage": "Groups",
+"wins": 7,
+"losses": 3,
+"games": 10
+},
+{
+"civ": "Cumans",
+"stage": "Groups",
+"wins": 5,
+"losses": 5,
+"games": 10
+},
+{
+"civ": "Romans",
+"stage": "Groups",
+"wins": 8,
+"losses": 4,
+"games": 12
+},
+{
+"civ": "Koreans",
+"stage": "Groups",
+"wins": 1,
+"losses": 3,
+"games": 4
+},
+{
+"civ": "Dravidians",
+"stage": "Groups",
+"wins": 4,
+"losses": 0,
+"games": 4
+},
+{
+"civ": "Berbers",
+"stage": "Groups",
+"wins": 7,
+"losses": 3,
+"games": 10
+},
+{
+"civ": "Armenians",
+"stage": "Groups",
+"wins": 2,
+"losses": 1,
+"games": 3
+},
+{
+"civ": "Tatars",
+"stage": "Groups",
+"wins": 3,
+"losses": 2,
+"games": 5
+},
+{
+"civ": "Turks",
+"stage": "Groups",
+"wins": 3,
+"losses": 2,
+"games": 5
+},
+{
+"civ": "Franks",
+"stage": "Groups",
+"wins": 7,
+"losses": 3,
+"games": 10
+},
+{
+"civ": "Hindustanis",
+"stage": "Groups",
+"wins": 8,
+"losses": 4,
+"games": 12
+},
+{
+"civ": "Japanese",
+"stage": "Groups",
+"wins": 7,
+"losses": 1,
+"games": 8
+},
+{
+"civ": "Gurjaras",
+"stage": "Groups",
+"wins": 3,
+"losses": 4,
+"games": 7
+},
+{
+"civ": "Portuguese",
+"stage": "Groups",
+"wins": 2,
+"losses": 3,
+"games": 5
+},
+{
+"civ": "Poles",
+"stage": "Groups",
+"wins": 1,
+"losses": 2,
+"games": 3
+},
+{
+"civ": "Saracens",
+"stage": "Groups",
+"wins": 4,
+"losses": 2,
+"games": 6
+},
+{
+"civ": "Sicilians",
+"stage": "Groups",
+"wins": 2,
+"losses": 5,
+"games": 7
+},
+{
+"civ": "Burmese",
+"stage": "Groups",
+"wins": 0,
+"losses": 1,
+"games": 1
+},
+{
+"civ": "Magyars",
+"stage": "Groups",
+"wins": 0,
+"losses": 2,
+"games": 2
+},
+{
+"civ": "Bulgarians",
+"stage": "Groups",
+"wins": 0,
+"losses": 1,
+"games": 1
+},
+{
+"civ": "Vietnamese",
+"stage": "Groups",
+"wins": 0,
+"losses": 3,
+"games": 3
+},
+{
+"civ": "Slavs",
+"stage": "Groups",
+"wins": 1,
+"losses": 0,
+"games": 1
+},
+{
+"civ": "Vikings",
+"stage": "Groups",
+"wins": 0,
+"losses": 1,
+"games": 1
+},
+{
+"civ": "Celts",
+"stage": "Groups",
+"wins": 0,
+"losses": 1,
+"games": 1
+},
+{
+"civ": "Chinese",
+"stage": "Groups",
+"wins": 0,
+"losses": 1,
+"games": 1
+},
+{
+"civ": "Incas",
+"stage": "Top 8",
+"wins": 2,
+"losses": 2,
+"games": 4
+},
+{
+"civ": "Malians",
+"stage": "Top 8",
+"wins": 0,
+"losses": 1,
+"games": 1
+},
+{
+"civ": "Romans",
+"stage": "Top 8",
+"wins": 6,
+"losses": 1,
+"games": 7
+},
+{
+"civ": "Portuguese",
+"stage": "Top 8",
+"wins": 0,
+"losses": 2,
+"games": 2
+},
+{
+"civ": "Khmer",
+"stage": "Top 8",
+"wins": 1,
+"losses": 1,
+"games": 2
+},
+{
+"civ": "Turks",
+"stage": "Top 8",
+"wins": 0,
+"losses": 2,
+"games": 2
+},
+{
+"civ": "Cumans",
+"stage": "Top 8",
+"wins": 1,
+"losses": 1,
+"games": 2
+},
+{
+"civ": "Magyars",
+"stage": "Top 8",
+"wins": 1,
+"losses": 2,
+"games": 3
+},
+{
+"civ": "Sicilians",
+"stage": "Top 8",
+"wins": 2,
+"losses": 0,
+"games": 2
+},
+{
+"civ": "Franks",
+"stage": "Top 8",
+"wins": 1,
+"losses": 1,
+"games": 2
+},
+{
+"civ": "Bengalis",
+"stage": "Top 8",
+"wins": 1,
+"losses": 0,
+"games": 1
+},
+{
+"civ": "Goths",
+"stage": "Top 8",
+"wins": 1,
+"losses": 2,
+"games": 3
+},
+{
+"civ": "Lithuanians",
+"stage": "Top 8",
+"wins": 1,
+"losses": 0,
+"games": 1
+},
+{
+"civ": "Georgians",
+"stage": "Top 8",
+"wins": 1,
+"losses": 0,
+"games": 1
+},
+{
+"civ": "Spanish",
+"stage": "Top 8",
+"wins": 1,
+"losses": 2,
+"games": 3
+},
+{
+"civ": "Armenians",
+"stage": "Top 8",
+"wins": 0,
+"losses": 1,
+"games": 1
+},
+{
+"civ": "Hindustanis",
+"stage": "Top 8",
+"wins": 1,
+"losses": 1,
+"games": 2
+},
+{
+"civ": "Persians",
+"stage": "Top 8",
+"wins": 0,
+"losses": 2,
+"games": 2
+},
+{
+"civ": "Berbers",
+"stage": "Top 8",
+"wins": 0,
+"losses": 1,
+"games": 1
+},
+{
+"civ": "Teutons",
+"stage": "Top 8",
+"wins": 0,
+"losses": 1,
+"games": 1
+},
+{
+"civ": "Malay",
+"stage": "Top 8",
+"wins": 2,
+"losses": 1,
+"games": 3
+},
+{
+"civ": "Saracens",
+"stage": "Top 8",
+"wins": 2,
+"losses": 0,
+"games": 2
+},
+{
+"civ": "Burgundians",
+"stage": "Top 8",
+"wins": 1,
+"losses": 1,
+"games": 2
+},
+{
+"civ": "Japanese",
+"stage": "Top 8",
+"wins": 1,
+"losses": 1,
+"games": 2
+},
+{
+"civ": "Vikings",
+"stage": "Top 8",
+"wins": 1,
+"losses": 0,
+"games": 1
+},
+{
+"civ": "Byzantines",
+"stage": "Top 8",
+"wins": 0,
+"losses": 1,
+"games": 1
+},
+{
+"civ": "Dravidians",
+"stage": "Top 8",
+"wins": 1,
+"losses": 0,
+"games": 1
+},
+{
+"civ": "Mongols",
+"stage": "Top 8",
+"wins": 2,
+"losses": 0,
+"games": 2
+},
+{
+"civ": "Ethiopians",
+"stage": "Top 8",
+"wins": 0,
+"losses": 1,
+"games": 1
+},
+{
+"civ": "Bohemians",
+"stage": "Top 8",
+"wins": 0,
+"losses": 1,
+"games": 1
+},
+{
+"civ": "Bulgarians",
+"stage": "Top 8",
+"wins": 1,
+"losses": 0,
+"games": 1
+},
+{
+"civ": "Huns",
+"stage": "Top 8",
+"wins": 0,
+"losses": 1,
+"games": 1
+},
+{
+"civ": "Poles",
+"stage": "Top 8",
+"wins": 0,
+"losses": 1,
+"games": 1
+},
+{
+"civ": "Bohemians",
+"stage": "Grand Finals",
+"wins": 1,
+"losses": 0,
+"games": 1
+},
+{
+"civ": "Bulgarians",
+"stage": "Grand Finals",
+"wins": 0,
+"losses": 1,
+"games": 1
+},
+{
+"civ": "Lithuanians",
+"stage": "Grand Finals",
+"wins": 1,
+"losses": 0,
+"games": 1
+},
+{
+"civ": "Spanish",
+"stage": "Grand Finals",
+"wins": 0,
+"losses": 1,
+"games": 1
+},
+{
+"civ": "Sicilians",
+"stage": "Grand Finals",
+"wins": 1,
+"losses": 0,
+"games": 1
+},
+{
+"civ": "Romans",
+"stage": "Grand Finals",
+"wins": 0,
+"losses": 1,
+"games": 1
+},
+{
+"civ": "Hindustanis",
+"stage": "Grand Finals",
+"wins": 1,
+"losses": 0,
+"games": 1
+},
+{
+"civ": "Malay",
+"stage": "Grand Finals",
+"wins": 0,
+"losses": 1,
+"games": 1
+}
+],
+"civ_matchups": [
+{
+"winner": "Goths",
+"loser": "Burgundians",
+"games": 1
+},
+{
+"winner": "Khmer",
+"loser": "Persians",
+"games": 1
+},
+{
+"winner": "Byzantines",
+"loser": "Goths",
+"games": 1
+},
+{
+"winner": "Georgians",
+"loser": "Lithuanians",
+"games": 1
+},
+{
+"winner": "Bohemians",
+"loser": "Bengalis",
+"games": 1
+},
+{
+"winner": "Malians",
+"loser": "Ethiopians",
+"games": 1
+},
+{
+"winner": "Spanish",
+"loser": "Bohemians",
+"games": 1
+},
+{
+"winner": "Mongols",
+"loser": "Georgians",
+"games": 2
+},
+{
+"winner": "Britons",
+"loser": "Malay",
+"games": 1
+},
+{
+"winner": "Ethiopians",
+"loser": "Incas",
+"games": 1
+},
+{
+"winner": "Khmer",
+"loser": "Mayans",
+"games": 1
+},
+{
+"winner": "Malay",
+"loser": "Italians",
+"games": 1
+},
+{
+"winner": "Huns",
+"loser": "Malians",
+"games": 1
+},
+{
+"winner": "Cumans",
+"loser": "Ethiopians",
+"games": 1
+},
+{
+"winner": "Byzantines",
+"loser": "Romans",
+"games": 1
+},
+{
+"winner": "Incas",
+"loser": "Koreans",
+"games": 1
+},
+{
+"winner": "Dravidians",
+"loser": "Berbers",
+"games": 1
+},
+{
+"winner": "Goths",
+"loser": "Persians",
+"games": 2
+},
+{
+"winner": "Armenians",
+"loser": "Ethiopians",
+"games": 1
+},
+{
+"winner": "Berbers",
+"loser": "Tatars",
+"games": 1
+},
+{
+"winner": "Romans",
+"loser": "Britons",
+"games": 1
+},
+{
+"winner": "Turks",
+"loser": "Spanish",
+"games": 1
+},
+{
+"winner": "Franks",
+"loser": "Huns",
+"games": 1
+},
+{
+"winner": "Georgians",
+"loser": "Hindustanis",
+"games": 2
+},
+{
+"winner": "Cumans",
+"loser": "Japanese",
+"games": 1
+},
+{
+"winner": "Byzantines",
+"loser": "Gurjaras",
+"games": 1
+},
+{
+"winner": "Hindustanis",
+"loser": "Khmer",
+"games": 2
+},
+{
+"winner": "Gurjaras",
+"loser": "Burgundians",
+"games": 1
+},
+{
+"winner": "Lithuanians",
+"loser": "Koreans",
+"games": 1
+},
+{
+"winner": "Romans",
+"loser": "Huns",
+"games": 2
+},
+{
+"winner": "Tatars",
+"loser": "Portuguese",
+"games": 1
+},
+{
+"winner": "Georgians",
+"loser": "Poles",
+"games": 1
+},
+{
+"winner": "Khmer",
+"loser": "Mongols",
+"games": 2
+},
+{
+"winner": "Bengalis",
+"loser": "Spanish",
+"games": 1
+},
+{
+"winner": "Berbers",
+"loser": "Armenians",
+"games": 1
+},
+{
+"winner": "Saracens",
+"loser": "Georgians",
+"games": 1
+},
+{
+"winner": "Mongols",
+"loser": "Persians",
+"games": 1
+},
+{
+"winner": "Byzantines",
+"loser": "Khmer",
+"games": 1
+},
+{
+"winner": "Dravidians",
+"loser": "Italians",
+"games": 1
+},
+{
+"winner": "Incas",
+"loser": "Malians",
+"games": 3
+},
+{
+"winner": "Ethiopians",
+"loser": "Byzantines",
+"games": 1
+},
+{
+"winner": "Georgians",
+"loser": "Byzantines",
+"games": 1
+},
+{
+"winner": "Romans",
+"loser": "Cumans",
+"games": 1
+},
+{
+"winner": "Khmer",
+"loser": "Sicilians",
+"games": 1
+},
+{
+"winner": "Huns",
+"loser": "Ethiopians",
+"games": 1
+},
+{
+"winner": "Spanish",
+"loser": "Sicilians",
+"games": 1
+},
+{
+"winner": "Malay",
+"loser": "Berbers",
+"games": 1
+},
+{
+"winner": "Spanish",
+"loser": "Berbers",
+"games": 1
+},
+{
+"winner": "Romans",
+"loser": "Burgundians",
+"games": 1
+},
+{
+"winner": "Poles",
+"loser": "Bohemians",
+"games": 1
+},
+{
+"winner": "Bengalis",
+"loser": "Burmese",
+"games": 1
+},
+{
+"winner": "Sicilians",
+"loser": "Gurjaras",
+"games": 1
+},
+{
+"winner": "Romans",
+"loser": "Hindustanis",
+"games": 2
+},
+{
+"winner": "Cumans",
+"loser": "Portuguese",
+"games": 1
+},
+{
+"winner": "Gurjaras",
+"loser": "Magyars",
+"games": 1
+},
+{
+"winner": "Britons",
+"loser": "Persians",
+"games": 1
+},
+{
+"winner": "Franks",
+"loser": "Bohemians",
+"games": 2
+},
+{
+"winner": "Burgundians",
+"loser": "Cumans",
+"games": 1
+},
+{
+"winner": "Burgundians",
+"loser": "Bulgarians",
+"games": 1
+},
+{
+"winner": "Hindustanis",
+"loser": "Tatars",
+"games": 1
+},
+{
+"winner": "Malay",
+"loser": "Persians",
+"games": 1
+},
+{
+"winner": "Saracens",
+"loser": "Mongols",
+"games": 1
+},
+{
+"winner": "Malians",
+"loser": "Bohemians",
+"games": 1
+},
+{
+"winner": "Hindustanis",
+"loser": "Bengalis",
+"games": 1
+},
+{
+"winner": "Japanese",
+"loser": "Vietnamese",
+"games": 1
+},
+{
+"winner": "Franks",
+"loser": "Spanish",
+"games": 2
+},
+{
+"winner": "Berbers",
+"loser": "Hindustanis",
+"games": 1
+},
+{
+"winner": "Huns",
+"loser": "Britons",
+"games": 1
+},
+{
+"winner": "Burgundians",
+"loser": "Bohemians",
+"games": 2
+},
+{
+"winner": "Sicilians",
+"loser": "Byzantines",
+"games": 1
+},
+{
+"winner": "Koreans",
+"loser": "Italians",
+"games": 1
+},
+{
+"winner": "Romans",
+"loser": "Ethiopians",
+"games": 1
+},
+{
+"winner": "Byzantines",
+"loser": "Britons",
+"games": 1
+},
+{
+"winner": "Khmer",
+"loser": "Ethiopians",
+"games": 1
+},
+{
+"winner": "Incas",
+"loser": "Mayans",
+"games": 1
+},
+{
+"winner": "Spanish",
+"loser": "Poles",
+"games": 1
+},
+{
+"winner": "Mongols",
+"loser": "Malay",
+"games": 1
+},
+{
+"winner": "Turks",
+"loser": "Georgians",
+"games": 1
+},
+{
+"winner": "Cumans",
+"loser": "Lithuanians",
+"games": 1
+},
+{
+"winner": "Slavs",
+"loser": "Gurjaras",
+"games": 1
+},
+{
+"winner": "Hindustanis",
+"loser": "Magyars",
+"games": 1
+},
+{
+"winner": "Hindustanis",
+"loser": "Cumans",
+"games": 2
+},
+{
+"winner": "Japanese",
+"loser": "Romans",
+"games": 1
+},
+{
+"winner": "Huns",
+"loser": "Portuguese",
+"games": 1
+},
+{
+"winner": "Tatars",
+"loser": "Burgundians",
+"games": 1
+},
+{
+"winner": "Malay",
+"loser": "Franks",
+"games": 1
+},
+{
+"winner": "Persians",
+"loser": "Britons",
+"games": 1
+},
+{
+"winner": "Hindustanis",
+"loser": "Saracens",
+"games": 1
+},
+{
+"winner": "Mongols",
+"loser": "Byzantines",
+"games": 1
+},
+{
+"winner": "Bohemians",
+"loser": "Georgians",
+"games": 1
+},
+{
+"winner": "Japanese",
+"loser": "Goths",
+"games": 1
+},
+{
+"winner": "Mongols",
+"loser": "Saracens",
+"games": 1
+},
+{
+"winner": "Incas",
+"loser": "Malay",
+"games": 1
+},
+{
+"winner": "Berbers",
+"loser": "Malians",
+"games": 1
+},
+{
+"winner": "Dravidians",
+"loser": "Vikings",
+"games": 1
+},
+{
+"winner": "Persians",
+"loser": "Vietnamese",
+"games": 1
+},
+{
+"winner": "Lithuanians",
+"loser": "Ethiopians",
+"games": 2
+},
+{
+"winner": "Britons",
+"loser": "Romans",
+"games": 1
+},
+{
+"winner": "Georgians",
+"loser": "Vietnamese",
+"games": 1
+},
+{
+"winner": "Portuguese",
+"loser": "Ethiopians",
+"games": 1
+},
+{
+"winner": "Spanish",
+"loser": "Goths",
+"games": 1
+},
+{
+"winner": "Huns",
+"loser": "Koreans",
+"games": 1
+},
+{
+"winner": "Bengalis",
+"loser": "Georgians",
+"games": 1
+},
+{
+"winner": "Goths",
+"loser": "Spanish",
+"games": 1
+},
+{
+"winner": "Saracens",
+"loser": "Turks",
+"games": 2
+},
+{
+"winner": "Mongols",
+"loser": "Spanish",
+"games": 1
+},
+{
+"winner": "Armenians",
+"loser": "Romans",
+"games": 1
+},
+{
+"winner": "Japanese",
+"loser": "Sicilians",
+"games": 1
+},
+{
+"winner": "Italians",
+"loser": "Burgundians",
+"games": 1
+},
+{
+"winner": "Gurjaras",
+"loser": "Bohemians",
+"games": 1
+},
+{
+"winner": "Japanese",
+"loser": "Celts",
+"games": 1
+},
+{
+"winner": "Bengalis",
+"loser": "Khmer",
+"games": 1
+},
+{
+"winner": "Ethiopians",
+"loser": "Britons",
+"games": 1
+},
+{
+"winner": "Malians",
+"loser": "Burgundians",
+"games": 1
+},
+{
+"winner": "Franks",
+"loser": "Chinese",
+"games": 1
+},
+{
+"winner": "Mongols",
+"loser": "Ethiopians",
+"games": 3
+},
+{
+"winner": "Romans",
+"loser": "Byzantines",
+"games": 1
+},
+{
+"winner": "Huns",
+"loser": "Georgians",
+"games": 1
+},
+{
+"winner": "Britons",
+"loser": "Ethiopians",
+"games": 1
+},
+{
+"winner": "Franks",
+"loser": "Bengalis",
+"games": 1
+},
+{
+"winner": "Japanese",
+"loser": "Khmer",
+"games": 1
+},
+{
+"winner": "Cumans",
+"loser": "Byzantines",
+"games": 1
+},
+{
+"winner": "Portuguese",
+"loser": "Byzantines",
+"games": 1
+},
+{
+"winner": "Dravidians",
+"loser": "Georgians",
+"games": 1
+},
+{
+"winner": "Incas",
+"loser": "Khmer",
+"games": 1
+},
+{
+"winner": "Franks",
+"loser": "Italians",
+"games": 1
+},
+{
+"winner": "Georgians",
+"loser": "Goths",
+"games": 1
+},
+{
+"winner": "Berbers",
+"loser": "Turks",
+"games": 1
+},
+{
+"winner": "Goths",
+"loser": "Britons",
+"games": 1
+},
+{
+"winner": "Goths",
+"loser": "Franks",
+"games": 1
+},
+{
+"winner": "Saracens",
+"loser": "Sicilians",
+"games": 1
+},
+{
+"winner": "Huns",
+"loser": "Mongols",
+"games": 1
+},
+{
+"winner": "Japanese",
+"loser": "Lithuanians",
+"games": 1
+},
+{
+"winner": "Khmer",
+"loser": "Franks",
+"games": 1
+},
+{
+"winner": "Goths",
+"loser": "Cumans",
+"games": 1
+},
+{
+"winner": "Berbers",
+"loser": "Gurjaras",
+"games": 1
+},
+{
+"winner": "Turks",
+"loser": "Bengalis",
+"games": 1
+},
+{
+"winner": "Berbers",
+"loser": "Georgians",
+"games": 1
+},
+{
+"winner": "Tatars",
+"loser": "Sicilians",
+"games": 1
+},
+{
+"winner": "Romans",
+"loser": "Portuguese",
+"games": 1
+},
+{
+"winner": "Khmer",
+"loser": "Turks",
+"games": 1
+},
+{
+"winner": "Cumans",
+"loser": "Magyars",
+"games": 1
+},
+{
+"winner": "Sicilians",
+"loser": "Franks",
+"games": 1
+},
+{
+"winner": "Bengalis",
+"loser": "Goths",
+"games": 1
+},
+{
+"winner": "Lithuanians",
+"loser": "Romans",
+"games": 1
+},
+{
+"winner": "Georgians",
+"loser": "Incas",
+"games": 1
+},
+{
+"winner": "Spanish",
+"loser": "Armenians",
+"games": 1
+},
+{
+"winner": "Magyars",
+"loser": "Persians",
+"games": 1
+},
+{
+"winner": "Sicilians",
+"loser": "Berbers",
+"games": 1
+},
+{
+"winner": "Romans",
+"loser": "Teutons",
+"games": 1
+},
+{
+"winner": "Malay",
+"loser": "Incas",
+"games": 1
+},
+{
+"winner": "Saracens",
+"loser": "Portuguese",
+"games": 1
+},
+{
+"winner": "Romans",
+"loser": "Khmer",
+"games": 1
+},
+{
+"winner": "Incas",
+"loser": "Burgundians",
+"games": 1
+},
+{
+"winner": "Japanese",
+"loser": "Malay",
+"games": 1
+},
+{
+"winner": "Vikings",
+"loser": "Byzantines",
+"games": 1
+},
+{
+"winner": "Dravidians",
+"loser": "Spanish",
+"games": 1
+},
+{
+"winner": "Romans",
+"loser": "Goths",
+"games": 1
+},
+{
+"winner": "Bulgarians",
+"loser": "Japanese",
+"games": 1
+},
+{
+"winner": "Romans",
+"loser": "Magyars",
+"games": 1
+},
+{
+"winner": "Hindustanis",
+"loser": "Huns",
+"games": 1
+},
+{
+"winner": "Mongols",
+"loser": "Cumans",
+"games": 1
+},
+{
+"winner": "Malay",
+"loser": "Poles",
+"games": 1
+},
+{
+"winner": "Bohemians",
+"loser": "Bulgarians",
+"games": 1
+},
+{
+"winner": "Lithuanians",
+"loser": "Spanish",
+"games": 1
+},
+{
+"winner": "Sicilians",
+"loser": "Romans",
+"games": 1
+},
+{
+"winner": "Hindustanis",
+"loser": "Malay",
+"games": 1
+}
+],
+"civ_map": [
+{
+"civ": "Goths",
+"map": "Dzong",
+"wins": 2,
+"losses": 1
+},
+{
+"civ": "Burgundians",
+"map": "Dzong",
+"wins": 0,
+"losses": 2
+},
+{
+"civ": "Khmer",
+"map": "Copenhagen",
+"wins": 3,
+"losses": 1
+},
+{
+"civ": "Persians",
+"map": "Copenhagen",
+"wins": 0,
+"losses": 2
+},
+{
+"civ": "Byzantines",
+"map": "Copenhagen",
+"wins": 3,
+"losses": 5
+},
+{
+"civ": "Goths",
+"map": "Copenhagen",
+"wins": 2,
+"losses": 1
+},
+{
+"civ": "Georgians",
+"map": "Wings",
+"wins": 3,
+"losses": 0
+},
+{
+"civ": "Lithuanians",
+"map": "Wings",
+"wins": 1,
+"losses": 1
+},
+{
+"civ": "Bohemians",
+"map": "Dzong",
+"wins": 1,
+"losses": 2
+},
+{
+"civ": "Bengalis",
+"map": "Dzong",
+"wins": 1,
+"losses": 3
+},
+{
+"civ": "Malians",
+"map": "Sidewinder",
+"wins": 2,
+"losses": 0
+},
+{
+"civ": "Ethiopians",
+"map": "Sidewinder",
+"wins": 0,
+"losses": 2
+},
+{
+"civ": "Spanish",
+"map": "Dzong",
+"wins": 3,
+"losses": 3
+},
+{
+"civ": "Mongols",
+"map": "Copenhagen",
+"wins": 1,
+"losses": 1
+},
+{
+"civ": "Georgians",
+"map": "Copenhagen",
+"wins": 0,
+"losses": 2
+},
+{
+"civ": "Britons",
+"map": "Triple Tunnel",
+"wins": 1,
+"losses": 1
+},
+{
+"civ": "Malay",
+"map": "Triple Tunnel",
+"wins": 1,
+"losses": 2
+},
+{
+"civ": "Ethiopians",
+"map": "Wings",
+"wins": 1,
+"losses": 2
+},
+{
+"civ": "Incas",
+"map": "Wings",
+"wins": 2,
+"losses": 1
+},
+{
+"civ": "Khmer",
+"map": "Desert Paradise",
+"wins": 1,
+"losses": 0
+},
+{
+"civ": "Mayans",
+"map": "Desert Paradise",
+"wins": 0,
+"losses": 1
+},
+{
+"civ": "Malay",
+"map": "Evacuation",
+"wins": 2,
+"losses": 0
+},
+{
+"civ": "Italians",
+"map": "Evacuation",
+"wins": 0,
+"losses": 1
+},
+{
+"civ": "Huns",
+"map": "Nomad Meadow",
+"wins": 6,
+"losses": 2
+},
+{
+"civ": "Malians",
+"map": "Nomad Meadow",
+"wins": 0,
+"losses": 2
+},
+{
+"civ": "Cumans",
+"map": "Dzong",
+"wins": 2,
+"losses": 1
+},
+{
+"civ": "Ethiopians",
+"map": "Dzong",
+"wins": 0,
+"losses": 1
+},
+{
+"civ": "Byzantines",
+"map": "Evacuation",
+"wins": 2,
+"losses": 2
+},
+{
+"civ": "Romans",
+"map": "Evacuation",
+"wins": 0,
+"losses": 1
+},
+{
+"civ": "Incas",
+"map": "Nomad Meadow",
+"wins": 4,
+"losses": 0
+},
+{
+"civ": "Koreans",
+"map": "Nomad Meadow",
+"wins": 1,
+"losses": 2
+},
+{
+"civ": "Dravidians",
+"map": "Copenhagen",
+"wins": 3,
+"losses": 0
+},
+{
+"civ": "Berbers",
+"map": "Copenhagen",
+"wins": 0,
+"losses": 1
+},
+{
+"civ": "Armenians",
+"map": "Sidewinder",
+"wins": 2,
+"losses": 0
+},
+{
+"civ": "Berbers",
+"map": "Nomad Meadow",
+"wins": 3,
+"losses": 1
+},
+{
+"civ": "Tatars",
+"map": "Nomad Meadow",
+"wins": 0,
+"losses": 1
+},
+{
+"civ": "Romans",
+"map": "Triple Tunnel",
+"wins": 2,
+"losses": 0
+},
+{
+"civ": "Turks",
+"map": "Copenhagen",
+"wins": 1,
+"losses": 1
+},
+{
+"civ": "Spanish",
+"map": "Copenhagen",
+"wins": 1,
+"losses": 2
+},
+{
+"civ": "Franks",
+"map": "Nomad Meadow",
+"wins": 2,
+"losses": 0
+},
+{
+"civ": "Georgians",
+"map": "Triple Tunnel",
+"wins": 1,
+"losses": 1
+},
+{
+"civ": "Hindustanis",
+"map": "Triple Tunnel",
+"wins": 1,
+"losses": 2
+},
+{
+"civ": "Cumans",
+"map": "Desert Paradise",
+"wins": 2,
+"losses": 1
+},
+{
+"civ": "Japanese",
+"map": "Desert Paradise",
+"wins": 0,
+"losses": 1
+},
+{
+"civ": "Gurjaras",
+"map": "Copenhagen",
+"wins": 2,
+"losses": 1
+},
+{
+"civ": "Hindustanis",
+"map": "Nomad Meadow",
+"wins": 2,
+"losses": 0
+},
+{
+"civ": "Khmer",
+"map": "Nomad Meadow",
+"wins": 0,
+"losses": 1
+},
+{
+"civ": "Burgundians",
+"map": "Copenhagen",
+"wins": 2,
+"losses": 3
+},
+{
+"civ": "Lithuanians",
+"map": "End of Silkroad",
+"wins": 1,
+"losses": 0
+},
+{
+"civ": "Koreans",
+"map": "End of Silkroad",
+"wins": 0,
+"losses": 1
+},
+{
+"civ": "Romans",
+"map": "Desert Paradise",
+"wins": 3,
+"losses": 1
+},
+{
+"civ": "Huns",
+"map": "Desert Paradise",
+"wins": 0,
+"losses": 1
+},
+{
+"civ": "Tatars",
+"map": "Coastal Forest",
+"wins": 2,
+"losses": 0
+},
+{
+"civ": "Portuguese",
+"map": "Coastal Forest",
+"wins": 0,
+"losses": 1
+},
+{
+"civ": "Georgians",
+"map": "End of Silkroad",
+"wins": 1,
+"losses": 2
+},
+{
+"civ": "Poles",
+"map": "End of Silkroad",
+"wins": 0,
+"losses": 1
+},
+{
+"civ": "Khmer",
+"map": "Wings",
+"wins": 3,
+"losses": 3
+},
+{
+"civ": "Mongols",
+"map": "Wings",
+"wins": 0,
+"losses": 1
+},
+{
+"civ": "Berbers",
+"map": "Desert Paradise",
+"wins": 3,
+"losses": 0
+},
+{
+"civ": "Armenians",
+"map": "Desert Paradise",
+"wins": 0,
+"losses": 1
+},
+{
+"civ": "Saracens",
+"map": "End of Silkroad",
+"wins": 2,
+"losses": 0
+},
+{
+"civ": "Mongols",
+"map": "Coastal Forest",
+"wins": 2,
+"losses": 0
+},
+{
+"civ": "Persians",
+"map": "Coastal Forest",
+"wins": 1,
+"losses": 2
+},
+{
+"civ": "Hindustanis",
+"map": "Wings",
+"wins": 1,
+"losses": 2
+},
+{
+"civ": "Dravidians",
+"map": "Desert Paradise",
+"wins": 1,
+"losses": 0
+},
+{
+"civ": "Italians",
+"map": "Desert Paradise",
+"wins": 0,
+"losses": 1
+},
+{
+"civ": "Ethiopians",
+"map": "Copenhagen",
+"wins": 1,
+"losses": 2
+},
+{
+"civ": "Georgians",
+"map": "Coastal Forest",
+"wins": 1,
+"losses": 0
+},
+{
+"civ": "Byzantines",
+"map": "Coastal Forest",
+"wins": 0,
+"losses": 1
+},
+{
+"civ": "Sicilians",
+"map": "Wings",
+"wins": 2,
+"losses": 1
+},
+{
+"civ": "Ethiopians",
+"map": "Nomad Meadow",
+"wins": 0,
+"losses": 1
+},
+{
+"civ": "Sicilians",
+"map": "Copenhagen",
+"wins": 1,
+"losses": 2
+},
+{
+"civ": "Berbers",
+"map": "Triple Tunnel",
+"wins": 0,
+"losses": 1
+},
+{
+"civ": "Spanish",
+"map": "Nomad Meadow",
+"wins": 1,
+"losses": 1
+},
+{
+"civ": "Romans",
+"map": "Dzong",
+"wins": 1,
+"losses": 0
+},
+{
+"civ": "Poles",
+"map": "Triple Tunnel",
+"wins": 1,
+"losses": 0
+},
+{
+"civ": "Bohemians",
+"map": "Triple Tunnel",
+"wins": 1,
+"losses": 1
+},
+{
+"civ": "Bengalis",
+"map": "Sidewinder",
+"wins": 2,
+"losses": 0
+},
+{
+"civ": "Burmese",
+"map": "Sidewinder",
+"wins": 0,
+"losses": 1
+},
+{
+"civ": "Sicilians",
+"map": "End of Silkroad",
+"wins": 1,
+"losses": 0
+},
+{
+"civ": "Gurjaras",
+"map": "End of Silkroad",
+"wins": 0,
+"losses": 1
+},
+{
+"civ": "Romans",
+"map": "Wings",
+"wins": 3,
+"losses": 0
+},
+{
+"civ": "Hindustanis",
+"map": "Sidewinder",
+"wins": 2,
+"losses": 0
+},
+{
+"civ": "Khmer",
+"map": "Sidewinder",
+"wins": 0,
+"losses": 2
+},
+{
+"civ": "Portuguese",
+"map": "Dzong",
+"wins": 0,
+"losses": 1
+},
+{
+"civ": "Gurjaras",
+"map": "Coastal Forest",
+"wins": 1,
+"losses": 1
+},
+{
+"civ": "Magyars",
+"map": "Coastal Forest",
+"wins": 0,
+"losses": 1
+},
+{
+"civ": "Britons",
+"map": "Coastal Forest",
+"wins": 2,
+"losses": 0
+},
+{
+"civ": "Franks",
+"map": "Copenhagen",
+"wins": 1,
+"losses": 2
+},
+{
+"civ": "Bohemians",
+"map": "Copenhagen",
+"wins": 0,
+"losses": 3
+},
+{
+"civ": "Burgundians",
+"map": "Triple Tunnel",
+"wins": 1,
+"losses": 0
+},
+{
+"civ": "Cumans",
+"map": "Triple Tunnel",
+"wins": 0,
+"losses": 1
+},
+{
+"civ": "Bulgarians",
+"map": "Copenhagen",
+"wins": 0,
+"losses": 1
+},
+{
+"civ": "Tatars",
+"map": "Triple Tunnel",
+"wins": 0,
+"losses": 1
+},
+{
+"civ": "Persians",
+"map": "Evacuation",
+"wins": 1,
+"losses": 1
+},
+{
+"civ": "Mongols",
+"map": "End of Silkroad",
+"wins": 0,
+"losses": 1
+},
+{
+"civ": "Bohemians",
+"map": "Sidewinder",
+"wins": 0,
+"losses": 1
+},
+{
+"civ": "Hindustanis",
+"map": "Copenhagen",
+"wins": 1,
+"losses": 0
+},
+{
+"civ": "Bengalis",
+"map": "Copenhagen",
+"wins": 1,
+"losses": 1
+},
+{
+"civ": "Japanese",
+"map": "Coastal Forest",
+"wins": 2,
+"losses": 0
+},
+{
+"civ": "Vietnamese",
+"map": "Coastal Forest",
+"wins": 0,
+"losses": 2
+},
+{
+"civ": "Franks",
+"map": "Dzong",
+"wins": 3,
+"losses": 1
+},
+{
+"civ": "Hindustanis",
+"map": "Desert Paradise",
+"wins": 1,
+"losses": 1
+},
+{
+"civ": "Huns",
+"map": "Dzong",
+"wins": 1,
+"losses": 0
+},
+{
+"civ": "Britons",
+"map": "Dzong",
+"wins": 0,
+"losses": 1
+},
+{
+"civ": "Italians",
+"map": "Nomad Meadow",
+"wins": 0,
+"losses": 1
+},
+{
+"civ": "Ethiopians",
+"map": "Desert Paradise",
+"wins": 1,
+"losses": 1
+},
+{
+"civ": "Britons",
+"map": "Evacuation",
+"wins": 0,
+"losses": 2
+},
+{
+"civ": "Mayans",
+"map": "Nomad Meadow",
+"wins": 0,
+"losses": 1
+},
+{
+"civ": "Poles",
+"map": "Dzong",
+"wins": 0,
+"losses": 1
+},
+{
+"civ": "Mongols",
+"map": "Nomad Meadow",
+"wins": 2,
+"losses": 1
+},
+{
+"civ": "Malay",
+"map": "Nomad Meadow",
+"wins": 0,
+"losses": 2
+},
+{
+"civ": "Turks",
+"map": "End of Silkroad",
+"wins": 1,
+"losses": 0
+},
+{
+"civ": "Lithuanians",
+"map": "Desert Paradise",
+"wins": 0,
+"losses": 1
+},
+{
+"civ": "Slavs",
+"map": "Coastal Forest",
+"wins": 1,
+"losses": 0
+},
+{
+"civ": "Magyars",
+"map": "Wings",
+"wins": 0,
+"losses": 1
+},
+{
+"civ": "Hindustanis",
+"map": "Dzong",
+"wins": 1,
+"losses": 0
+},
+{
+"civ": "Romans",
+"map": "Coastal Forest",
+"wins": 0,
+"losses": 2
+},
+{
+"civ": "Portuguese",
+"map": "Nomad Meadow",
+"wins": 0,
+"losses": 1
+},
+{
+"civ": "Tatars",
+"map": "Desert Paradise",
+"wins": 1,
+"losses": 0
+},
+{
+"civ": "Burgundians",
+"map": "Desert Paradise",
+"wins": 0,
+"losses": 1
+},
+{
+"civ": "Malay",
+"map": "Copenhagen",
+"wins": 1,
+"losses": 0
+},
+{
+"civ": "Saracens",
+"map": "Desert Paradise",
+"wins": 0,
+"losses": 1
+},
+{
+"civ": "Mongols",
+"map": "Evacuation",
+"wins": 3,
+"losses": 0
+},
+{
+"civ": "Japanese",
+"map": "Triple Tunnel",
+"wins": 4,
+"losses": 1
+},
+{
+"civ": "Goths",
+"map": "Triple Tunnel",
+"wins": 0,
+"losses": 1
+},
+{
+"civ": "Cumans",
+"map": "Sidewinder",
+"wins": 0,
+"losses": 2
+},
+{
+"civ": "Saracens",
+"map": "Evacuation",
+"wins": 0,
+"losses": 1
+},
+{
+"civ": "Malians",
+"map": "Desert Paradise",
+"wins": 0,
+"losses": 1
+},
+{
+"civ": "Vikings",
+"map": "Copenhagen",
+"wins": 0,
+"losses": 1
+},
+{
+"civ": "Britons",
+"map": "Desert Paradise",
+"wins": 1,
+"losses": 1
+},
+{
+"civ": "Georgians",
+"map": "Nomad Meadow",
+"wins": 1,
+"losses": 2
+},
+{
+"civ": "Vietnamese",
+"map": "Nomad Meadow",
+"wins": 0,
+"losses": 1
+},
+{
+"civ": "Malians",
+"map": "Wings",
+"wins": 0,
+"losses": 1
+},
+{
+"civ": "Portuguese",
+"map": "Copenhagen",
+"wins": 2,
+"losses": 1
+},
+{
+"civ": "Goths",
+"map": "End of Silkroad",
+"wins": 1,
+"losses": 0
+},
+{
+"civ": "Spanish",
+"map": "End of Silkroad",
+"wins": 0,
+"losses": 1
+},
+{
+"civ": "Saracens",
+"map": "Copenhagen",
+"wins": 3,
+"losses": 0
+},
+{
+"civ": "Romans",
+"map": "Sidewinder",
+"wins": 0,
+"losses": 1
+},
+{
+"civ": "Sicilians",
+"map": "Triple Tunnel",
+"wins": 0,
+"losses": 1
+},
+{
+"civ": "Italians",
+"map": "Copenhagen",
+"wins": 1,
+"losses": 0
+},
+{
+"civ": "Japanese",
+"map": "Evacuation",
+"wins": 1,
+"losses": 0
+},
+{
+"civ": "Celts",
+"map": "Evacuation",
+"wins": 0,
+"losses": 1
+},
+{
+"civ": "Malians",
+"map": "Copenhagen",
+"wins": 1,
+"losses": 0
+},
+{
+"civ": "Chinese",
+"map": "Nomad Meadow",
+"wins": 0,
+"losses": 1
+},
+{
+"civ": "Ethiopians",
+"map": "Evacuation",
+"wins": 0,
+"losses": 1
+},
+{
+"civ": "Romans",
+"map": "Copenhagen",
+"wins": 1,
+"losses": 0
+},
+{
+"civ": "Mongols",
+"map": "Desert Paradise",
+"wins": 1,
+"losses": 0
+},
+{
+"civ": "Georgians",
+"map": "Desert Paradise",
+"wins": 0,
+"losses": 1
+},
+{
+"civ": "Ethiopians",
+"map": "Coastal Forest",
+"wins": 0,
+"losses": 2
+},
+{
+"civ": "Japanese",
+"map": "Wings",
+"wins": 1,
+"losses": 0
+},
+{
+"civ": "Cumans",
+"map": "Copenhagen",
+"wins": 1,
+"losses": 0
+},
+{
+"civ": "Dravidians",
+"map": "Evacuation",
+"wins": 1,
+"losses": 0
+},
+{
+"civ": "Georgians",
+"map": "Evacuation",
+"wins": 0,
+"losses": 1
+},
+{
+"civ": "Franks",
+"map": "Triple Tunnel",
+"wins": 1,
+"losses": 0
+},
+{
+"civ": "Italians",
+"map": "Triple Tunnel",
+"wins": 0,
+"losses": 1
+},
+{
+"civ": "Lithuanians",
+"map": "Copenhagen",
+"wins": 1,
+"losses": 0
+},
+{
+"civ": "Goths",
+"map": "Wings",
+"wins": 0,
+"losses": 1
+},
+{
+"civ": "Turks",
+"map": "Nomad Meadow",
+"wins": 0,
+"losses": 1
+},
+{
+"civ": "Britons",
+"map": "Copenhagen",
+"wins": 0,
+"losses": 1
+},
+{
+"civ": "Lithuanians",
+"map": "Triple Tunnel",
+"wins": 0,
+"losses": 1
+},
+{
+"civ": "Goths",
+"map": "Sidewinder",
+"wins": 1,
+"losses": 0
+},
+{
+"civ": "Berbers",
+"map": "Evacuation",
+"wins": 1,
+"losses": 0
+},
+{
+"civ": "Gurjaras",
+"map": "Evacuation",
+"wins": 0,
+"losses": 1
+},
+{
+"civ": "Turks",
+"map": "Dzong",
+"wins": 1,
+"losses": 1
+},
+{
+"civ": "Huns",
+"map": "Wings",
+"wins": 0,
+"losses": 1
+},
+{
+"civ": "Sicilians",
+"map": "Coastal Forest",
+"wins": 1,
+"losses": 1
+},
+{
+"civ": "Incas",
+"map": "Roman Wall",
+"wins": 2,
+"losses": 2
+},
+{
+"civ": "Malians",
+"map": "Roman Wall",
+"wins": 0,
+"losses": 1
+},
+{
+"civ": "Romans",
+"map": "Steppe",
+"wins": 1,
+"losses": 0
+},
+{
+"civ": "Portuguese",
+"map": "Steppe",
+"wins": 0,
+"losses": 1
+},
+{
+"civ": "Khmer",
+"map": "ZeWall",
+"wins": 1,
+"losses": 0
+},
+{
+"civ": "Turks",
+"map": "ZeWall",
+"wins": 0,
+"losses": 1
+},
+{
+"civ": "Cumans",
+"map": "Roman Wall",
+"wins": 1,
+"losses": 0
+},
+{
+"civ": "Magyars",
+"map": "Roman Wall",
+"wins": 1,
+"losses": 2
+},
+{
+"civ": "Franks",
+"map": "Wings",
+"wins": 0,
+"losses": 1
+},
+{
+"civ": "Bengalis",
+"map": "ZeWall",
+"wins": 1,
+"losses": 0
+},
+{
+"civ": "Goths",
+"map": "ZeWall",
+"wins": 1,
+"losses": 1
+},
+{
+"civ": "Lithuanians",
+"map": "Tremor",
+"wins": 1,
+"losses": 0
+},
+{
+"civ": "Romans",
+"map": "Tremor",
+"wins": 0,
+"losses": 1
+},
+{
+"civ": "Georgians",
+"map": "Roman Wall",
+"wins": 1,
+"losses": 0
+},
+{
+"civ": "Spanish",
+"map": "ZeWall",
+"wins": 1,
+"losses": 1
+},
+{
+"civ": "Armenians",
+"map": "ZeWall",
+"wins": 0,
+"losses": 1
+},
+{
+"civ": "Persians",
+"map": "Roman Wall",
+"wins": 0,
+"losses": 1
+},
+{
+"civ": "Berbers",
+"map": "Wings",
+"wins": 0,
+"losses": 1
+},
+{
+"civ": "Romans",
+"map": "Nomad Meadow",
+"wins": 1,
+"losses": 0
+},
+{
+"civ": "Teutons",
+"map": "Nomad Meadow",
+"wins": 0,
+"losses": 1
+},
+{
+"civ": "Malay",
+"map": "Roman Wall",
+"wins": 1,
+"losses": 0
+},
+{
+"civ": "Burgundians",
+"map": "Roman Wall",
+"wins": 0,
+"losses": 1
+},
+{
+"civ": "Vikings",
+"map": "Evacuation",
+"wins": 1,
+"losses": 0
+},
+{
+"civ": "Persians",
+"map": "ZeWall",
+"wins": 0,
+"losses": 1
+},
+{
+"civ": "Mongols",
+"map": "Roman Wall",
+"wins": 1,
+"losses": 0
+},
+{
+"civ": "Ethiopians",
+"map": "Roman Wall",
+"wins": 0,
+"losses": 1
+},
+{
+"civ": "Burgundians",
+"map": "ZeWall",
+"wins": 1,
+"losses": 0
+},
+{
+"civ": "Bohemians",
+"map": "ZeWall",
+"wins": 0,
+"losses": 1
+},
+{
+"civ": "Saracens",
+"map": "Dzong",
+"wins": 1,
+"losses": 0
+},
+{
+"civ": "Romans",
+"map": "Low Tide",
+"wins": 1,
+"losses": 0
+},
+{
+"civ": "Goths",
+"map": "Low Tide",
+"wins": 0,
+"losses": 1
+},
+{
+"civ": "Bulgarians",
+"map": "Triple Tunnel",
+"wins": 1,
+"losses": 0
+},
+{
+"civ": "Romans",
+"map": "Roman Wall",
+"wins": 1,
+"losses": 0
+},
+{
+"civ": "Mongols",
+"map": "Steppe",
+"wins": 1,
+"losses": 0
+},
+{
+"civ": "Cumans",
+"map": "Steppe",
+"wins": 0,
+"losses": 1
+},
+{
+"civ": "Franks",
+"map": "ZeWall",
+"wins": 1,
+"losses": 0
+},
+{
+"civ": "Malay",
+"map": "Tremor",
+"wins": 1,
+"losses": 0
+},
+{
+"civ": "Poles",
+"map": "Tremor",
+"wins": 0,
+"losses": 1
+},
+{
+"civ": "Bohemians",
+"map": "Roman Wall",
+"wins": 1,
+"losses": 0
+},
+{
+"civ": "Bulgarians",
+"map": "Roman Wall",
+"wins": 0,
+"losses": 1
+},
+{
+"civ": "Lithuanians",
+"map": "Dzong",
+"wins": 1,
+"losses": 0
+},
+{
+"civ": "Hindustanis",
+"map": "ZeWall",
+"wins": 1,
+"losses": 0
+},
+{
+"civ": "Malay",
+"map": "ZeWall",
+"wins": 0,
+"losses": 1
+}
+],
+"player_map": [
+{
+"player": "GreatestWarlord",
+"map": "Dzong",
+"wins": 3,
+"losses": 0
+},
+{
+"player": "ButterG",
+"map": "Dzong",
+"wins": 0,
+"losses": 4
+},
+{
+"player": "GreatestWarlord",
+"map": "Copenhagen",
+"wins": 3,
+"losses": 2
+},
+{
+"player": "ButterG",
+"map": "Copenhagen",
+"wins": 1,
+"losses": 1
+},
+{
+"player": "GreatestWarlord",
+"map": "Coastal Forest",
+"wins": 2,
+"losses": 0
+},
+{
+"player": "ButterG",
+"map": "Coastal Forest",
+"wins": 0,
+"losses": 3
+},
+{
+"player": "airbudgoldenrec",
+"map": "Copenhagen",
+"wins": 1,
+"losses": 2
+},
+{
+"player": "Forkan Rick",
+"map": "Copenhagen",
+"wins": 1,
+"losses": 3
+},
+{
+"player": "Forkan Rick",
+"map": "Wings",
+"wins": 2,
+"losses": 0
+},
+{
+"player": "airbudgoldenrec",
+"map": "Wings",
+"wins": 1,
+"losses": 2
+},
+{
+"player": "Forkan Rick",
+"map": "Dzong",
+"wins": 2,
+"losses": 0
+},
+{
+"player": "airbudgoldenrec",
+"map": "Dzong",
+"wins": 1,
+"losses": 2
+},
+{
+"player": "JH65",
+"map": "Sidewinder",
+"wins": 3,
+"losses": 0
+},
+{
+"player": "Enox4",
+"map": "Sidewinder",
+"wins": 0,
+"losses": 1
+},
+{
+"player": "Enox4",
+"map": "Dzong",
+"wins": 2,
+"losses": 2
+},
+{
+"player": "JH65",
+"map": "Dzong",
+"wins": 2,
+"losses": 1
+},
+{
+"player": "JH65",
+"map": "Copenhagen",
+"wins": 4,
+"losses": 0
+},
+{
+"player": "Enox4",
+"map": "Copenhagen",
+"wins": 0,
+"losses": 2
+},
+{
+"player": "Brundleguy",
+"map": "Triple Tunnel",
+"wins": 2,
+"losses": 0
+},
+{
+"player": "PrinceFinnik",
+"map": "Triple Tunnel",
+"wins": 0,
+"losses": 1
+},
+{
+"player": "Brundleguy",
+"map": "Wings",
+"wins": 2,
+"losses": 2
+},
+{
+"player": "PrinceFinnik",
+"map": "Wings",
+"wins": 2,
+"losses": 3
+},
+{
+"player": "PrinceFinnik",
+"map": "Desert Paradise",
+"wins": 1,
+"losses": 1
+},
+{
+"player": "Brundleguy",
+"map": "Desert Paradise",
+"wins": 1,
+"losses": 1
+},
+{
+"player": "xCONTORTIONISTx",
+"map": "Evacuation",
+"wins": 1,
+"losses": 0
+},
+{
+"player": "8odoros",
+"map": "Evacuation",
+"wins": 0,
+"losses": 1
+},
+{
+"player": "xCONTORTIONISTx",
+"map": "Nomad Meadow",
+"wins": 1,
+"losses": 1
+},
+{
+"player": "8odoros",
+"map": "Nomad Meadow",
+"wins": 0,
+"losses": 4
+},
+{
+"player": "xCONTORTIONISTx",
+"map": "Dzong",
+"wins": 1,
+"losses": 0
+},
+{
+"player": "8odoros",
+"map": "Dzong",
+"wins": 0,
+"losses": 1
+},
+{
+"player": "EmperorNoob97",
+"map": "Evacuation",
+"wins": 3,
+"losses": 1
+},
+{
+"player": "fj5589",
+"map": "Evacuation",
+"wins": 0,
+"losses": 1
+},
+{
+"player": "EmperorNoob97",
+"map": "Nomad Meadow",
+"wins": 4,
+"losses": 0
+},
+{
+"player": "fj5589",
+"map": "Nomad Meadow",
+"wins": 1,
+"losses": 1
+},
+{
+"player": "EmperorNoob97",
+"map": "Copenhagen",
+"wins": 3,
+"losses": 2
+},
+{
+"player": "fj5589",
+"map": "Copenhagen",
+"wins": 1,
+"losses": 1
+},
+{
+"player": "JuGGer42",
+"map": "-",
+"wins": 3,
+"losses": 0
+},
+{
+"player": "Arsenikos1329",
+"map": "-",
+"wins": 0,
+"losses": 15
+},
+{
+"player": "RDO",
+"map": "Copenhagen",
+"wins": 3,
+"losses": 0
+},
+{
+"player": "SilverBloom",
+"map": "Copenhagen",
+"wins": 0,
+"losses": 3
+},
+{
+"player": "RDO",
+"map": "Sidewinder",
+"wins": 1,
+"losses": 0
+},
+{
+"player": "SilverBloom",
+"map": "Sidewinder",
+"wins": 0,
+"losses": 1
+},
+{
+"player": "RDO",
+"map": "Nomad Meadow",
+"wins": 2,
+"losses": 2
+},
+{
+"player": "SilverBloom",
+"map": "Nomad Meadow",
+"wins": 0,
+"losses": 2
+},
+{
+"player": "P0WMATT",
+"map": "Triple Tunnel",
+"wins": 3,
+"losses": 0
+},
+{
+"player": "SoulsKeeper",
+"map": "Triple Tunnel",
+"wins": 0,
+"losses": 1
+},
+{
+"player": "SoulsKeeper",
+"map": "Copenhagen",
+"wins": 1,
+"losses": 2
+},
+{
+"player": "P0WMATT",
+"map": "Copenhagen",
+"wins": 1,
+"losses": 2
+},
+{
+"player": "SoulsKeeper",
+"map": "Nomad Meadow",
+"wins": 1,
+"losses": 2
+},
+{
+"player": "P0WMATT",
+"map": "Nomad Meadow",
+"wins": 2,
+"losses": 3
+},
+{
+"player": "SirKillAlot",
+"map": "-",
+"wins": 3,
+"losses": 0
+},
+{
+"player": "Tupamaro",
+"map": "-",
+"wins": 0,
+"losses": 15
+},
+{
+"player": "Okamare",
+"map": "Triple Tunnel",
+"wins": 2,
+"losses": 2
+},
+{
+"player": "Tyranno",
+"map": "Triple Tunnel",
+"wins": 0,
+"losses": 1
+},
+{
+"player": "Tyranno",
+"map": "Desert Paradise",
+"wins": 2,
+"losses": 0
+},
+{
+"player": "Okamare",
+"map": "Desert Paradise",
+"wins": 0,
+"losses": 1
+},
+{
+"player": "Okamare",
+"map": "Copenhagen",
+"wins": 3,
+"losses": 0
+},
+{
+"player": "Tyranno",
+"map": "Copenhagen",
+"wins": 1,
+"losses": 1
+},
+{
+"player": "Princess Dizzy",
+"map": "Nomad Meadow",
+"wins": 1,
+"losses": 0
+},
+{
+"player": "HereticalRob",
+"map": "Nomad Meadow",
+"wins": 0,
+"losses": 2
+},
+{
+"player": "HereticalRob",
+"map": "Copenhagen",
+"wins": 1,
+"losses": 1
+},
+{
+"player": "Princess Dizzy",
+"map": "Copenhagen",
+"wins": 0,
+"losses": 2
+},
+{
+"player": "HereticalRob",
+"map": "End of Silkroad",
+"wins": 1,
+"losses": 0
+},
+{
+"player": "Princess Dizzy",
+"map": "End of Silkroad",
+"wins": 1,
+"losses": 1
+},
+{
+"player": "malon",
+"map": "Desert Paradise",
+"wins": 2,
+"losses": 0
+},
+{
+"player": "Crystella",
+"map": "Desert Paradise",
+"wins": 0,
+"losses": 1
+},
+{
+"player": "malon",
+"map": "Coastal Forest",
+"wins": 1,
+"losses": 0
+},
+{
+"player": "Crystella",
+"map": "Coastal Forest",
+"wins": 0,
+"losses": 3
+},
+{
+"player": "malon",
+"map": "End of Silkroad",
+"wins": 1,
+"losses": 0
+},
+{
+"player": "Crystella",
+"map": "End of Silkroad",
+"wins": 0,
+"losses": 1
+},
+{
+"player": "Baggypants",
+"map": "-",
+"wins": 3,
+"losses": 0
+},
+{
+"player": "dumbcube",
+"map": "-",
+"wins": 0,
+"losses": 12
+},
+{
+"player": "Enox4",
+"map": "Wings",
+"wins": 0,
+"losses": 1
+},
+{
+"player": "airbudgoldenrec",
+"map": "Desert Paradise",
+"wins": 1,
+"losses": 0
+},
+{
+"player": "Enox4",
+"map": "Desert Paradise",
+"wins": 1,
+"losses": 2
+},
+{
+"player": "JH65",
+"map": "End of Silkroad",
+"wins": 1,
+"losses": 1
+},
+{
+"player": "ButterG",
+"map": "End of Silkroad",
+"wins": 0,
+"losses": 1
+},
+{
+"player": "JH65",
+"map": "Coastal Forest",
+"wins": 1,
+"losses": 0
+},
+{
+"player": "GreatestWarlord",
+"map": "Wings",
+"wins": 1,
+"losses": 2
+},
+{
+"player": "Forkan Rick",
+"map": "Nomad Meadow",
+"wins": 1,
+"losses": 1
+},
+{
+"player": "GreatestWarlord",
+"map": "Nomad Meadow",
+"wins": 1,
+"losses": 1
+},
+{
+"player": "EmperorNoob97",
+"map": "Desert Paradise",
+"wins": 1,
+"losses": 1
+},
+{
+"player": "8odoros",
+"map": "Desert Paradise",
+"wins": 0,
+"losses": 2
+},
+{
+"player": "8odoros",
+"map": "Copenhagen",
+"wins": 1,
+"losses": 3
+},
+{
+"player": "PrinceFinnik",
+"map": "Coastal Forest",
+"wins": 1,
+"losses": 0
+},
+{
+"player": "fj5589",
+"map": "Coastal Forest",
+"wins": 1,
+"losses": 1
+},
+{
+"player": "fj5589",
+"map": "Desert Paradise",
+"wins": 2,
+"losses": 1
+},
+{
+"player": "fj5589",
+"map": "Wings",
+"wins": 1,
+"losses": 1
+},
+{
+"player": "Brundleguy",
+"map": "-",
+"wins": 3,
+"losses": 0
+},
+{
+"player": "xCONTORTIONISTx",
+"map": "-",
+"wins": 0,
+"losses": 9
+},
+{
+"player": "SilverBloom",
+"map": "Triple Tunnel",
+"wins": 0,
+"losses": 1
+},
+{
+"player": "SoulsKeeper",
+"map": "-",
+"wins": 3,
+"losses": 3
+},
+{
+"player": "JuGGer42",
+"map": "Nomad Meadow",
+"wins": 4,
+"losses": 0
+},
+{
+"player": "JuGGer42",
+"map": "Dzong",
+"wins": 3,
+"losses": 2
+},
+{
+"player": "RDO",
+"map": "Dzong",
+"wins": 0,
+"losses": 3
+},
+{
+"player": "JuGGer42",
+"map": "Triple Tunnel",
+"wins": 2,
+"losses": 0
+},
+{
+"player": "RDO",
+"map": "Triple Tunnel",
+"wins": 0,
+"losses": 1
+},
+{
+"player": "Tyranno",
+"map": "Sidewinder",
+"wins": 2,
+"losses": 0
+},
+{
+"player": "Princess Dizzy",
+"map": "Sidewinder",
+"wins": 2,
+"losses": 1
+},
+{
+"player": "Tyranno",
+"map": "End of Silkroad",
+"wins": 0,
+"losses": 1
+},
+{
+"player": "Princess Dizzy",
+"map": "Wings",
+"wins": 2,
+"losses": 0
+},
+{
+"player": "Tyranno",
+"map": "Wings",
+"wins": 1,
+"losses": 1
+},
+{
+"player": "SirKillAlot",
+"map": "Sidewinder",
+"wins": 1,
+"losses": 2
+},
+{
+"player": "HereticalRob",
+"map": "Sidewinder",
+"wins": 0,
+"losses": 1
+},
+{
+"player": "SirKillAlot",
+"map": "Dzong",
+"wins": 1,
+"losses": 2
+},
+{
+"player": "HereticalRob",
+"map": "Dzong",
+"wins": 0,
+"losses": 1
+},
+{
+"player": "SirKillAlot",
+"map": "Coastal Forest",
+"wins": 1,
+"losses": 1
+},
+{
+"player": "HereticalRob",
+"map": "Coastal Forest",
+"wins": 1,
+"losses": 1
+},
+{
+"player": "Okamare",
+"map": "-",
+"wins": 3,
+"losses": 0
+},
+{
+"player": "Baggypants",
+"map": "Coastal Forest",
+"wins": 1,
+"losses": 0
+},
+{
+"player": "Baggypants",
+"map": "Copenhagen",
+"wins": 1,
+"losses": 2
+},
+{
+"player": "Crystella",
+"map": "Copenhagen",
+"wins": 0,
+"losses": 1
+},
+{
+"player": "Baggypants",
+"map": "Triple Tunnel",
+"wins": 1,
+"losses": 0
+},
+{
+"player": "Crystella",
+"map": "Triple Tunnel",
+"wins": 0,
+"losses": 1
+},
+{
+"player": "sems",
+"map": "Copenhagen",
+"wins": 2,
+"losses": 0
+},
+{
+"player": "malon",
+"map": "Copenhagen",
+"wins": 1,
+"losses": 1
+},
+{
+"player": "malon",
+"map": "Triple Tunnel",
+"wins": 1,
+"losses": 0
+},
+{
+"player": "sems",
+"map": "Triple Tunnel",
+"wins": 0,
+"losses": 1
+},
+{
+"player": "sems",
+"map": "Evacuation",
+"wins": 2,
+"losses": 0
+},
+{
+"player": "malon",
+"map": "Evacuation",
+"wins": 0,
+"losses": 1
+},
+{
+"player": "airbudgoldenrec",
+"map": "End of Silkroad",
+"wins": 1,
+"losses": 0
+},
+{
+"player": "airbudgoldenrec",
+"map": "Sidewinder",
+"wins": 0,
+"losses": 1
+},
+{
+"player": "Enox4",
+"map": "Coastal Forest",
+"wins": 1,
+"losses": 1
+},
+{
+"player": "ButterG",
+"map": "Desert Paradise",
+"wins": 1,
+"losses": 1
+},
+{
+"player": "Forkan Rick",
+"map": "Desert Paradise",
+"wins": 1,
+"losses": 1
+},
+{
+"player": "Brundleguy",
+"map": "Evacuation",
+"wins": 0,
+"losses": 1
+},
+{
+"player": "EmperorNoob97",
+"map": "Wings",
+"wins": 2,
+"losses": 0
+},
+{
+"player": "Brundleguy",
+"map": "Nomad Meadow",
+"wins": 0,
+"losses": 1
+},
+{
+"player": "PrinceFinnik",
+"map": "-",
+"wins": 3,
+"losses": 0
+},
+{
+"player": "SilverBloom",
+"map": "-",
+"wins": 6,
+"losses": 0
+},
+{
+"player": "P0WMATT",
+"map": "Dzong",
+"wins": 2,
+"losses": 1
+},
+{
+"player": "JuGGer42",
+"map": "End of Silkroad",
+"wins": 2,
+"losses": 0
+},
+{
+"player": "P0WMATT",
+"map": "End of Silkroad",
+"wins": 0,
+"losses": 1
+},
+{
+"player": "RDO",
+"map": "-",
+"wins": 3,
+"losses": 0
+},
+{
+"player": "HereticalRob",
+"map": "Desert Paradise",
+"wins": 0,
+"losses": 1
+},
+{
+"player": "Tyranno",
+"map": "Coastal Forest",
+"wins": 0,
+"losses": 1
+},
+{
+"player": "HereticalRob",
+"map": "Wings",
+"wins": 0,
+"losses": 1
+},
+{
+"player": "Princess Dizzy",
+"map": "-",
+"wins": 3,
+"losses": 0
+},
+{
+"player": "Okamare",
+"map": "Dzong",
+"wins": 1,
+"losses": 0
+},
+{
+"player": "Okamare",
+"map": "Coastal Forest",
+"wins": 1,
+"losses": 0
+},
+{
+"player": "Okamare",
+"map": "Nomad Meadow",
+"wins": 2,
+"losses": 0
+},
+{
+"player": "SirKillAlot",
+"map": "Nomad Meadow",
+"wins": 0,
+"losses": 1
+},
+{
+"player": "sems",
+"map": "Desert Paradise",
+"wins": 1,
+"losses": 0
+},
+{
+"player": "Baggypants",
+"map": "Desert Paradise",
+"wins": 0,
+"losses": 2
+},
+{
+"player": "Baggypants",
+"map": "Evacuation",
+"wins": 0,
+"losses": 1
+},
+{
+"player": "Crystella",
+"map": "-",
+"wins": 3,
+"losses": 0
+},
+{
+"player": "Forkan Rick",
+"map": "Evacuation",
+"wins": 1,
+"losses": 1
+},
+{
+"player": "Enox4",
+"map": "Evacuation",
+"wins": 0,
+"losses": 1
+},
+{
+"player": "Forkan Rick",
+"map": "Triple Tunnel",
+"wins": 1,
+"losses": 0
+},
+{
+"player": "Enox4",
+"map": "Triple Tunnel",
+"wins": 0,
+"losses": 1
+},
+{
+"player": "JH65",
+"map": "Triple Tunnel",
+"wins": 1,
+"losses": 1
+},
+{
+"player": "GreatestWarlord",
+"map": "Triple Tunnel",
+"wins": 1,
+"losses": 1
+},
+{
+"player": "GreatestWarlord",
+"map": "Sidewinder",
+"wins": 0,
+"losses": 1
+},
+{
+"player": "JH65",
+"map": "Evacuation",
+"wins": 2,
+"losses": 0
+},
+{
+"player": "GreatestWarlord",
+"map": "Evacuation",
+"wins": 1,
+"losses": 1
+},
+{
+"player": "airbudgoldenrec",
+"map": "-",
+"wins": 3,
+"losses": 0
+},
+{
+"player": "ButterG",
+"map": "-",
+"wins": 0,
+"losses": 3
+},
+{
+"player": "xCONTORTIONISTx",
+"map": "Desert Paradise",
+"wins": 1,
+"losses": 0
+},
+{
+"player": "xCONTORTIONISTx",
+"map": "Copenhagen",
+"wins": 0,
+"losses": 1
+},
+{
+"player": "Brundleguy",
+"map": "Coastal Forest",
+"wins": 0,
+"losses": 1
+},
+{
+"player": "PrinceFinnik",
+"map": "Nomad Meadow",
+"wins": 1,
+"losses": 0
+},
+{
+"player": "8odoros",
+"map": "Wings",
+"wins": 0,
+"losses": 2
+},
+{
+"player": "PrinceFinnik",
+"map": "Copenhagen",
+"wins": 2,
+"losses": 1
+},
+{
+"player": "SoulsKeeper",
+"map": "End of Silkroad",
+"wins": 0,
+"losses": 1
+},
+{
+"player": "JuGGer42",
+"map": "Copenhagen",
+"wins": 2,
+"losses": 0
+},
+{
+"player": "Okamare",
+"map": "Sidewinder",
+"wins": 0,
+"losses": 1
+},
+{
+"player": "Princess Dizzy",
+"map": "Triple Tunnel",
+"wins": 1,
+"losses": 0
+},
+{
+"player": "HereticalRob",
+"map": "-",
+"wins": 3,
+"losses": 0
+},
+{
+"player": "SirKillAlot",
+"map": "Copenhagen",
+"wins": 0,
+"losses": 1
+},
+{
+"player": "Tyranno",
+"map": "Evacuation",
+"wins": 1,
+"losses": 0
+},
+{
+"player": "SirKillAlot",
+"map": "Evacuation",
+"wins": 0,
+"losses": 2
+},
+{
+"player": "sems",
+"map": "-",
+"wins": 3,
+"losses": 0
+},
+{
+"player": "Baggypants",
+"map": "Nomad Meadow",
+"wins": 1,
+"losses": 0
+},
+{
+"player": "malon",
+"map": "Nomad Meadow",
+"wins": 0,
+"losses": 1
+},
+{
+"player": "JH65",
+"map": "Nomad Meadow",
+"wins": 1,
+"losses": 0
+},
+{
+"player": "fj5589",
+"map": "-",
+"wins": 3,
+"losses": 0
+},
+{
+"player": "PrinceFinnik",
+"map": "Evacuation",
+"wins": 0,
+"losses": 1
+},
+{
+"player": "8odoros",
+"map": "Triple Tunnel",
+"wins": 0,
+"losses": 1
+},
+{
+"player": "Brundleguy",
+"map": "Copenhagen",
+"wins": 1,
+"losses": 0
+},
+{
+"player": "SoulsKeeper",
+"map": "Dzong",
+"wins": 1,
+"losses": 0
+},
+{
+"player": "P0WMATT",
+"map": "-",
+"wins": 3,
+"losses": 0
+},
+{
+"player": "SilverBloom",
+"map": "Dzong",
+"wins": 0,
+"losses": 1
+},
+{
+"player": "JuGGer42",
+"map": "Coastal Forest",
+"wins": 2,
+"losses": 0
+},
+{
+"player": "SilverBloom",
+"map": "Coastal Forest",
+"wins": 0,
+"losses": 1
+},
+{
+"player": "HereticalRob",
+"map": "Triple Tunnel",
+"wins": 0,
+"losses": 1
+},
+{
+"player": "Princess Dizzy",
+"map": "Evacuation",
+"wins": 1,
+"losses": 0
+},
+{
+"player": "Princess Dizzy",
+"map": "Dzong",
+"wins": 1,
+"losses": 0
+},
+{
+"player": "Tyranno",
+"map": "-",
+"wins": 3,
+"losses": 0
+},
+{
+"player": "malon",
+"map": "-",
+"wins": 3,
+"losses": 0
+},
+{
+"player": "sems",
+"map": "Wings",
+"wins": 1,
+"losses": 1
+},
+{
+"player": "Crystella",
+"map": "Wings",
+"wins": 0,
+"losses": 1
+},
+{
+"player": "sems",
+"map": "Nomad Meadow",
+"wins": 1,
+"losses": 1
+},
+{
+"player": "Crystella",
+"map": "Nomad Meadow",
+"wins": 0,
+"losses": 1
+},
+{
+"player": "sems",
+"map": "Coastal Forest",
+"wins": 1,
+"losses": 0
+},
+{
+"player": "PrinceFinnik",
+"map": "Roman Wall",
+"wins": 1,
+"losses": 1
+},
+{
+"player": "malon",
+"map": "Roman Wall",
+"wins": 0,
+"losses": 1
+},
+{
+"player": "PrinceFinnik",
+"map": "Steppe",
+"wins": 1,
+"losses": 0
+},
+{
+"player": "malon",
+"map": "Steppe",
+"wins": 0,
+"losses": 1
+},
+{
+"player": "PrinceFinnik",
+"map": "ZeWall",
+"wins": 1,
+"losses": 0
+},
+{
+"player": "malon",
+"map": "ZeWall",
+"wins": 0,
+"losses": 1
+},
+{
+"player": "GreatestWarlord",
+"map": "Roman Wall",
+"wins": 1,
+"losses": 2
+},
+{
+"player": "Princess Dizzy",
+"map": "Roman Wall",
+"wins": 0,
+"losses": 1
+},
+{
+"player": "GreatestWarlord",
+"map": "ZeWall",
+"wins": 3,
+"losses": 0
+},
+{
+"player": "Princess Dizzy",
+"map": "ZeWall",
+"wins": 0,
+"losses": 1
+},
+{
+"player": "GreatestWarlord",
+"map": "Tremor",
+"wins": 1,
+"losses": 1
+},
+{
+"player": "Princess Dizzy",
+"map": "Tremor",
+"wins": 0,
+"losses": 1
+},
+{
+"player": "P0WMATT",
+"map": "Roman Wall",
+"wins": 2,
+"losses": 1
+},
+{
+"player": "Okamare",
+"map": "Roman Wall",
+"wins": 0,
+"losses": 1
+},
+{
+"player": "P0WMATT",
+"map": "ZeWall",
+"wins": 1,
+"losses": 2
+},
+{
+"player": "Okamare",
+"map": "ZeWall",
+"wins": 0,
+"losses": 1
+},
+{
+"player": "JuGGer42",
+"map": "Roman Wall",
+"wins": 3,
+"losses": 0
+},
+{
+"player": "sems",
+"map": "Roman Wall",
+"wins": 0,
+"losses": 1
+},
+{
+"player": "JuGGer42",
+"map": "Wings",
+"wins": 1,
+"losses": 0
+},
+{
+"player": "JH65",
+"map": "Roman Wall",
+"wins": 1,
+"losses": 1
+},
+{
+"player": "JH65",
+"map": "Wings",
+"wins": 1,
+"losses": 0
+},
+{
+"player": "EmperorNoob97",
+"map": "Roman Wall",
+"wins": 1,
+"losses": 0
+},
+{
+"player": "EmperorNoob97",
+"map": "Triple Tunnel",
+"wins": 0,
+"losses": 1
+},
+{
+"player": "EmperorNoob97",
+"map": "ZeWall",
+"wins": 0,
+"losses": 1
+},
+{
+"player": "JuGGer42",
+"map": "ZeWall",
+"wins": 2,
+"losses": 0
+},
+{
+"player": "JH65",
+"map": "ZeWall",
+"wins": 0,
+"losses": 1
+},
+{
+"player": "JH65",
+"map": "Low Tide",
+"wins": 1,
+"losses": 0
+},
+{
+"player": "JuGGer42",
+"map": "Low Tide",
+"wins": 0,
+"losses": 1
+},
+{
+"player": "P0WMATT",
+"map": "Steppe",
+"wins": 1,
+"losses": 0
+},
+{
+"player": "GreatestWarlord",
+"map": "Steppe",
+"wins": 0,
+"losses": 1
+},
+{
+"player": "P0WMATT",
+"map": "Tremor",
+"wins": 1,
+"losses": 0
+},
+{
+"player": "P0WMATT",
+"map": "Coastal Forest",
+"wins": 0,
+"losses": 1
+}
+],
+"player_civ": [
+{
+"player": "ButterG",
+"civ": "Burgundians",
+"games": 2,
+"wins": 1
+},
+{
+"player": "ButterG",
+"civ": "Persians",
+"games": 2,
+"wins": 0
+},
+{
+"player": "Forkan Rick",
+"civ": "Goths",
+"games": 1,
+"wins": 0
+},
+{
+"player": "Forkan Rick",
+"civ": "Georgians",
+"games": 3,
+"wins": 2
+},
+{
+"player": "Forkan Rick",
+"civ": "Bohemians",
+"games": 3,
+"wins": 2
+},
+{
+"player": "Enox4",
+"civ": "Ethiopians",
+"games": 1,
+"wins": 0
+},
+{
+"player": "Enox4",
+"civ": "Spanish",
+"games": 3,
+"wins": 1
+},
+{
+"player": "Enox4",
+"civ": "Georgians",
+"games": 2,
+"wins": 0
+},
+{
+"player": "PrinceFinnik",
+"civ": "Malay",
+"games": 1,
+"wins": 0
+},
+{
+"player": "PrinceFinnik",
+"civ": "Incas",
+"games": 4,
+"wins": 2
+},
+{
+"player": "PrinceFinnik",
+"civ": "Khmer",
+"games": 5,
+"wins": 3
+},
+{
+"player": "xCONTORTIONISTx",
+"civ": "Malay",
+"games": 2,
+"wins": 1
+},
+{
+"player": "xCONTORTIONISTx",
+"civ": "Huns",
+"games": 1,
+"wins": 1
+},
+{
+"player": "xCONTORTIONISTx",
+"civ": "Cumans",
+"games": 1,
+"wins": 1
+},
+{
+"player": "EmperorNoob97",
+"civ": "Byzantines",
+"games": 5,
+"wins": 2
+},
+{
+"player": "EmperorNoob97",
+"civ": "Incas",
+"games": 6,
+"wins": 6
+},
+{
+"player": "EmperorNoob97",
+"civ": "Dravidians",
+"games": 5,
+"wins": 5
+},
+{
+"player": "RDO",
+"civ": "Goths",
+"games": 3,
+"wins": 2
+},
+{
+"player": "RDO",
+"civ": "Armenians",
+"games": 1,
+"wins": 1
+},
+{
+"player": "RDO",
+"civ": "Berbers",
+"games": 3,
+"wins": 2
+},
+{
+"player": "P0WMATT",
+"civ": "Romans",
+"games": 4,
+"wins": 3
+},
+{
+"player": "P0WMATT",
+"civ": "Spanish",
+"games": 7,
+"wins": 4
+},
+{
+"player": "P0WMATT",
+"civ": "Huns",
+"games": 4,
+"wins": 2
+},
+{
+"player": "Okamare",
+"civ": "Georgians",
+"games": 1,
+"wins": 1
+},
+{
+"player": "Okamare",
+"civ": "Japanese",
+"games": 3,
+"wins": 2
+},
+{
+"player": "Okamare",
+"civ": "Byzantines",
+"games": 1,
+"wins": 1
+},
+{
+"player": "Princess Dizzy",
+"civ": "Hindustanis",
+"games": 1,
+"wins": 1
+},
+{
+"player": "Princess Dizzy",
+"civ": "Burgundians",
+"games": 2,
+"wins": 0
+},
+{
+"player": "Princess Dizzy",
+"civ": "Koreans",
+"games": 1,
+"wins": 0
+},
+{
+"player": "malon",
+"civ": "Romans",
+"games": 1,
+"wins": 1
+},
+{
+"player": "malon",
+"civ": "Tatars",
+"games": 1,
+"wins": 1
+},
+{
+"player": "malon",
+"civ": "Georgians",
+"games": 1,
+"wins": 1
+},
+{
+"player": "Enox4",
+"civ": "Mongols",
+"games": 3,
+"wins": 1
+},
+{
+"player": "Enox4",
+"civ": "Armenians",
+"games": 1,
+"wins": 0
+},
+{
+"player": "ButterG",
+"civ": "Georgians",
+"games": 2,
+"wins": 0
+},
+{
+"player": "Forkan Rick",
+"civ": "Byzantines",
+"games": 2,
+"wins": 1
+},
+{
+"player": "PrinceFinnik",
+"civ": "Georgians",
+"games": 3,
+"wins": 2
+},
+{
+"player": "PrinceFinnik",
+"civ": "Cumans",
+"games": 1,
+"wins": 0
+},
+{
+"player": "P0WMATT",
+"civ": "Malay",
+"games": 4,
+"wins": 2
+},
+{
+"player": "RDO",
+"civ": "Burgundians",
+"games": 1,
+"wins": 0
+},
+{
+"player": "RDO",
+"civ": "Bohemians",
+"games": 2,
+"wins": 0
+},
+{
+"player": "Princess Dizzy",
+"civ": "Burmese",
+"games": 1,
+"wins": 0
+},
+{
+"player": "Princess Dizzy",
+"civ": "Sicilians",
+"games": 2,
+"wins": 2
+},
+{
+"player": "Princess Dizzy",
+"civ": "Romans",
+"games": 2,
+"wins": 1
+},
+{
+"player": "HereticalRob",
+"civ": "Khmer",
+"games": 2,
+"wins": 0
+},
+{
+"player": "HereticalRob",
+"civ": "Portuguese",
+"games": 1,
+"wins": 0
+},
+{
+"player": "HereticalRob",
+"civ": "Magyars",
+"games": 2,
+"wins": 0
+},
+{
+"player": "Baggypants",
+"civ": "Britons",
+"games": 3,
+"wins": 1
+},
+{
+"player": "Baggypants",
+"civ": "Franks",
+"games": 3,
+"wins": 2
+},
+{
+"player": "Baggypants",
+"civ": "Burgundians",
+"games": 3,
+"wins": 1
+},
+{
+"player": "sems",
+"civ": "Burgundians",
+"games": 1,
+"wins": 1
+},
+{
+"player": "sems",
+"civ": "Tatars",
+"games": 3,
+"wins": 2
+},
+{
+"player": "sems",
+"civ": "Malay",
+"games": 2,
+"wins": 2
+},
+{
+"player": "JH65",
+"civ": "Mongols",
+"games": 5,
+"wins": 4
+},
+{
+"player": "JH65",
+"civ": "Malians",
+"games": 2,
+"wins": 2
+},
+{
+"player": "JH65",
+"civ": "Hindustanis",
+"games": 2,
+"wins": 2
+},
+{
+"player": "Enox4",
+"civ": "Vietnamese",
+"games": 1,
+"wins": 0
+},
+{
+"player": "ButterG",
+"civ": "Berbers",
+"games": 1,
+"wins": 1
+},
+{
+"player": "ButterG",
+"civ": "Britons",
+"games": 1,
+"wins": 0
+},
+{
+"player": "8odoros",
+"civ": "Byzantines",
+"games": 1,
+"wins": 0
+},
+{
+"player": "8odoros",
+"civ": "Italians",
+"games": 4,
+"wins": 0
+},
+{
+"player": "8odoros",
+"civ": "Ethiopians",
+"games": 5,
+"wins": 1
+},
+{
+"player": "EmperorNoob97",
+"civ": "Khmer",
+"games": 1,
+"wins": 1
+},
+{
+"player": "P0WMATT",
+"civ": "Georgians",
+"games": 3,
+"wins": 1
+},
+{
+"player": "HereticalRob",
+"civ": "Lithuanians",
+"games": 3,
+"wins": 1
+},
+{
+"player": "HereticalRob",
+"civ": "Slavs",
+"games": 1,
+"wins": 1
+},
+{
+"player": "SirKillAlot",
+"civ": "Cumans",
+"games": 3,
+"wins": 1
+},
+{
+"player": "SirKillAlot",
+"civ": "Romans",
+"games": 1,
+"wins": 0
+},
+{
+"player": "SirKillAlot",
+"civ": "Portuguese",
+"games": 1,
+"wins": 0
+},
+{
+"player": "Forkan Rick",
+"civ": "Hindustanis",
+"games": 2,
+"wins": 1
+},
+{
+"player": "Forkan Rick",
+"civ": "Mongols",
+"games": 1,
+"wins": 1
+},
+{
+"player": "JH65",
+"civ": "Japanese",
+"games": 2,
+"wins": 1
+},
+{
+"player": "xCONTORTIONISTx",
+"civ": "Berbers",
+"games": 1,
+"wins": 1
+},
+{
+"player": "xCONTORTIONISTx",
+"civ": "Vikings",
+"games": 1,
+"wins": 0
+},
+{
+"player": "Brundleguy",
+"civ": "Vietnamese",
+"games": 1,
+"wins": 0
+},
+{
+"player": "Brundleguy",
+"civ": "Ethiopians",
+"games": 3,
+"wins": 1
+},
+{
+"player": "Brundleguy",
+"civ": "Britons",
+"games": 3,
+"wins": 2
+},
+{
+"player": "8odoros",
+"civ": "Vietnamese",
+"games": 1,
+"wins": 0
+},
+{
+"player": "8odoros",
+"civ": "Malians",
+"games": 3,
+"wins": 0
+},
+{
+"player": "SoulsKeeper",
+"civ": "Spanish",
+"games": 2,
+"wins": 0
+},
+{
+"player": "SoulsKeeper",
+"civ": "Turks",
+"games": 3,
+"wins": 1
+},
+{
+"player": "Okamare",
+"civ": "Romans",
+"games": 1,
+"wins": 0
+},
+{
+"player": "Okamare",
+"civ": "Sicilians",
+"games": 1,
+"wins": 0
+},
+{
+"player": "Okamare",
+"civ": "Italians",
+"games": 1,
+"wins": 1
+},
+{
+"player": "SirKillAlot",
+"civ": "Bohemians",
+"games": 1,
+"wins": 0
+},
+{
+"player": "SirKillAlot",
+"civ": "Celts",
+"games": 1,
+"wins": 0
+},
+{
+"player": "SirKillAlot",
+"civ": "Khmer",
+"games": 1,
+"wins": 0
+},
+{
+"player": "malon",
+"civ": "Ethiopians",
+"games": 1,
+"wins": 1
+},
+{
+"player": "malon",
+"civ": "Malians",
+"games": 2,
+"wins": 1
+},
+{
+"player": "malon",
+"civ": "Chinese",
+"games": 1,
+"wins": 0
+},
+{
+"player": "JH65",
+"civ": "Romans",
+"games": 3,
+"wins": 3
+},
+{
+"player": "JH65",
+"civ": "Huns",
+"games": 1,
+"wins": 1
+},
+{
+"player": "ButterG",
+"civ": "Ethiopians",
+"games": 1,
+"wins": 0
+},
+{
+"player": "GreatestWarlord",
+"civ": "Franks",
+"games": 4,
+"wins": 3
+},
+{
+"player": "GreatestWarlord",
+"civ": "Japanese",
+"games": 3,
+"wins": 3
+},
+{
+"player": "GreatestWarlord",
+"civ": "Cumans",
+"games": 4,
+"wins": 2
+},
+{
+"player": "PrinceFinnik",
+"civ": "Portuguese",
+"games": 3,
+"wins": 2
+},
+{
+"player": "8odoros",
+"civ": "Goths",
+"games": 1,
+"wins": 0
+},
+{
+"player": "SoulsKeeper",
+"civ": "Franks",
+"games": 2,
+"wins": 2
+},
+{
+"player": "SoulsKeeper",
+"civ": "Britons",
+"games": 2,
+"wins": 0
+},
+{
+"player": "SilverBloom",
+"civ": "Franks",
+"games": 1,
+"wins": 0
+},
+{
+"player": "SilverBloom",
+"civ": "Sicilians",
+"games": 2,
+"wins": 0
+},
+{
+"player": "SilverBloom",
+"civ": "Ethiopians",
+"games": 3,
+"wins": 0
+},
+{
+"player": "HereticalRob",
+"civ": "Mongols",
+"games": 1,
+"wins": 0
+},
+{
+"player": "HereticalRob",
+"civ": "Franks",
+"games": 1,
+"wins": 0
+},
+{
+"player": "SirKillAlot",
+"civ": "Gurjaras",
+"games": 2,
+"wins": 1
+},
+{
+"player": "SirKillAlot",
+"civ": "Bengalis",
+"games": 1,
+"wins": 0
+},
+{
+"player": "Crystella",
+"civ": "Huns",
+"games": 2,
+"wins": 0
+},
+{
+"player": "Crystella",
+"civ": "Georgians",
+"games": 1,
+"wins": 0
+},
+{
+"player": "Crystella",
+"civ": "Sicilians",
+"games": 1,
+"wins": 0
+},
+{
+"player": "GreatestWarlord",
+"civ": "Goths",
+"games": 3,
+"wins": 2
+},
+{
+"player": "GreatestWarlord",
+"civ": "Khmer",
+"games": 3,
+"wins": 2
+},
+{
+"player": "airbudgoldenrec",
+"civ": "Byzantines",
+"games": 2,
+"wins": 1
+},
+{
+"player": "airbudgoldenrec",
+"civ": "Lithuanians",
+"games": 1,
+"wins": 0
+},
+{
+"player": "airbudgoldenrec",
+"civ": "Bengalis",
+"games": 4,
+"wins": 1
+},
+{
+"player": "JH65",
+"civ": "Bohemians",
+"games": 2,
+"wins": 0
+},
+{
+"player": "Brundleguy",
+"civ": "Mayans",
+"games": 2,
+"wins": 0
+},
+{
+"player": "fj5589",
+"civ": "Romans",
+"games": 4,
+"wins": 2
+},
+{
+"player": "fj5589",
+"civ": "Koreans",
+"games": 2,
+"wins": 1
+},
+{
+"player": "fj5589",
+"civ": "Berbers",
+"games": 1,
+"wins": 0
+},
+{
+"player": "SilverBloom",
+"civ": "Persians",
+"games": 1,
+"wins": 0
+},
+{
+"player": "SilverBloom",
+"civ": "Tatars",
+"games": 1,
+"wins": 0
+},
+{
+"player": "Tyranno",
+"civ": "Hindustanis",
+"games": 3,
+"wins": 1
+},
+{
+"player": "Tyranno",
+"civ": "Cumans",
+"games": 2,
+"wins": 2
+},
+{
+"player": "Tyranno",
+"civ": "Gurjaras",
+"games": 4,
+"wins": 1
+},
+{
+"player": "HereticalRob",
+"civ": "Gurjaras",
+"games": 1,
+"wins": 1
+},
+{
+"player": "Crystella",
+"civ": "Portuguese",
+"games": 1,
+"wins": 0
+},
+{
+"player": "Crystella",
+"civ": "Poles",
+"games": 1,
+"wins": 0
+},
+{
+"player": "airbudgoldenrec",
+"civ": "Khmer",
+"games": 2,
+"wins": 1
+},
+{
+"player": "airbudgoldenrec",
+"civ": "Berbers",
+"games": 1,
+"wins": 1
+},
+{
+"player": "JH65",
+"civ": "Saracens",
+"games": 3,
+"wins": 3
+},
+{
+"player": "GreatestWarlord",
+"civ": "Hindustanis",
+"games": 2,
+"wins": 1
+},
+{
+"player": "fj5589",
+"civ": "Byzantines",
+"games": 1,
+"wins": 0
+},
+{
+"player": "fj5589",
+"civ": "Sicilians",
+"games": 2,
+"wins": 1
+},
+{
+"player": "SilverBloom",
+"civ": "Berbers",
+"games": 1,
+"wins": 0
+},
+{
+"player": "JuGGer42",
+"civ": "Spanish",
+"games": 1,
+"wins": 1
+},
+{
+"player": "JuGGer42",
+"civ": "Romans",
+"games": 2,
+"wins": 2
+},
+{
+"player": "JuGGer42",
+"civ": "Poles",
+"games": 2,
+"wins": 1
+},
+{
+"player": "Tyranno",
+"civ": "Bengalis",
+"games": 2,
+"wins": 2
+},
+{
+"player": "SirKillAlot",
+"civ": "Hindustanis",
+"games": 1,
+"wins": 1
+},
+{
+"player": "Crystella",
+"civ": "Persians",
+"games": 1,
+"wins": 0
+},
+{
+"player": "Crystella",
+"civ": "Bohemians",
+"games": 1,
+"wins": 0
+},
+{
+"player": "Crystella",
+"civ": "Cumans",
+"games": 1,
+"wins": 0
+},
+{
+"player": "malon",
+"civ": "Bulgarians",
+"games": 1,
+"wins": 0
+},
+{
+"player": "malon",
+"civ": "Hindustanis",
+"games": 1,
+"wins": 1
+},
+{
+"player": "malon",
+"civ": "Persians",
+"games": 1,
+"wins": 0
+},
+{
+"player": "airbudgoldenrec",
+"civ": "Saracens",
+"games": 1,
+"wins": 1
+},
+{
+"player": "airbudgoldenrec",
+"civ": "Bohemians",
+"games": 1,
+"wins": 0
+},
+{
+"player": "Forkan Rick",
+"civ": "Huns",
+"games": 1,
+"wins": 1
+},
+{
+"player": "JuGGer42",
+"civ": "Mongols",
+"games": 4,
+"wins": 4
+},
+{
+"player": "JuGGer42",
+"civ": "Turks",
+"games": 2,
+"wins": 1
+},
+{
+"player": "Okamare",
+"civ": "Hindustanis",
+"games": 2,
+"wins": 1
+},
+{
+"player": "Okamare",
+"civ": "Huns",
+"games": 2,
+"wins": 2
+},
+{
+"player": "sems",
+"civ": "Persians",
+"games": 2,
+"wins": 1
+},
+{
+"player": "Enox4",
+"civ": "Saracens",
+"games": 1,
+"wins": 0
+},
+{
+"player": "Enox4",
+"civ": "Byzantines",
+"games": 1,
+"wins": 0
+},
+{
+"player": "GreatestWarlord",
+"civ": "Saracens",
+"games": 1,
+"wins": 0
+},
+{
+"player": "EmperorNoob97",
+"civ": "Malians",
+"games": 1,
+"wins": 0
+},
+{
+"player": "fj5589",
+"civ": "Persians",
+"games": 1,
+"wins": 1
+},
+{
+"player": "fj5589",
+"civ": "Lithuanians",
+"games": 1,
+"wins": 1
+},
+{
+"player": "RDO",
+"civ": "Koreans",
+"games": 1,
+"wins": 0
+},
+{
+"player": "RDO",
+"civ": "Bengalis",
+"games": 1,
+"wins": 1
+},
+{
+"player": "JuGGer42",
+"civ": "Goths",
+"games": 3,
+"wins": 2
+},
+{
+"player": "JuGGer42",
+"civ": "Saracens",
+"games": 2,
+"wins": 2
+},
+{
+"player": "Princess Dizzy",
+"civ": "Armenians",
+"games": 1,
+"wins": 1
+},
+{
+"player": "Princess Dizzy",
+"civ": "Japanese",
+"games": 1,
+"wins": 1
+},
+{
+"player": "Tyranno",
+"civ": "Japanese",
+"games": 1,
+"wins": 1
+},
+{
+"player": "Forkan Rick",
+"civ": "Ethiopians",
+"games": 1,
+"wins": 0
+},
+{
+"player": "Enox4",
+"civ": "Britons",
+"games": 1,
+"wins": 1
+},
+{
+"player": "Brundleguy",
+"civ": "Franks",
+"games": 1,
+"wins": 1
+},
+{
+"player": "Brundleguy",
+"civ": "Lithuanians",
+"games": 1,
+"wins": 1
+},
+{
+"player": "Brundleguy",
+"civ": "Georgians",
+"games": 1,
+"wins": 1
+},
+{
+"player": "Okamare",
+"civ": "Khmer",
+"games": 1,
+"wins": 1
+},
+{
+"player": "Princess Dizzy",
+"civ": "Goths",
+"games": 2,
+"wins": 1
+},
+{
+"player": "Princess Dizzy",
+"civ": "Berbers",
+"games": 1,
+"wins": 1
+},
+{
+"player": "Princess Dizzy",
+"civ": "Turks",
+"games": 1,
+"wins": 1
+},
+{
+"player": "sems",
+"civ": "Romans",
+"games": 1,
+"wins": 1
+},
+{
+"player": "sems",
+"civ": "Berbers",
+"games": 2,
+"wins": 1
+},
+{
+"player": "malon",
+"civ": "Portuguese",
+"games": 1,
+"wins": 0
+},
+{
+"player": "malon",
+"civ": "Turks",
+"games": 1,
+"wins": 0
+},
+{
+"player": "GreatestWarlord",
+"civ": "Bengalis",
+"games": 1,
+"wins": 1
+},
+{
+"player": "GreatestWarlord",
+"civ": "Lithuanians",
+"games": 1,
+"wins": 1
+},
+{
+"player": "Okamare",
+"civ": "Incas",
+"games": 1,
+"wins": 0
+},
+{
+"player": "Okamare",
+"civ": "Armenians",
+"games": 1,
+"wins": 0
+},
+{
+"player": "sems",
+"civ": "Teutons",
+"games": 1,
+"wins": 0
+},
+{
+"player": "PrinceFinnik",
+"civ": "Romans",
+"games": 1,
+"wins": 1
+},
+{
+"player": "Princess Dizzy",
+"civ": "Magyars",
+"games": 1,
+"wins": 0
+},
+{
+"player": "JuGGer42",
+"civ": "Magyars",
+"games": 1,
+"wins": 1
+},
+{
+"player": "JuGGer42",
+"civ": "Sicilians",
+"games": 2,
+"wins": 2
+},
+{
+"player": "JH65",
+"civ": "Malay",
+"games": 1,
+"wins": 1
+},
+{
+"player": "EmperorNoob97",
+"civ": "Malay",
+"games": 1,
+"wins": 0
+},
+{
+"player": "EmperorNoob97",
+"civ": "Persians",
+"games": 1,
+"wins": 0
+},
+{
+"player": "JH65",
+"civ": "Ethiopians",
+"games": 1,
+"wins": 0
+},
+{
+"player": "GreatestWarlord",
+"civ": "Magyars",
+"games": 1,
+"wins": 0
+},
+{
+"player": "GreatestWarlord",
+"civ": "Poles",
+"games": 1,
+"wins": 0
+},
+{
+"player": "GreatestWarlord",
+"civ": "Burgundians",
+"games": 1,
+"wins": 0
+},
+{
+"player": "GreatestWarlord",
+"civ": "Vikings",
+"games": 1,
+"wins": 1
+},
+{
+"player": "GreatestWarlord",
+"civ": "Spanish",
+"games": 1,
+"wins": 0
+},
+{
+"player": "JuGGer42",
+"civ": "Burgundians",
+"games": 1,
+"wins": 1
+},
+{
+"player": "JuGGer42",
+"civ": "Bulgarians",
+"games": 1,
+"wins": 1
+},
+{
+"player": "P0WMATT",
+"civ": "Mongols",
+"games": 1,
+"wins": 1
+},
+{
+"player": "P0WMATT",
+"civ": "Bulgarians",
+"games": 1,
+"wins": 0
+},
+{
+"player": "JuGGer42",
+"civ": "Bohemians",
+"games": 1,
+"wins": 1
+},
+{
+"player": "JuGGer42",
+"civ": "Lithuanians",
+"games": 1,
+"wins": 1
+},
+{
+"player": "JuGGer42",
+"civ": "Hindustanis",
+"games": 1,
+"wins": 1
+}
+],
+"maps": [
+{
+"map": "Nomad Meadow",
+"picked": 18,
+"admin": 6,
+"total": 24
+},
+{
+"map": "Wings",
+"picked": 14,
+"admin": 3,
+"total": 17
+},
+{
+"map": "Dzong",
+"picked": 13,
+"admin": 7,
+"total": 20
+},
+{
+"map": "Triple Tunnel",
+"picked": 10,
+"admin": 5,
+"total": 15
+},
+{
+"map": "Coastal Forest",
+"picked": 10,
+"admin": 0,
+"total": 10
+},
+{
+"map": "Evacuation",
+"picked": 8,
+"admin": 4,
+"total": 12
+},
+{
+"map": "Desert Paradise",
+"picked": 7,
+"admin": 8,
+"total": 15
+},
+{
+"map": "ZeWall",
+"picked": 7,
+"admin": 0,
+"total": 7
+},
+{
+"map": "Sidewinder",
+"picked": 4,
+"admin": 5,
+"total": 9
+},
+{
+"map": "Copenhagen",
+"picked": 4,
+"admin": 5,
+"total": 9
+},
+{
+"map": "End of Silkroad",
+"picked": 4,
+"admin": 3,
+"total": 7
+},
+{
+"map": "Steppe",
+"picked": 2,
+"admin": 0,
+"total": 2
+},
+{
+"map": "Tremor",
+"picked": 2,
+"admin": 0,
+"total": 2
+},
+{
+"map": "Low Tide",
+"picked": 1,
+"admin": 0,
+"total": 1
+},
+{
+"map": "Roman Wall",
+"picked": 0,
+"admin": 10,
+"total": 10
+}
+],
+"countries": [
+{
+"country": "USA",
+"wins": 101,
+"players": 11
+},
+{
+"country": "Iceland",
+"wins": 9,
+"players": 1
+},
+{
+"country": "New Zealand",
+"wins": 4,
+"players": 1
+},
+{
+"country": "Canada",
+"wins": 9,
+"players": 0
+},
+{
+"country": "England",
+"wins": 42,
+"players": 5
+},
+{
+"country": "Hungary",
+"wins": 24,
+"players": 1
+},
+{
+"country": "Romania",
+"wins": 6,
+"players": 1
+},
+{
+"country": "Ireland",
+"wins": 6,
+"players": 1
+},
+{
+"country": "Wales",
+"wins": 12,
+"players": 1
+},
+{
+"country": "Belgium",
+"wins": 9,
+"players": 1
+},
+{
+"country": "Greece",
+"wins": 1,
+"players": 1
+},
+{
+"country": "-",
+"wins": 20,
+"players": 2
+},
+{
+"country": "Italy",
+"wins": 2,
+"players": 1
+}
+],
+"timeline": [
+{
+"game": 1,
+"group": "A",
+"stage": "Groups",
+"a": "ButterG",
+"b": "GreatestWarlord",
+"winner": "GreatestWarlord",
+"loser": "ButterG",
+"map": "Dzong",
+"wciv": "Goths",
+"lciv": "Burgundians",
+"admin": true,
+"w_streak": 1,
+"l_streak": -1
+},
+{
+"game": 2,
+"group": "A",
+"stage": "Groups",
+"a": "ButterG",
+"b": "GreatestWarlord",
+"winner": "GreatestWarlord",
+"loser": "ButterG",
+"map": "Copenhagen",
+"wciv": "Khmer",
+"lciv": "Persians",
+"admin": false,
+"w_streak": 2,
+"l_streak": -2
+},
+{
+"game": 3,
+"group": "A",
+"stage": "Groups",
+"a": "ButterG",
+"b": "GreatestWarlord",
+"winner": "GreatestWarlord",
+"loser": "ButterG",
+"map": "Coastal Forest",
+"wciv": "-",
+"lciv": "-",
+"admin": false,
+"w_streak": 3,
+"l_streak": -3
+},
+{
+"game": 4,
+"group": "A",
+"stage": "Groups",
+"a": "Forkan Rick",
+"b": "airbudgoldenrec",
+"winner": "airbudgoldenrec",
+"loser": "Forkan Rick",
+"map": "Copenhagen",
+"wciv": "Byzantines",
+"lciv": "Goths",
+"admin": true,
+"w_streak": 1,
+"l_streak": -1
+},
+{
+"game": 5,
+"group": "A",
+"stage": "Groups",
+"a": "Forkan Rick",
+"b": "airbudgoldenrec",
+"winner": "Forkan Rick",
+"loser": "airbudgoldenrec",
+"map": "Wings",
+"wciv": "Georgians",
+"lciv": "Lithuanians",
+"admin": false,
+"w_streak": 1,
+"l_streak": -1
+},
+{
+"game": 6,
+"group": "A",
+"stage": "Groups",
+"a": "Forkan Rick",
+"b": "airbudgoldenrec",
+"winner": "Forkan Rick",
+"loser": "airbudgoldenrec",
+"map": "Dzong",
+"wciv": "Bohemians",
+"lciv": "Bengalis",
+"admin": false,
+"w_streak": 2,
+"l_streak": -2
+},
+{
+"game": 7,
+"group": "A",
+"stage": "Groups",
+"a": "Enox4",
+"b": "JH65",
+"winner": "JH65",
+"loser": "Enox4",
+"map": "Sidewinder",
+"wciv": "Malians",
+"lciv": "Ethiopians",
+"admin": true,
+"w_streak": 1,
+"l_streak": -1
+},
+{
+"game": 8,
+"group": "A",
+"stage": "Groups",
+"a": "Enox4",
+"b": "JH65",
+"winner": "Enox4",
+"loser": "JH65",
+"map": "Dzong",
+"wciv": "Spanish",
+"lciv": "Bohemians",
+"admin": false,
+"w_streak": 1,
+"l_streak": -1
+},
+{
+"game": 9,
+"group": "A",
+"stage": "Groups",
+"a": "Enox4",
+"b": "JH65",
+"winner": "JH65",
+"loser": "Enox4",
+"map": "Copenhagen",
+"wciv": "Mongols",
+"lciv": "Georgians",
+"admin": false,
+"w_streak": 1,
+"l_streak": -1
+},
+{
+"game": 10,
+"group": "B",
+"stage": "Groups",
+"a": "PrinceFinnik",
+"b": "Brundleguy",
+"winner": "Brundleguy",
+"loser": "PrinceFinnik",
+"map": "Triple Tunnel",
+"wciv": "Britons",
+"lciv": "Malay",
+"admin": true,
+"w_streak": 1,
+"l_streak": -1
+},
+{
+"game": 11,
+"group": "B",
+"stage": "Groups",
+"a": "PrinceFinnik",
+"b": "Brundleguy",
+"winner": "Brundleguy",
+"loser": "PrinceFinnik",
+"map": "Wings",
+"wciv": "Ethiopians",
+"lciv": "Incas",
+"admin": false,
+"w_streak": 2,
+"l_streak": -2
+},
+{
+"game": 12,
+"group": "B",
+"stage": "Groups",
+"a": "PrinceFinnik",
+"b": "Brundleguy",
+"winner": "PrinceFinnik",
+"loser": "Brundleguy",
+"map": "Desert Paradise",
+"wciv": "Khmer",
+"lciv": "Mayans",
+"admin": false,
+"w_streak": 1,
+"l_streak": -1
+},
+{
+"game": 13,
+"group": "B",
+"stage": "Groups",
+"a": "xCONTORTIONISTx",
+"b": "8odoros",
+"winner": "xCONTORTIONISTx",
+"loser": "8odoros",
+"map": "Evacuation",
+"wciv": "Malay",
+"lciv": "Italians",
+"admin": true,
+"w_streak": 1,
+"l_streak": -1
+},
+{
+"game": 14,
+"group": "B",
+"stage": "Groups",
+"a": "xCONTORTIONISTx",
+"b": "8odoros",
+"winner": "xCONTORTIONISTx",
+"loser": "8odoros",
+"map": "Nomad Meadow",
+"wciv": "Huns",
+"lciv": "Malians",
+"admin": false,
+"w_streak": 2,
+"l_streak": -2
+},
+{
+"game": 15,
+"group": "B",
+"stage": "Groups",
+"a": "xCONTORTIONISTx",
+"b": "8odoros",
+"winner": "xCONTORTIONISTx",
+"loser": "8odoros",
+"map": "Dzong",
+"wciv": "Cumans",
+"lciv": "Ethiopians",
+"admin": false,
+"w_streak": 3,
+"l_streak": -3
+},
+{
+"game": 16,
+"group": "B",
+"stage": "Groups",
+"a": "EmperorNoob97",
+"b": "fj5589",
+"winner": "EmperorNoob97",
+"loser": "fj5589",
+"map": "Evacuation",
+"wciv": "Byzantines",
+"lciv": "Romans",
+"admin": true,
+"w_streak": 1,
+"l_streak": -1
+},
+{
+"game": 17,
+"group": "B",
+"stage": "Groups",
+"a": "EmperorNoob97",
+"b": "fj5589",
+"winner": "EmperorNoob97",
+"loser": "fj5589",
+"map": "Nomad Meadow",
+"wciv": "Incas",
+"lciv": "Koreans",
+"admin": false,
+"w_streak": 2,
+"l_streak": -2
+},
+{
+"game": 18,
+"group": "B",
+"stage": "Groups",
+"a": "EmperorNoob97",
+"b": "fj5589",
+"winner": "EmperorNoob97",
+"loser": "fj5589",
+"map": "Copenhagen",
+"wciv": "Dravidians",
+"lciv": "Berbers",
+"admin": false,
+"w_streak": 3,
+"l_streak": -3
+},
+{
+"game": 19,
+"group": "C",
+"stage": "Groups",
+"a": "Arsenikos1329",
+"b": "JuGGer42",
+"winner": "JuGGer42",
+"loser": "Arsenikos1329",
+"map": "-",
+"wciv": "-",
+"lciv": "-",
+"admin": false,
+"w_streak": 1,
+"l_streak": -1
+},
+{
+"game": 20,
+"group": "C",
+"stage": "Groups",
+"a": "Arsenikos1329",
+"b": "JuGGer42",
+"winner": "JuGGer42",
+"loser": "Arsenikos1329",
+"map": "-",
+"wciv": "-",
+"lciv": "-",
+"admin": false,
+"w_streak": 2,
+"l_streak": -2
+},
+{
+"game": 21,
+"group": "C",
+"stage": "Groups",
+"a": "Arsenikos1329",
+"b": "JuGGer42",
+"winner": "JuGGer42",
+"loser": "Arsenikos1329",
+"map": "-",
+"wciv": "-",
+"lciv": "-",
+"admin": false,
+"w_streak": 3,
+"l_streak": -3
+},
+{
+"game": 22,
+"group": "C",
+"stage": "Groups",
+"a": "RDO",
+"b": "SilverBloom",
+"winner": "RDO",
+"loser": "SilverBloom",
+"map": "Copenhagen",
+"wciv": "Goths",
+"lciv": "Persians",
+"admin": true,
+"w_streak": 1,
+"l_streak": -1
+},
+{
+"game": 23,
+"group": "C",
+"stage": "Groups",
+"a": "RDO",
+"b": "SilverBloom",
+"winner": "RDO",
+"loser": "SilverBloom",
+"map": "Sidewinder",
+"wciv": "Armenians",
+"lciv": "Ethiopians",
+"admin": false,
+"w_streak": 2,
+"l_streak": -2
+},
+{
+"game": 24,
+"group": "C",
+"stage": "Groups",
+"a": "RDO",
+"b": "SilverBloom",
+"winner": "RDO",
+"loser": "SilverBloom",
+"map": "Nomad Meadow",
+"wciv": "Berbers",
+"lciv": "Tatars",
+"admin": false,
+"w_streak": 3,
+"l_streak": -3
+},
+{
+"game": 25,
+"group": "C",
+"stage": "Groups",
+"a": "P0WMATT",
+"b": "SoulsKeeper",
+"winner": "P0WMATT",
+"loser": "SoulsKeeper",
+"map": "Triple Tunnel",
+"wciv": "Romans",
+"lciv": "Britons",
+"admin": true,
+"w_streak": 1,
+"l_streak": -1
+},
+{
+"game": 26,
+"group": "C",
+"stage": "Groups",
+"a": "P0WMATT",
+"b": "SoulsKeeper",
+"winner": "SoulsKeeper",
+"loser": "P0WMATT",
+"map": "Copenhagen",
+"wciv": "Turks",
+"lciv": "Spanish",
+"admin": false,
+"w_streak": 1,
+"l_streak": -1
+},
+{
+"game": 27,
+"group": "C",
+"stage": "Groups",
+"a": "P0WMATT",
+"b": "SoulsKeeper",
+"winner": "SoulsKeeper",
+"loser": "P0WMATT",
+"map": "Nomad Meadow",
+"wciv": "Franks",
+"lciv": "Huns",
+"admin": false,
+"w_streak": 2,
+"l_streak": -2
+},
+{
+"game": 28,
+"group": "D",
+"stage": "Groups",
+"a": "SirKillAlot",
+"b": "Tupamaro",
+"winner": "SirKillAlot",
+"loser": "Tupamaro",
+"map": "-",
+"wciv": "-",
+"lciv": "-",
+"admin": false,
+"w_streak": 1,
+"l_streak": -1
+},
+{
+"game": 29,
+"group": "D",
+"stage": "Groups",
+"a": "SirKillAlot",
+"b": "Tupamaro",
+"winner": "SirKillAlot",
+"loser": "Tupamaro",
+"map": "-",
+"wciv": "-",
+"lciv": "-",
+"admin": false,
+"w_streak": 2,
+"l_streak": -2
+},
+{
+"game": 30,
+"group": "D",
+"stage": "Groups",
+"a": "SirKillAlot",
+"b": "Tupamaro",
+"winner": "SirKillAlot",
+"loser": "Tupamaro",
+"map": "-",
+"wciv": "-",
+"lciv": "-",
+"admin": false,
+"w_streak": 3,
+"l_streak": -3
+},
+{
+"game": 31,
+"group": "D",
+"stage": "Groups",
+"a": "Okamare",
+"b": "Tyranno",
+"winner": "Okamare",
+"loser": "Tyranno",
+"map": "Triple Tunnel",
+"wciv": "Georgians",
+"lciv": "Hindustanis",
+"admin": true,
+"w_streak": 1,
+"l_streak": -1
+},
+{
+"game": 32,
+"group": "D",
+"stage": "Groups",
+"a": "Okamare",
+"b": "Tyranno",
+"winner": "Tyranno",
+"loser": "Okamare",
+"map": "Desert Paradise",
+"wciv": "Cumans",
+"lciv": "Japanese",
+"admin": false,
+"w_streak": 1,
+"l_streak": -1
+},
+{
+"game": 33,
+"group": "D",
+"stage": "Groups",
+"a": "Okamare",
+"b": "Tyranno",
+"winner": "Okamare",
+"loser": "Tyranno",
+"map": "Copenhagen",
+"wciv": "Byzantines",
+"lciv": "Gurjaras",
+"admin": false,
+"w_streak": 1,
+"l_streak": -1
+},
+{
+"game": 34,
+"group": "D",
+"stage": "Groups",
+"a": "Princess Dizzy",
+"b": "HereticalRob",
+"winner": "Princess Dizzy",
+"loser": "HereticalRob",
+"map": "Nomad Meadow",
+"wciv": "Hindustanis",
+"lciv": "Khmer",
+"admin": true,
+"w_streak": 1,
+"l_streak": -1
+},
+{
+"game": 35,
+"group": "D",
+"stage": "Groups",
+"a": "Princess Dizzy",
+"b": "HereticalRob",
+"winner": "HereticalRob",
+"loser": "Princess Dizzy",
+"map": "Copenhagen",
+"wciv": "Gurjaras",
+"lciv": "Burgundians",
+"admin": false,
+"w_streak": 1,
+"l_streak": -1
+},
+{
+"game": 36,
+"group": "D",
+"stage": "Groups",
+"a": "Princess Dizzy",
+"b": "HereticalRob",
+"winner": "HereticalRob",
+"loser": "Princess Dizzy",
+"map": "End of Silkroad",
+"wciv": "Lithuanians",
+"lciv": "Koreans",
+"admin": false,
+"w_streak": 2,
+"l_streak": -2
+},
+{
+"game": 37,
+"group": "E",
+"stage": "Groups",
+"a": "malon",
+"b": "Crystella",
+"winner": "malon",
+"loser": "Crystella",
+"map": "Desert Paradise",
+"wciv": "Romans",
+"lciv": "Huns",
+"admin": true,
+"w_streak": 1,
+"l_streak": -1
+},
+{
+"game": 38,
+"group": "E",
+"stage": "Groups",
+"a": "malon",
+"b": "Crystella",
+"winner": "malon",
+"loser": "Crystella",
+"map": "Coastal Forest",
+"wciv": "Tatars",
+"lciv": "Portuguese",
+"admin": false,
+"w_streak": 2,
+"l_streak": -2
+},
+{
+"game": 39,
+"group": "E",
+"stage": "Groups",
+"a": "malon",
+"b": "Crystella",
+"winner": "malon",
+"loser": "Crystella",
+"map": "End of Silkroad",
+"wciv": "Georgians",
+"lciv": "Poles",
+"admin": false,
+"w_streak": 3,
+"l_streak": -3
+},
+{
+"game": 40,
+"group": "E",
+"stage": "Groups",
+"a": "Baggypants",
+"b": "dumbcube",
+"winner": "Baggypants",
+"loser": "dumbcube",
+"map": "-",
+"wciv": "-",
+"lciv": "-",
+"admin": false,
+"w_streak": 1,
+"l_streak": -1
+},
+{
+"game": 41,
+"group": "E",
+"stage": "Groups",
+"a": "Baggypants",
+"b": "dumbcube",
+"winner": "Baggypants",
+"loser": "dumbcube",
+"map": "-",
+"wciv": "-",
+"lciv": "-",
+"admin": false,
+"w_streak": 2,
+"l_streak": -2
+},
+{
+"game": 42,
+"group": "E",
+"stage": "Groups",
+"a": "Baggypants",
+"b": "dumbcube",
+"winner": "Baggypants",
+"loser": "dumbcube",
+"map": "-",
+"wciv": "-",
+"lciv": "-",
+"admin": false,
+"w_streak": 3,
+"l_streak": -3
+},
+{
+"game": 43,
+"group": "A",
+"stage": "Groups",
+"a": "Enox4",
+"b": "airbudgoldenrec",
+"winner": "airbudgoldenrec",
+"loser": "Enox4",
+"map": "Wings",
+"wciv": "Khmer",
+"lciv": "Mongols",
+"admin": true,
+"w_streak": 1,
+"l_streak": -2
+},
+{
+"game": 44,
+"group": "A",
+"stage": "Groups",
+"a": "Enox4",
+"b": "airbudgoldenrec",
+"winner": "airbudgoldenrec",
+"loser": "Enox4",
+"map": "Dzong",
+"wciv": "Bengalis",
+"lciv": "Spanish",
+"admin": false,
+"w_streak": 2,
+"l_streak": -3
+},
+{
+"game": 45,
+"group": "A",
+"stage": "Groups",
+"a": "Enox4",
+"b": "airbudgoldenrec",
+"winner": "airbudgoldenrec",
+"loser": "Enox4",
+"map": "Desert Paradise",
+"wciv": "Berbers",
+"lciv": "Armenians",
+"admin": false,
+"w_streak": 3,
+"l_streak": -4
+},
+{
+"game": 46,
+"group": "A",
+"stage": "Groups",
+"a": "ButterG",
+"b": "JH65",
+"winner": "JH65",
+"loser": "ButterG",
+"map": "End of Silkroad",
+"wciv": "Saracens",
+"lciv": "Georgians",
+"admin": true,
+"w_streak": 2,
+"l_streak": -4
+},
+{
+"game": 47,
+"group": "A",
+"stage": "Groups",
+"a": "ButterG",
+"b": "JH65",
+"winner": "JH65",
+"loser": "ButterG",
+"map": "Coastal Forest",
+"wciv": "Mongols",
+"lciv": "Persians",
+"admin": false,
+"w_streak": 3,
+"l_streak": -5
+},
+{
+"game": 48,
+"group": "A",
+"stage": "Groups",
+"a": "ButterG",
+"b": "JH65",
+"winner": "JH65",
+"loser": "ButterG",
+"map": "Dzong",
+"wciv": "-",
+"lciv": "-",
+"admin": false,
+"w_streak": 4,
+"l_streak": -6
+},
+{
+"game": 49,
+"group": "A",
+"stage": "Groups",
+"a": "Forkan Rick",
+"b": "GreatestWarlord",
+"winner": "Forkan Rick",
+"loser": "GreatestWarlord",
+"map": "Wings",
+"wciv": "Georgians",
+"lciv": "Hindustanis",
+"admin": true,
+"w_streak": 3,
+"l_streak": -1
+},
+{
+"game": 50,
+"group": "A",
+"stage": "Groups",
+"a": "Forkan Rick",
+"b": "GreatestWarlord",
+"winner": "Forkan Rick",
+"loser": "GreatestWarlord",
+"map": "Copenhagen",
+"wciv": "Byzantines",
+"lciv": "Khmer",
+"admin": false,
+"w_streak": 4,
+"l_streak": -2
+},
+{
+"game": 51,
+"group": "A",
+"stage": "Groups",
+"a": "Forkan Rick",
+"b": "GreatestWarlord",
+"winner": "Forkan Rick",
+"loser": "GreatestWarlord",
+"map": "Nomad Meadow",
+"wciv": "-",
+"lciv": "-",
+"admin": false,
+"w_streak": 5,
+"l_streak": -3
+},
+{
+"game": 52,
+"group": "B",
+"stage": "Groups",
+"a": "EmperorNoob97",
+"b": "8odoros",
+"winner": "EmperorNoob97",
+"loser": "8odoros",
+"map": "Desert Paradise",
+"wciv": "Dravidians",
+"lciv": "Italians",
+"admin": true,
+"w_streak": 4,
+"l_streak": -4
+},
+{
+"game": 53,
+"group": "B",
+"stage": "Groups",
+"a": "EmperorNoob97",
+"b": "8odoros",
+"winner": "EmperorNoob97",
+"loser": "8odoros",
+"map": "Nomad Meadow",
+"wciv": "Incas",
+"lciv": "Malians",
+"admin": false,
+"w_streak": 5,
+"l_streak": -5
+},
+{
+"game": 54,
+"group": "B",
+"stage": "Groups",
+"a": "EmperorNoob97",
+"b": "8odoros",
+"winner": "8odoros",
+"loser": "EmperorNoob97",
+"map": "Copenhagen",
+"wciv": "Ethiopians",
+"lciv": "Byzantines",
+"admin": false,
+"w_streak": 1,
+"l_streak": -1
+},
+{
+"game": 55,
+"group": "B",
+"stage": "Groups",
+"a": "PrinceFinnik",
+"b": "fj5589",
+"winner": "PrinceFinnik",
+"loser": "fj5589",
+"map": "Coastal Forest",
+"wciv": "Georgians",
+"lciv": "Byzantines",
+"admin": true,
+"w_streak": 2,
+"l_streak": -4
+},
+{
+"game": 56,
+"group": "B",
+"stage": "Groups",
+"a": "PrinceFinnik",
+"b": "fj5589",
+"winner": "fj5589",
+"loser": "PrinceFinnik",
+"map": "Desert Paradise",
+"wciv": "Romans",
+"lciv": "Cumans",
+"admin": false,
+"w_streak": 1,
+"l_streak": -1
+},
+{
+"game": 57,
+"group": "B",
+"stage": "Groups",
+"a": "PrinceFinnik",
+"b": "fj5589",
+"winner": "PrinceFinnik",
+"loser": "fj5589",
+"map": "Wings",
+"wciv": "Khmer",
+"lciv": "Sicilians",
+"admin": false,
+"w_streak": 1,
+"l_streak": -1
+},
+{
+"game": 58,
+"group": "B",
+"stage": "Groups",
+"a": "xCONTORTIONISTx",
+"b": "Brundleguy",
+"winner": "Brundleguy",
+"loser": "xCONTORTIONISTx",
+"map": "-",
+"wciv": "-",
+"lciv": "-",
+"admin": false,
+"w_streak": 1,
+"l_streak": -1
+},
+{
+"game": 59,
+"group": "B",
+"stage": "Groups",
+"a": "xCONTORTIONISTx",
+"b": "Brundleguy",
+"winner": "Brundleguy",
+"loser": "xCONTORTIONISTx",
+"map": "-",
+"wciv": "-",
+"lciv": "-",
+"admin": false,
+"w_streak": 2,
+"l_streak": -2
+},
+{
+"game": 60,
+"group": "B",
+"stage": "Groups",
+"a": "xCONTORTIONISTx",
+"b": "Brundleguy",
+"winner": "Brundleguy",
+"loser": "xCONTORTIONISTx",
+"map": "-",
+"wciv": "-",
+"lciv": "-",
+"admin": false,
+"w_streak": 3,
+"l_streak": -3
+},
+{
+"game": 61,
+"group": "C",
+"stage": "Groups",
+"a": "P0WMATT",
+"b": "SilverBloom",
+"winner": "P0WMATT",
+"loser": "SilverBloom",
+"map": "Nomad Meadow",
+"wciv": "Huns",
+"lciv": "Ethiopians",
+"admin": true,
+"w_streak": 1,
+"l_streak": -4
+},
+{
+"game": 62,
+"group": "C",
+"stage": "Groups",
+"a": "P0WMATT",
+"b": "SilverBloom",
+"winner": "P0WMATT",
+"loser": "SilverBloom",
+"map": "Copenhagen",
+"wciv": "Spanish",
+"lciv": "Sicilians",
+"admin": false,
+"w_streak": 2,
+"l_streak": -5
+},
+{
+"game": 63,
+"group": "C",
+"stage": "Groups",
+"a": "P0WMATT",
+"b": "SilverBloom",
+"winner": "P0WMATT",
+"loser": "SilverBloom",
+"map": "Triple Tunnel",
+"wciv": "Malay",
+"lciv": "Berbers",
+"admin": false,
+"w_streak": 3,
+"l_streak": -6
+},
+{
+"game": 64,
+"group": "C",
+"stage": "Groups",
+"a": "Arsenikos1329",
+"b": "SoulsKeeper",
+"winner": "SoulsKeeper",
+"loser": "Arsenikos1329",
+"map": "-",
+"wciv": "-",
+"lciv": "-",
+"admin": false,
+"w_streak": 3,
+"l_streak": -4
+},
+{
+"game": 65,
+"group": "C",
+"stage": "Groups",
+"a": "Arsenikos1329",
+"b": "SoulsKeeper",
+"winner": "SoulsKeeper",
+"loser": "Arsenikos1329",
+"map": "-",
+"wciv": "-",
+"lciv": "-",
+"admin": false,
+"w_streak": 4,
+"l_streak": -5
+},
+{
+"game": 66,
+"group": "C",
+"stage": "Groups",
+"a": "Arsenikos1329",
+"b": "SoulsKeeper",
+"winner": "SoulsKeeper",
+"loser": "Arsenikos1329",
+"map": "-",
+"wciv": "-",
+"lciv": "-",
+"admin": false,
+"w_streak": 5,
+"l_streak": -6
+},
+{
+"game": 67,
+"group": "C",
+"stage": "Groups",
+"a": "RDO",
+"b": "JuGGer42",
+"winner": "JuGGer42",
+"loser": "RDO",
+"map": "Nomad Meadow",
+"wciv": "Spanish",
+"lciv": "Berbers",
+"admin": true,
+"w_streak": 4,
+"l_streak": -1
+},
+{
+"game": 68,
+"group": "C",
+"stage": "Groups",
+"a": "RDO",
+"b": "JuGGer42",
+"winner": "JuGGer42",
+"loser": "RDO",
+"map": "Dzong",
+"wciv": "Romans",
+"lciv": "Burgundians",
+"admin": false,
+"w_streak": 5,
+"l_streak": -2
+},
+{
+"game": 69,
+"group": "C",
+"stage": "Groups",
+"a": "RDO",
+"b": "JuGGer42",
+"winner": "JuGGer42",
+"loser": "RDO",
+"map": "Triple Tunnel",
+"wciv": "Poles",
+"lciv": "Bohemians",
+"admin": false,
+"w_streak": 6,
+"l_streak": -3
+},
+{
+"game": 70,
+"group": "D",
+"stage": "Groups",
+"a": "Princess Dizzy",
+"b": "Tyranno",
+"winner": "Tyranno",
+"loser": "Princess Dizzy",
+"map": "Sidewinder",
+"wciv": "Bengalis",
+"lciv": "Burmese",
+"admin": true,
+"w_streak": 1,
+"l_streak": -3
+},
+{
+"game": 71,
+"group": "D",
+"stage": "Groups",
+"a": "Princess Dizzy",
+"b": "Tyranno",
+"winner": "Princess Dizzy",
+"loser": "Tyranno",
+"map": "End of Silkroad",
+"wciv": "Sicilians",
+"lciv": "Gurjaras",
+"admin": false,
+"w_streak": 1,
+"l_streak": -1
+},
+{
+"game": 72,
+"group": "D",
+"stage": "Groups",
+"a": "Princess Dizzy",
+"b": "Tyranno",
+"winner": "Princess Dizzy",
+"loser": "Tyranno",
+"map": "Wings",
+"wciv": "Romans",
+"lciv": "Hindustanis",
+"admin": false,
+"w_streak": 2,
+"l_streak": -2
+},
+{
+"game": 73,
+"group": "D",
+"stage": "Groups",
+"a": "HereticalRob",
+"b": "SirKillAlot",
+"winner": "SirKillAlot",
+"loser": "HereticalRob",
+"map": "Sidewinder",
+"wciv": "Hindustanis",
+"lciv": "Khmer",
+"admin": true,
+"w_streak": 4,
+"l_streak": -1
+},
+{
+"game": 74,
+"group": "D",
+"stage": "Groups",
+"a": "HereticalRob",
+"b": "SirKillAlot",
+"winner": "SirKillAlot",
+"loser": "HereticalRob",
+"map": "Dzong",
+"wciv": "Cumans",
+"lciv": "Portuguese",
+"admin": false,
+"w_streak": 5,
+"l_streak": -2
+},
+{
+"game": 75,
+"group": "D",
+"stage": "Groups",
+"a": "HereticalRob",
+"b": "SirKillAlot",
+"winner": "SirKillAlot",
+"loser": "HereticalRob",
+"map": "Coastal Forest",
+"wciv": "Gurjaras",
+"lciv": "Magyars",
+"admin": false,
+"w_streak": 6,
+"l_streak": -3
+},
+{
+"game": 76,
+"group": "D",
+"stage": "Groups",
+"a": "Tupamaro",
+"b": "Okamare",
+"winner": "Okamare",
+"loser": "Tupamaro",
+"map": "-",
+"wciv": "-",
+"lciv": "-",
+"admin": false,
+"w_streak": 2,
+"l_streak": -4
+},
+{
+"game": 77,
+"group": "D",
+"stage": "Groups",
+"a": "Tupamaro",
+"b": "Okamare",
+"winner": "Okamare",
+"loser": "Tupamaro",
+"map": "-",
+"wciv": "-",
+"lciv": "-",
+"admin": false,
+"w_streak": 3,
+"l_streak": -5
+},
+{
+"game": 78,
+"group": "D",
+"stage": "Groups",
+"a": "Tupamaro",
+"b": "Okamare",
+"winner": "Okamare",
+"loser": "Tupamaro",
+"map": "-",
+"wciv": "-",
+"lciv": "-",
+"admin": false,
+"w_streak": 4,
+"l_streak": -6
+},
+{
+"game": 79,
+"group": "E",
+"stage": "Groups",
+"a": "Baggypants",
+"b": "Crystella",
+"winner": "Baggypants",
+"loser": "Crystella",
+"map": "Coastal Forest",
+"wciv": "Britons",
+"lciv": "Persians",
+"admin": true,
+"w_streak": 4,
+"l_streak": -4
+},
+{
+"game": 80,
+"group": "E",
+"stage": "Groups",
+"a": "Baggypants",
+"b": "Crystella",
+"winner": "Baggypants",
+"loser": "Crystella",
+"map": "Copenhagen",
+"wciv": "Franks",
+"lciv": "Bohemians",
+"admin": false,
+"w_streak": 5,
+"l_streak": -5
+},
+{
+"game": 81,
+"group": "E",
+"stage": "Groups",
+"a": "Baggypants",
+"b": "Crystella",
+"winner": "Baggypants",
+"loser": "Crystella",
+"map": "Triple Tunnel",
+"wciv": "Burgundians",
+"lciv": "Cumans",
+"admin": false,
+"w_streak": 6,
+"l_streak": -6
+},
+{
+"game": 82,
+"group": "E",
+"stage": "Groups",
+"a": "sems",
+"b": "malon",
+"winner": "sems",
+"loser": "malon",
+"map": "Copenhagen",
+"wciv": "Burgundians",
+"lciv": "Bulgarians",
+"admin": true,
+"w_streak": 1,
+"l_streak": -1
+},
+{
+"game": 83,
+"group": "E",
+"stage": "Groups",
+"a": "sems",
+"b": "malon",
+"winner": "malon",
+"loser": "sems",
+"map": "Triple Tunnel",
+"wciv": "Hindustanis",
+"lciv": "Tatars",
+"admin": false,
+"w_streak": 1,
+"l_streak": -1
+},
+{
+"game": 84,
+"group": "E",
+"stage": "Groups",
+"a": "sems",
+"b": "malon",
+"winner": "sems",
+"loser": "malon",
+"map": "Evacuation",
+"wciv": "Malay",
+"lciv": "Persians",
+"admin": false,
+"w_streak": 1,
+"l_streak": -1
+},
+{
+"game": 85,
+"group": "A",
+"stage": "Groups",
+"a": "JH65",
+"b": "airbudgoldenrec",
+"winner": "airbudgoldenrec",
+"loser": "JH65",
+"map": "End of Silkroad",
+"wciv": "Saracens",
+"lciv": "Mongols",
+"admin": true,
+"w_streak": 4,
+"l_streak": -1
+},
+{
+"game": 86,
+"group": "A",
+"stage": "Groups",
+"a": "JH65",
+"b": "airbudgoldenrec",
+"winner": "JH65",
+"loser": "airbudgoldenrec",
+"map": "Sidewinder",
+"wciv": "Malians",
+"lciv": "Bohemians",
+"admin": false,
+"w_streak": 1,
+"l_streak": -1
+},
+{
+"game": 87,
+"group": "A",
+"stage": "Groups",
+"a": "JH65",
+"b": "airbudgoldenrec",
+"winner": "JH65",
+"loser": "airbudgoldenrec",
+"map": "Copenhagen",
+"wciv": "Hindustanis",
+"lciv": "Bengalis",
+"admin": false,
+"w_streak": 2,
+"l_streak": -2
+},
+{
+"game": 88,
+"group": "A",
+"stage": "Groups",
+"a": "Enox4",
+"b": "GreatestWarlord",
+"winner": "GreatestWarlord",
+"loser": "Enox4",
+"map": "Coastal Forest",
+"wciv": "Japanese",
+"lciv": "Vietnamese",
+"admin": true,
+"w_streak": 1,
+"l_streak": -5
+},
+{
+"game": 89,
+"group": "A",
+"stage": "Groups",
+"a": "Enox4",
+"b": "GreatestWarlord",
+"winner": "GreatestWarlord",
+"loser": "Enox4",
+"map": "Dzong",
+"wciv": "Franks",
+"lciv": "Spanish",
+"admin": false,
+"w_streak": 2,
+"l_streak": -6
+},
+{
+"game": 90,
+"group": "A",
+"stage": "Groups",
+"a": "Enox4",
+"b": "GreatestWarlord",
+"winner": "GreatestWarlord",
+"loser": "Enox4",
+"map": "Copenhagen",
+"wciv": "Khmer",
+"lciv": "Mongols",
+"admin": false,
+"w_streak": 3,
+"l_streak": -7
+},
+{
+"game": 91,
+"group": "A",
+"stage": "Groups",
+"a": "ButterG",
+"b": "Forkan Rick",
+"winner": "ButterG",
+"loser": "Forkan Rick",
+"map": "Desert Paradise",
+"wciv": "Berbers",
+"lciv": "Hindustanis",
+"admin": true,
+"w_streak": 1,
+"l_streak": -1
+},
+{
+"game": 92,
+"group": "A",
+"stage": "Groups",
+"a": "ButterG",
+"b": "Forkan Rick",
+"winner": "Forkan Rick",
+"loser": "ButterG",
+"map": "Dzong",
+"wciv": "Huns",
+"lciv": "Britons",
+"admin": false,
+"w_streak": 1,
+"l_streak": -1
+},
+{
+"game": 93,
+"group": "A",
+"stage": "Groups",
+"a": "ButterG",
+"b": "Forkan Rick",
+"winner": "ButterG",
+"loser": "Forkan Rick",
+"map": "Copenhagen",
+"wciv": "Burgundians",
+"lciv": "Bohemians",
+"admin": false,
+"w_streak": 1,
+"l_streak": -1
+},
+{
+"game": 94,
+"group": "B",
+"stage": "Groups",
+"a": "8odoros",
+"b": "fj5589",
+"winner": "fj5589",
+"loser": "8odoros",
+"map": "Copenhagen",
+"wciv": "Sicilians",
+"lciv": "Byzantines",
+"admin": true,
+"w_streak": 1,
+"l_streak": -1
+},
+{
+"game": 95,
+"group": "B",
+"stage": "Groups",
+"a": "8odoros",
+"b": "fj5589",
+"winner": "fj5589",
+"loser": "8odoros",
+"map": "Nomad Meadow",
+"wciv": "Koreans",
+"lciv": "Italians",
+"admin": false,
+"w_streak": 2,
+"l_streak": -2
+},
+{
+"game": 96,
+"group": "B",
+"stage": "Groups",
+"a": "8odoros",
+"b": "fj5589",
+"winner": "fj5589",
+"loser": "8odoros",
+"map": "Desert Paradise",
+"wciv": "Romans",
+"lciv": "Ethiopians",
+"admin": false,
+"w_streak": 3,
+"l_streak": -3
+},
+{
+"game": 97,
+"group": "B",
+"stage": "Groups",
+"a": "EmperorNoob97",
+"b": "Brundleguy",
+"winner": "EmperorNoob97",
+"loser": "Brundleguy",
+"map": "Evacuation",
+"wciv": "Byzantines",
+"lciv": "Britons",
+"admin": true,
+"w_streak": 1,
+"l_streak": -1
+},
+{
+"game": 98,
+"group": "B",
+"stage": "Groups",
+"a": "EmperorNoob97",
+"b": "Brundleguy",
+"winner": "EmperorNoob97",
+"loser": "Brundleguy",
+"map": "Wings",
+"wciv": "Khmer",
+"lciv": "Ethiopians",
+"admin": false,
+"w_streak": 2,
+"l_streak": -2
+},
+{
+"game": 99,
+"group": "B",
+"stage": "Groups",
+"a": "EmperorNoob97",
+"b": "Brundleguy",
+"winner": "EmperorNoob97",
+"loser": "Brundleguy",
+"map": "Nomad Meadow",
+"wciv": "Incas",
+"lciv": "Mayans",
+"admin": false,
+"w_streak": 3,
+"l_streak": -3
+},
+{
+"game": 100,
+"group": "B",
+"stage": "Groups",
+"a": "xCONTORTIONISTx",
+"b": "PrinceFinnik",
+"winner": "PrinceFinnik",
+"loser": "xCONTORTIONISTx",
+"map": "-",
+"wciv": "-",
+"lciv": "-",
+"admin": false,
+"w_streak": 2,
+"l_streak": -4
+},
+{
+"game": 101,
+"group": "B",
+"stage": "Groups",
+"a": "xCONTORTIONISTx",
+"b": "PrinceFinnik",
+"winner": "PrinceFinnik",
+"loser": "xCONTORTIONISTx",
+"map": "-",
+"wciv": "-",
+"lciv": "-",
+"admin": false,
+"w_streak": 3,
+"l_streak": -5
+},
+{
+"game": 102,
+"group": "B",
+"stage": "Groups",
+"a": "xCONTORTIONISTx",
+"b": "PrinceFinnik",
+"winner": "PrinceFinnik",
+"loser": "xCONTORTIONISTx",
+"map": "-",
+"wciv": "-",
+"lciv": "-",
+"admin": false,
+"w_streak": 4,
+"l_streak": -6
+},
+{
+"game": 103,
+"group": "C",
+"stage": "Groups",
+"a": "SilverBloom",
+"b": "SoulsKeeper",
+"winner": "SilverBloom",
+"loser": "SoulsKeeper",
+"map": "-",
+"wciv": "-",
+"lciv": "-",
+"admin": false,
+"w_streak": 1,
+"l_streak": -1
+},
+{
+"game": 104,
+"group": "C",
+"stage": "Groups",
+"a": "SilverBloom",
+"b": "SoulsKeeper",
+"winner": "SilverBloom",
+"loser": "SoulsKeeper",
+"map": "-",
+"wciv": "-",
+"lciv": "-",
+"admin": false,
+"w_streak": 2,
+"l_streak": -2
+},
+{
+"game": 105,
+"group": "C",
+"stage": "Groups",
+"a": "SilverBloom",
+"b": "SoulsKeeper",
+"winner": "SilverBloom",
+"loser": "SoulsKeeper",
+"map": "-",
+"wciv": "-",
+"lciv": "-",
+"admin": false,
+"w_streak": 3,
+"l_streak": -3
+},
+{
+"game": 106,
+"group": "C",
+"stage": "Groups",
+"a": "P0WMATT",
+"b": "JuGGer42",
+"winner": "P0WMATT",
+"loser": "JuGGer42",
+"map": "Dzong",
+"wciv": "Spanish",
+"lciv": "Poles",
+"admin": true,
+"w_streak": 4,
+"l_streak": -1
+},
+{
+"game": 107,
+"group": "C",
+"stage": "Groups",
+"a": "P0WMATT",
+"b": "JuGGer42",
+"winner": "JuGGer42",
+"loser": "P0WMATT",
+"map": "Nomad Meadow",
+"wciv": "Mongols",
+"lciv": "Malay",
+"admin": false,
+"w_streak": 1,
+"l_streak": -1
+},
+{
+"game": 108,
+"group": "C",
+"stage": "Groups",
+"a": "P0WMATT",
+"b": "JuGGer42",
+"winner": "JuGGer42",
+"loser": "P0WMATT",
+"map": "End of Silkroad",
+"wciv": "Turks",
+"lciv": "Georgians",
+"admin": false,
+"w_streak": 2,
+"l_streak": -2
+},
+{
+"game": 109,
+"group": "C",
+"stage": "Groups",
+"a": "Arsenikos1329",
+"b": "RDO",
+"winner": "RDO",
+"loser": "Arsenikos1329",
+"map": "-",
+"wciv": "-",
+"lciv": "-",
+"admin": false,
+"w_streak": 1,
+"l_streak": -7
+},
+{
+"game": 110,
+"group": "C",
+"stage": "Groups",
+"a": "Arsenikos1329",
+"b": "RDO",
+"winner": "RDO",
+"loser": "Arsenikos1329",
+"map": "-",
+"wciv": "-",
+"lciv": "-",
+"admin": false,
+"w_streak": 2,
+"l_streak": -8
+},
+{
+"game": 111,
+"group": "C",
+"stage": "Groups",
+"a": "Arsenikos1329",
+"b": "RDO",
+"winner": "RDO",
+"loser": "Arsenikos1329",
+"map": "-",
+"wciv": "-",
+"lciv": "-",
+"admin": false,
+"w_streak": 3,
+"l_streak": -9
+},
+{
+"game": 112,
+"group": "D",
+"stage": "Groups",
+"a": "HereticalRob",
+"b": "Tyranno",
+"winner": "Tyranno",
+"loser": "HereticalRob",
+"map": "Desert Paradise",
+"wciv": "Cumans",
+"lciv": "Lithuanians",
+"admin": true,
+"w_streak": 1,
+"l_streak": -4
+},
+{
+"game": 113,
+"group": "D",
+"stage": "Groups",
+"a": "HereticalRob",
+"b": "Tyranno",
+"winner": "HereticalRob",
+"loser": "Tyranno",
+"map": "Coastal Forest",
+"wciv": "Slavs",
+"lciv": "Gurjaras",
+"admin": false,
+"w_streak": 1,
+"l_streak": -1
+},
+{
+"game": 114,
+"group": "D",
+"stage": "Groups",
+"a": "HereticalRob",
+"b": "Tyranno",
+"winner": "Tyranno",
+"loser": "HereticalRob",
+"map": "Wings",
+"wciv": "Hindustanis",
+"lciv": "Magyars",
+"admin": false,
+"w_streak": 1,
+"l_streak": -1
+},
+{
+"game": 115,
+"group": "D",
+"stage": "Groups",
+"a": "Tupamaro",
+"b": "Princess Dizzy",
+"winner": "Princess Dizzy",
+"loser": "Tupamaro",
+"map": "-",
+"wciv": "-",
+"lciv": "-",
+"admin": false,
+"w_streak": 3,
+"l_streak": -7
+},
+{
+"game": 116,
+"group": "D",
+"stage": "Groups",
+"a": "Tupamaro",
+"b": "Princess Dizzy",
+"winner": "Princess Dizzy",
+"loser": "Tupamaro",
+"map": "-",
+"wciv": "-",
+"lciv": "-",
+"admin": false,
+"w_streak": 4,
+"l_streak": -8
+},
+{
+"game": 117,
+"group": "D",
+"stage": "Groups",
+"a": "Tupamaro",
+"b": "Princess Dizzy",
+"winner": "Princess Dizzy",
+"loser": "Tupamaro",
+"map": "-",
+"wciv": "-",
+"lciv": "-",
+"admin": false,
+"w_streak": 5,
+"l_streak": -9
+},
+{
+"game": 118,
+"group": "D",
+"stage": "Groups",
+"a": "SirKillAlot",
+"b": "Okamare",
+"winner": "Okamare",
+"loser": "SirKillAlot",
+"map": "Dzong",
+"wciv": "Hindustanis",
+"lciv": "Cumans",
+"admin": true,
+"w_streak": 5,
+"l_streak": -1
+},
+{
+"game": 119,
+"group": "D",
+"stage": "Groups",
+"a": "SirKillAlot",
+"b": "Okamare",
+"winner": "Okamare",
+"loser": "SirKillAlot",
+"map": "Coastal Forest",
+"wciv": "Japanese",
+"lciv": "Romans",
+"admin": false,
+"w_streak": 6,
+"l_streak": -2
+},
+{
+"game": 120,
+"group": "D",
+"stage": "Groups",
+"a": "SirKillAlot",
+"b": "Okamare",
+"winner": "Okamare",
+"loser": "SirKillAlot",
+"map": "Nomad Meadow",
+"wciv": "Huns",
+"lciv": "Portuguese",
+"admin": false,
+"w_streak": 7,
+"l_streak": -3
+},
+{
+"game": 121,
+"group": "E",
+"stage": "Groups",
+"a": "Baggypants",
+"b": "sems",
+"winner": "sems",
+"loser": "Baggypants",
+"map": "Desert Paradise",
+"wciv": "Tatars",
+"lciv": "Burgundians",
+"admin": true,
+"w_streak": 2,
+"l_streak": -1
+},
+{
+"game": 122,
+"group": "E",
+"stage": "Groups",
+"a": "Baggypants",
+"b": "sems",
+"winner": "sems",
+"loser": "Baggypants",
+"map": "Copenhagen",
+"wciv": "Malay",
+"lciv": "Franks",
+"admin": false,
+"w_streak": 3,
+"l_streak": -2
+},
+{
+"game": 123,
+"group": "E",
+"stage": "Groups",
+"a": "Baggypants",
+"b": "sems",
+"winner": "sems",
+"loser": "Baggypants",
+"map": "Evacuation",
+"wciv": "Persians",
+"lciv": "Britons",
+"admin": false,
+"w_streak": 4,
+"l_streak": -3
+},
+{
+"game": 124,
+"group": "E",
+"stage": "Groups",
+"a": "dumbcube",
+"b": "Crystella",
+"winner": "Crystella",
+"loser": "dumbcube",
+"map": "-",
+"wciv": "-",
+"lciv": "-",
+"admin": false,
+"w_streak": 1,
+"l_streak": -4
+},
+{
+"game": 125,
+"group": "E",
+"stage": "Groups",
+"a": "dumbcube",
+"b": "Crystella",
+"winner": "Crystella",
+"loser": "dumbcube",
+"map": "-",
+"wciv": "-",
+"lciv": "-",
+"admin": false,
+"w_streak": 2,
+"l_streak": -5
+},
+{
+"game": 126,
+"group": "E",
+"stage": "Groups",
+"a": "dumbcube",
+"b": "Crystella",
+"winner": "Crystella",
+"loser": "dumbcube",
+"map": "-",
+"wciv": "-",
+"lciv": "-",
+"admin": false,
+"w_streak": 3,
+"l_streak": -6
+},
+{
+"game": 127,
+"group": "A",
+"stage": "Groups",
+"a": "Forkan Rick",
+"b": "Enox4",
+"winner": "Forkan Rick",
+"loser": "Enox4",
+"map": "Desert Paradise",
+"wciv": "Hindustanis",
+"lciv": "Saracens",
+"admin": true,
+"w_streak": 1,
+"l_streak": -8
+},
+{
+"game": 128,
+"group": "A",
+"stage": "Groups",
+"a": "Forkan Rick",
+"b": "Enox4",
+"winner": "Forkan Rick",
+"loser": "Enox4",
+"map": "Evacuation",
+"wciv": "Mongols",
+"lciv": "Byzantines",
+"admin": false,
+"w_streak": 2,
+"l_streak": -9
+},
+{
+"game": 129,
+"group": "A",
+"stage": "Groups",
+"a": "Forkan Rick",
+"b": "Enox4",
+"winner": "Forkan Rick",
+"loser": "Enox4",
+"map": "Triple Tunnel",
+"wciv": "Bohemians",
+"lciv": "Georgians",
+"admin": false,
+"w_streak": 3,
+"l_streak": -10
+},
+{
+"game": 130,
+"group": "A",
+"stage": "Groups",
+"a": "JH65",
+"b": "GreatestWarlord",
+"winner": "JH65",
+"loser": "GreatestWarlord",
+"map": "Triple Tunnel",
+"wciv": "Japanese",
+"lciv": "Goths",
+"admin": true,
+"w_streak": 3,
+"l_streak": -1
+},
+{
+"game": 131,
+"group": "A",
+"stage": "Groups",
+"a": "JH65",
+"b": "GreatestWarlord",
+"winner": "JH65",
+"loser": "GreatestWarlord",
+"map": "Sidewinder",
+"wciv": "Hindustanis",
+"lciv": "Cumans",
+"admin": false,
+"w_streak": 4,
+"l_streak": -2
+},
+{
+"game": 132,
+"group": "A",
+"stage": "Groups",
+"a": "JH65",
+"b": "GreatestWarlord",
+"winner": "JH65",
+"loser": "GreatestWarlord",
+"map": "Evacuation",
+"wciv": "Mongols",
+"lciv": "Saracens",
+"admin": false,
+"w_streak": 5,
+"l_streak": -3
+},
+{
+"game": 133,
+"group": "A",
+"stage": "Groups",
+"a": "ButterG",
+"b": "airbudgoldenrec",
+"winner": "airbudgoldenrec",
+"loser": "ButterG",
+"map": "-",
+"wciv": "-",
+"lciv": "-",
+"admin": false,
+"w_streak": 1,
+"l_streak": -1
+},
+{
+"game": 134,
+"group": "A",
+"stage": "Groups",
+"a": "ButterG",
+"b": "airbudgoldenrec",
+"winner": "airbudgoldenrec",
+"loser": "ButterG",
+"map": "-",
+"wciv": "-",
+"lciv": "-",
+"admin": false,
+"w_streak": 2,
+"l_streak": -2
+},
+{
+"game": 135,
+"group": "A",
+"stage": "Groups",
+"a": "ButterG",
+"b": "airbudgoldenrec",
+"winner": "airbudgoldenrec",
+"loser": "ButterG",
+"map": "-",
+"wciv": "-",
+"lciv": "-",
+"admin": false,
+"w_streak": 3,
+"l_streak": -3
+},
+{
+"game": 136,
+"group": "B",
+"stage": "Groups",
+"a": "xCONTORTIONISTx",
+"b": "EmperorNoob97",
+"winner": "EmperorNoob97",
+"loser": "xCONTORTIONISTx",
+"map": "Nomad Meadow",
+"wciv": "Incas",
+"lciv": "Malay",
+"admin": true,
+"w_streak": 4,
+"l_streak": -7
+},
+{
+"game": 137,
+"group": "B",
+"stage": "Groups",
+"a": "xCONTORTIONISTx",
+"b": "EmperorNoob97",
+"winner": "xCONTORTIONISTx",
+"loser": "EmperorNoob97",
+"map": "Desert Paradise",
+"wciv": "Berbers",
+"lciv": "Malians",
+"admin": false,
+"w_streak": 1,
+"l_streak": -1
+},
+{
+"game": 138,
+"group": "B",
+"stage": "Groups",
+"a": "xCONTORTIONISTx",
+"b": "EmperorNoob97",
+"winner": "EmperorNoob97",
+"loser": "xCONTORTIONISTx",
+"map": "Copenhagen",
+"wciv": "Dravidians",
+"lciv": "Vikings",
+"admin": false,
+"w_streak": 1,
+"l_streak": -1
+},
+{
+"game": 139,
+"group": "B",
+"stage": "Groups",
+"a": "Brundleguy",
+"b": "fj5589",
+"winner": "fj5589",
+"loser": "Brundleguy",
+"map": "Coastal Forest",
+"wciv": "Persians",
+"lciv": "Vietnamese",
+"admin": true,
+"w_streak": 4,
+"l_streak": -4
+},
+{
+"game": 140,
+"group": "B",
+"stage": "Groups",
+"a": "Brundleguy",
+"b": "fj5589",
+"winner": "fj5589",
+"loser": "Brundleguy",
+"map": "Wings",
+"wciv": "Lithuanians",
+"lciv": "Ethiopians",
+"admin": false,
+"w_streak": 5,
+"l_streak": -5
+},
+{
+"game": 141,
+"group": "B",
+"stage": "Groups",
+"a": "Brundleguy",
+"b": "fj5589",
+"winner": "Brundleguy",
+"loser": "fj5589",
+"map": "Desert Paradise",
+"wciv": "Britons",
+"lciv": "Romans",
+"admin": false,
+"w_streak": 1,
+"l_streak": -1
+},
+{
+"game": 142,
+"group": "B",
+"stage": "Groups",
+"a": "8odoros",
+"b": "PrinceFinnik",
+"winner": "PrinceFinnik",
+"loser": "8odoros",
+"map": "Nomad Meadow",
+"wciv": "Georgians",
+"lciv": "Vietnamese",
+"admin": true,
+"w_streak": 5,
+"l_streak": -4
+},
+{
+"game": 143,
+"group": "B",
+"stage": "Groups",
+"a": "8odoros",
+"b": "PrinceFinnik",
+"winner": "PrinceFinnik",
+"loser": "8odoros",
+"map": "Wings",
+"wciv": "Incas",
+"lciv": "Malians",
+"admin": false,
+"w_streak": 6,
+"l_streak": -5
+},
+{
+"game": 144,
+"group": "B",
+"stage": "Groups",
+"a": "8odoros",
+"b": "PrinceFinnik",
+"winner": "PrinceFinnik",
+"loser": "8odoros",
+"map": "Copenhagen",
+"wciv": "Portuguese",
+"lciv": "Ethiopians",
+"admin": false,
+"w_streak": 7,
+"l_streak": -6
+},
+{
+"game": 145,
+"group": "C",
+"stage": "Groups",
+"a": "P0WMATT",
+"b": "RDO",
+"winner": "P0WMATT",
+"loser": "RDO",
+"map": "Dzong",
+"wciv": "Spanish",
+"lciv": "Goths",
+"admin": true,
+"w_streak": 1,
+"l_streak": -1
+},
+{
+"game": 146,
+"group": "C",
+"stage": "Groups",
+"a": "P0WMATT",
+"b": "RDO",
+"winner": "P0WMATT",
+"loser": "RDO",
+"map": "Nomad Meadow",
+"wciv": "Huns",
+"lciv": "Koreans",
+"admin": false,
+"w_streak": 2,
+"l_streak": -2
+},
+{
+"game": 147,
+"group": "C",
+"stage": "Groups",
+"a": "P0WMATT",
+"b": "RDO",
+"winner": "RDO",
+"loser": "P0WMATT",
+"map": "Copenhagen",
+"wciv": "Bengalis",
+"lciv": "Georgians",
+"admin": false,
+"w_streak": 1,
+"l_streak": -1
+},
+{
+"game": 148,
+"group": "C",
+"stage": "Groups",
+"a": "SoulsKeeper",
+"b": "JuGGer42",
+"winner": "JuGGer42",
+"loser": "SoulsKeeper",
+"map": "End of Silkroad",
+"wciv": "Goths",
+"lciv": "Spanish",
+"admin": true,
+"w_streak": 3,
+"l_streak": -4
+},
+{
+"game": 149,
+"group": "C",
+"stage": "Groups",
+"a": "SoulsKeeper",
+"b": "JuGGer42",
+"winner": "JuGGer42",
+"loser": "SoulsKeeper",
+"map": "Copenhagen",
+"wciv": "Saracens",
+"lciv": "Turks",
+"admin": false,
+"w_streak": 4,
+"l_streak": -5
+},
+{
+"game": 150,
+"group": "C",
+"stage": "Groups",
+"a": "SoulsKeeper",
+"b": "JuGGer42",
+"winner": "JuGGer42",
+"loser": "SoulsKeeper",
+"map": "Nomad Meadow",
+"wciv": "Mongols",
+"lciv": "Spanish",
+"admin": false,
+"w_streak": 5,
+"l_streak": -6
+},
+{
+"game": 151,
+"group": "C",
+"stage": "Groups",
+"a": "Arsenikos1329",
+"b": "SilverBloom",
+"winner": "SilverBloom",
+"loser": "Arsenikos1329",
+"map": "-",
+"wciv": "-",
+"lciv": "-",
+"admin": false,
+"w_streak": 4,
+"l_streak": -10
+},
+{
+"game": 152,
+"group": "C",
+"stage": "Groups",
+"a": "Arsenikos1329",
+"b": "SilverBloom",
+"winner": "SilverBloom",
+"loser": "Arsenikos1329",
+"map": "-",
+"wciv": "-",
+"lciv": "-",
+"admin": false,
+"w_streak": 5,
+"l_streak": -11
+},
+{
+"game": 153,
+"group": "C",
+"stage": "Groups",
+"a": "Arsenikos1329",
+"b": "SilverBloom",
+"winner": "SilverBloom",
+"loser": "Arsenikos1329",
+"map": "-",
+"wciv": "-",
+"lciv": "-",
+"admin": false,
+"w_streak": 6,
+"l_streak": -12
+},
+{
+"game": 154,
+"group": "D",
+"stage": "Groups",
+"a": "Okamare",
+"b": "Princess Dizzy",
+"winner": "Princess Dizzy",
+"loser": "Okamare",
+"map": "Sidewinder",
+"wciv": "Armenians",
+"lciv": "Romans",
+"admin": true,
+"w_streak": 6,
+"l_streak": -1
+},
+{
+"game": 155,
+"group": "D",
+"stage": "Groups",
+"a": "Okamare",
+"b": "Princess Dizzy",
+"winner": "Princess Dizzy",
+"loser": "Okamare",
+"map": "Triple Tunnel",
+"wciv": "Japanese",
+"lciv": "Sicilians",
+"admin": false,
+"w_streak": 7,
+"l_streak": -2
+},
+{
+"game": 156,
+"group": "D",
+"stage": "Groups",
+"a": "Okamare",
+"b": "Princess Dizzy",
+"winner": "Okamare",
+"loser": "Princess Dizzy",
+"map": "Copenhagen",
+"wciv": "Italians",
+"lciv": "Burgundians",
+"admin": false,
+"w_streak": 1,
+"l_streak": -1
+},
+{
+"game": 157,
+"group": "D",
+"stage": "Groups",
+"a": "Tupamaro",
+"b": "HereticalRob",
+"winner": "HereticalRob",
+"loser": "Tupamaro",
+"map": "-",
+"wciv": "-",
+"lciv": "-",
+"admin": false,
+"w_streak": 1,
+"l_streak": -10
+},
+{
+"game": 158,
+"group": "D",
+"stage": "Groups",
+"a": "Tupamaro",
+"b": "HereticalRob",
+"winner": "HereticalRob",
+"loser": "Tupamaro",
+"map": "-",
+"wciv": "-",
+"lciv": "-",
+"admin": false,
+"w_streak": 2,
+"l_streak": -11
+},
+{
+"game": 159,
+"group": "D",
+"stage": "Groups",
+"a": "Tupamaro",
+"b": "HereticalRob",
+"winner": "HereticalRob",
+"loser": "Tupamaro",
+"map": "-",
+"wciv": "-",
+"lciv": "-",
+"admin": false,
+"w_streak": 3,
+"l_streak": -12
+},
+{
+"game": 160,
+"group": "D",
+"stage": "Groups",
+"a": "SirKillAlot",
+"b": "Tyranno",
+"winner": "Tyranno",
+"loser": "SirKillAlot",
+"map": "Copenhagen",
+"wciv": "Gurjaras",
+"lciv": "Bohemians",
+"admin": true,
+"w_streak": 2,
+"l_streak": -4
+},
+{
+"game": 161,
+"group": "D",
+"stage": "Groups",
+"a": "SirKillAlot",
+"b": "Tyranno",
+"winner": "Tyranno",
+"loser": "SirKillAlot",
+"map": "Evacuation",
+"wciv": "Japanese",
+"lciv": "Celts",
+"admin": false,
+"w_streak": 3,
+"l_streak": -5
+},
+{
+"game": 162,
+"group": "D",
+"stage": "Groups",
+"a": "SirKillAlot",
+"b": "Tyranno",
+"winner": "Tyranno",
+"loser": "SirKillAlot",
+"map": "Sidewinder",
+"wciv": "Bengalis",
+"lciv": "Khmer",
+"admin": false,
+"w_streak": 4,
+"l_streak": -6
+},
+{
+"game": 163,
+"group": "E",
+"stage": "Groups",
+"a": "sems",
+"b": "dumbcube",
+"winner": "sems",
+"loser": "dumbcube",
+"map": "-",
+"wciv": "-",
+"lciv": "-",
+"admin": false,
+"w_streak": 5,
+"l_streak": -7
+},
+{
+"game": 164,
+"group": "E",
+"stage": "Groups",
+"a": "sems",
+"b": "dumbcube",
+"winner": "sems",
+"loser": "dumbcube",
+"map": "-",
+"wciv": "-",
+"lciv": "-",
+"admin": false,
+"w_streak": 6,
+"l_streak": -8
+},
+{
+"game": 165,
+"group": "E",
+"stage": "Groups",
+"a": "sems",
+"b": "dumbcube",
+"winner": "sems",
+"loser": "dumbcube",
+"map": "-",
+"wciv": "-",
+"lciv": "-",
+"admin": false,
+"w_streak": 7,
+"l_streak": -9
+},
+{
+"game": 166,
+"group": "E",
+"stage": "Groups",
+"a": "malon",
+"b": "Baggypants",
+"winner": "malon",
+"loser": "Baggypants",
+"map": "Desert Paradise",
+"wciv": "Ethiopians",
+"lciv": "Britons",
+"admin": true,
+"w_streak": 1,
+"l_streak": -4
+},
+{
+"game": 167,
+"group": "E",
+"stage": "Groups",
+"a": "malon",
+"b": "Baggypants",
+"winner": "malon",
+"loser": "Baggypants",
+"map": "Copenhagen",
+"wciv": "Malians",
+"lciv": "Burgundians",
+"admin": false,
+"w_streak": 2,
+"l_streak": -5
+},
+{
+"game": 168,
+"group": "E",
+"stage": "Groups",
+"a": "malon",
+"b": "Baggypants",
+"winner": "Baggypants",
+"loser": "malon",
+"map": "Nomad Meadow",
+"wciv": "Franks",
+"lciv": "Chinese",
+"admin": false,
+"w_streak": 1,
+"l_streak": -1
+},
+{
+"game": 169,
+"group": "A",
+"stage": "Groups",
+"a": "JH65",
+"b": "Forkan Rick",
+"winner": "JH65",
+"loser": "Forkan Rick",
+"map": "Evacuation",
+"wciv": "Mongols",
+"lciv": "Ethiopians",
+"admin": true,
+"w_streak": 6,
+"l_streak": -1
+},
+{
+"game": 170,
+"group": "A",
+"stage": "Groups",
+"a": "JH65",
+"b": "Forkan Rick",
+"winner": "JH65",
+"loser": "Forkan Rick",
+"map": "Copenhagen",
+"wciv": "Romans",
+"lciv": "Byzantines",
+"admin": false,
+"w_streak": 7,
+"l_streak": -2
+},
+{
+"game": 171,
+"group": "A",
+"stage": "Groups",
+"a": "JH65",
+"b": "Forkan Rick",
+"winner": "JH65",
+"loser": "Forkan Rick",
+"map": "Nomad Meadow",
+"wciv": "Huns",
+"lciv": "Georgians",
+"admin": false,
+"w_streak": 8,
+"l_streak": -3
+},
+{
+"game": 172,
+"group": "A",
+"stage": "Groups",
+"a": "ButterG",
+"b": "Enox4",
+"winner": "Enox4",
+"loser": "ButterG",
+"map": "Desert Paradise",
+"wciv": "Mongols",
+"lciv": "Georgians",
+"admin": true,
+"w_streak": 1,
+"l_streak": -4
+},
+{
+"game": 173,
+"group": "A",
+"stage": "Groups",
+"a": "ButterG",
+"b": "Enox4",
+"winner": "Enox4",
+"loser": "ButterG",
+"map": "Coastal Forest",
+"wciv": "Britons",
+"lciv": "Ethiopians",
+"admin": false,
+"w_streak": 2,
+"l_streak": -5
+},
+{
+"game": 174,
+"group": "A",
+"stage": "Groups",
+"a": "ButterG",
+"b": "Enox4",
+"winner": "Enox4",
+"loser": "ButterG",
+"map": "Dzong",
+"wciv": "-",
+"lciv": "-",
+"admin": false,
+"w_streak": 3,
+"l_streak": -6
+},
+{
+"game": 175,
+"group": "A",
+"stage": "Groups",
+"a": "GreatestWarlord",
+"b": "airbudgoldenrec",
+"winner": "GreatestWarlord",
+"loser": "airbudgoldenrec",
+"map": "Dzong",
+"wciv": "Franks",
+"lciv": "Bengalis",
+"admin": true,
+"w_streak": 1,
+"l_streak": -1
+},
+{
+"game": 176,
+"group": "A",
+"stage": "Groups",
+"a": "GreatestWarlord",
+"b": "airbudgoldenrec",
+"winner": "GreatestWarlord",
+"loser": "airbudgoldenrec",
+"map": "Wings",
+"wciv": "Japanese",
+"lciv": "Khmer",
+"admin": false,
+"w_streak": 2,
+"l_streak": -2
+},
+{
+"game": 177,
+"group": "A",
+"stage": "Groups",
+"a": "GreatestWarlord",
+"b": "airbudgoldenrec",
+"winner": "GreatestWarlord",
+"loser": "airbudgoldenrec",
+"map": "Copenhagen",
+"wciv": "Cumans",
+"lciv": "Byzantines",
+"admin": false,
+"w_streak": 3,
+"l_streak": -3
+},
+{
+"game": 178,
+"group": "B",
+"stage": "Groups",
+"a": "xCONTORTIONISTx",
+"b": "fj5589",
+"winner": "fj5589",
+"loser": "xCONTORTIONISTx",
+"map": "-",
+"wciv": "-",
+"lciv": "-",
+"admin": false,
+"w_streak": 1,
+"l_streak": -2
+},
+{
+"game": 179,
+"group": "B",
+"stage": "Groups",
+"a": "xCONTORTIONISTx",
+"b": "fj5589",
+"winner": "fj5589",
+"loser": "xCONTORTIONISTx",
+"map": "-",
+"wciv": "-",
+"lciv": "-",
+"admin": false,
+"w_streak": 2,
+"l_streak": -3
+},
+{
+"game": 180,
+"group": "B",
+"stage": "Groups",
+"a": "xCONTORTIONISTx",
+"b": "fj5589",
+"winner": "fj5589",
+"loser": "xCONTORTIONISTx",
+"map": "-",
+"wciv": "-",
+"lciv": "-",
+"admin": false,
+"w_streak": 3,
+"l_streak": -4
+},
+{
+"game": 181,
+"group": "B",
+"stage": "Groups",
+"a": "PrinceFinnik",
+"b": "EmperorNoob97",
+"winner": "PrinceFinnik",
+"loser": "EmperorNoob97",
+"map": "Copenhagen",
+"wciv": "Portuguese",
+"lciv": "Byzantines",
+"admin": true,
+"w_streak": 8,
+"l_streak": -1
+},
+{
+"game": 182,
+"group": "B",
+"stage": "Groups",
+"a": "PrinceFinnik",
+"b": "EmperorNoob97",
+"winner": "EmperorNoob97",
+"loser": "PrinceFinnik",
+"map": "Evacuation",
+"wciv": "Dravidians",
+"lciv": "Georgians",
+"admin": false,
+"w_streak": 1,
+"l_streak": -1
+},
+{
+"game": 183,
+"group": "B",
+"stage": "Groups",
+"a": "PrinceFinnik",
+"b": "EmperorNoob97",
+"winner": "EmperorNoob97",
+"loser": "PrinceFinnik",
+"map": "Wings",
+"wciv": "Incas",
+"lciv": "Khmer",
+"admin": false,
+"w_streak": 2,
+"l_streak": -2
+},
+{
+"game": 184,
+"group": "B",
+"stage": "Groups",
+"a": "8odoros",
+"b": "Brundleguy",
+"winner": "Brundleguy",
+"loser": "8odoros",
+"map": "Triple Tunnel",
+"wciv": "Franks",
+"lciv": "Italians",
+"admin": true,
+"w_streak": 2,
+"l_streak": -7
+},
+{
+"game": 185,
+"group": "B",
+"stage": "Groups",
+"a": "8odoros",
+"b": "Brundleguy",
+"winner": "Brundleguy",
+"loser": "8odoros",
+"map": "Copenhagen",
+"wciv": "Lithuanians",
+"lciv": "Ethiopians",
+"admin": false,
+"w_streak": 3,
+"l_streak": -8
+},
+{
+"game": 186,
+"group": "B",
+"stage": "Groups",
+"a": "8odoros",
+"b": "Brundleguy",
+"winner": "Brundleguy",
+"loser": "8odoros",
+"map": "Wings",
+"wciv": "Georgians",
+"lciv": "Goths",
+"admin": false,
+"w_streak": 4,
+"l_streak": -9
+},
+{
+"game": 187,
+"group": "C",
+"stage": "Groups",
+"a": "SoulsKeeper",
+"b": "RDO",
+"winner": "SoulsKeeper",
+"loser": "RDO",
+"map": "Dzong",
+"wciv": "Franks",
+"lciv": "Bohemians",
+"admin": true,
+"w_streak": 1,
+"l_streak": -1
+},
+{
+"game": 188,
+"group": "C",
+"stage": "Groups",
+"a": "SoulsKeeper",
+"b": "RDO",
+"winner": "RDO",
+"loser": "SoulsKeeper",
+"map": "Nomad Meadow",
+"wciv": "Berbers",
+"lciv": "Turks",
+"admin": false,
+"w_streak": 1,
+"l_streak": -1
+},
+{
+"game": 189,
+"group": "C",
+"stage": "Groups",
+"a": "SoulsKeeper",
+"b": "RDO",
+"winner": "RDO",
+"loser": "SoulsKeeper",
+"map": "Copenhagen",
+"wciv": "Goths",
+"lciv": "Britons",
+"admin": false,
+"w_streak": 2,
+"l_streak": -2
+},
+{
+"game": 190,
+"group": "C",
+"stage": "Groups",
+"a": "Arsenikos1329",
+"b": "P0WMATT",
+"winner": "P0WMATT",
+"loser": "Arsenikos1329",
+"map": "-",
+"wciv": "-",
+"lciv": "-",
+"admin": false,
+"w_streak": 1,
+"l_streak": -13
+},
+{
+"game": 191,
+"group": "C",
+"stage": "Groups",
+"a": "Arsenikos1329",
+"b": "P0WMATT",
+"winner": "P0WMATT",
+"loser": "Arsenikos1329",
+"map": "-",
+"wciv": "-",
+"lciv": "-",
+"admin": false,
+"w_streak": 2,
+"l_streak": -14
+},
+{
+"game": 192,
+"group": "C",
+"stage": "Groups",
+"a": "Arsenikos1329",
+"b": "P0WMATT",
+"winner": "P0WMATT",
+"loser": "Arsenikos1329",
+"map": "-",
+"wciv": "-",
+"lciv": "-",
+"admin": false,
+"w_streak": 3,
+"l_streak": -15
+},
+{
+"game": 193,
+"group": "C",
+"stage": "Groups",
+"a": "SilverBloom",
+"b": "JuGGer42",
+"winner": "JuGGer42",
+"loser": "SilverBloom",
+"map": "Dzong",
+"wciv": "Goths",
+"lciv": "Franks",
+"admin": true,
+"w_streak": 6,
+"l_streak": -1
+},
+{
+"game": 194,
+"group": "C",
+"stage": "Groups",
+"a": "SilverBloom",
+"b": "JuGGer42",
+"winner": "JuGGer42",
+"loser": "SilverBloom",
+"map": "Copenhagen",
+"wciv": "Saracens",
+"lciv": "Sicilians",
+"admin": false,
+"w_streak": 7,
+"l_streak": -2
+},
+{
+"game": 195,
+"group": "C",
+"stage": "Groups",
+"a": "SilverBloom",
+"b": "JuGGer42",
+"winner": "JuGGer42",
+"loser": "SilverBloom",
+"map": "Coastal Forest",
+"wciv": "Mongols",
+"lciv": "Ethiopians",
+"admin": false,
+"w_streak": 8,
+"l_streak": -3
+},
+{
+"game": 196,
+"group": "D",
+"stage": "Groups",
+"a": "HereticalRob",
+"b": "Okamare",
+"winner": "Okamare",
+"loser": "HereticalRob",
+"map": "Nomad Meadow",
+"wciv": "Huns",
+"lciv": "Mongols",
+"admin": true,
+"w_streak": 2,
+"l_streak": -1
+},
+{
+"game": 197,
+"group": "D",
+"stage": "Groups",
+"a": "HereticalRob",
+"b": "Okamare",
+"winner": "Okamare",
+"loser": "HereticalRob",
+"map": "Triple Tunnel",
+"wciv": "Japanese",
+"lciv": "Lithuanians",
+"admin": false,
+"w_streak": 3,
+"l_streak": -2
+},
+{
+"game": 198,
+"group": "D",
+"stage": "Groups",
+"a": "HereticalRob",
+"b": "Okamare",
+"winner": "Okamare",
+"loser": "HereticalRob",
+"map": "Copenhagen",
+"wciv": "Khmer",
+"lciv": "Franks",
+"admin": false,
+"w_streak": 4,
+"l_streak": -3
+},
+{
+"game": 199,
+"group": "D",
+"stage": "Groups",
+"a": "SirKillAlot",
+"b": "Princess Dizzy",
+"winner": "Princess Dizzy",
+"loser": "SirKillAlot",
+"map": "Sidewinder",
+"wciv": "Goths",
+"lciv": "Cumans",
+"admin": true,
+"w_streak": 1,
+"l_streak": -7
+},
+{
+"game": 200,
+"group": "D",
+"stage": "Groups",
+"a": "SirKillAlot",
+"b": "Princess Dizzy",
+"winner": "Princess Dizzy",
+"loser": "SirKillAlot",
+"map": "Evacuation",
+"wciv": "Berbers",
+"lciv": "Gurjaras",
+"admin": false,
+"w_streak": 2,
+"l_streak": -8
+},
+{
+"game": 201,
+"group": "D",
+"stage": "Groups",
+"a": "SirKillAlot",
+"b": "Princess Dizzy",
+"winner": "Princess Dizzy",
+"loser": "SirKillAlot",
+"map": "Dzong",
+"wciv": "Turks",
+"lciv": "Bengalis",
+"admin": false,
+"w_streak": 3,
+"l_streak": -9
+},
+{
+"game": 202,
+"group": "D",
+"stage": "Groups",
+"a": "Tyranno",
+"b": "Tupamaro",
+"winner": "Tyranno",
+"loser": "Tupamaro",
+"map": "-",
+"wciv": "-",
+"lciv": "-",
+"admin": false,
+"w_streak": 5,
+"l_streak": -13
+},
+{
+"game": 203,
+"group": "D",
+"stage": "Groups",
+"a": "Tyranno",
+"b": "Tupamaro",
+"winner": "Tyranno",
+"loser": "Tupamaro",
+"map": "-",
+"wciv": "-",
+"lciv": "-",
+"admin": false,
+"w_streak": 6,
+"l_streak": -14
+},
+{
+"game": 204,
+"group": "D",
+"stage": "Groups",
+"a": "Tyranno",
+"b": "Tupamaro",
+"winner": "Tyranno",
+"loser": "Tupamaro",
+"map": "-",
+"wciv": "-",
+"lciv": "-",
+"admin": false,
+"w_streak": 7,
+"l_streak": -15
+},
+{
+"game": 205,
+"group": "E",
+"stage": "Groups",
+"a": "dumbcube",
+"b": "malon",
+"winner": "malon",
+"loser": "dumbcube",
+"map": "-",
+"wciv": "-",
+"lciv": "-",
+"admin": false,
+"w_streak": 1,
+"l_streak": -10
+},
+{
+"game": 206,
+"group": "E",
+"stage": "Groups",
+"a": "dumbcube",
+"b": "malon",
+"winner": "malon",
+"loser": "dumbcube",
+"map": "-",
+"wciv": "-",
+"lciv": "-",
+"admin": false,
+"w_streak": 2,
+"l_streak": -11
+},
+{
+"game": 207,
+"group": "E",
+"stage": "Groups",
+"a": "dumbcube",
+"b": "malon",
+"winner": "malon",
+"loser": "dumbcube",
+"map": "-",
+"wciv": "-",
+"lciv": "-",
+"admin": false,
+"w_streak": 3,
+"l_streak": -12
+},
+{
+"game": 208,
+"group": "E",
+"stage": "Groups",
+"a": "Crystella",
+"b": "sems",
+"winner": "sems",
+"loser": "Crystella",
+"map": "Wings",
+"wciv": "Romans",
+"lciv": "Huns",
+"admin": true,
+"w_streak": 8,
+"l_streak": -1
+},
+{
+"game": 209,
+"group": "E",
+"stage": "Groups",
+"a": "Crystella",
+"b": "sems",
+"winner": "sems",
+"loser": "Crystella",
+"map": "Nomad Meadow",
+"wciv": "Berbers",
+"lciv": "Georgians",
+"admin": false,
+"w_streak": 9,
+"l_streak": -2
+},
+{
+"game": 210,
+"group": "E",
+"stage": "Groups",
+"a": "Crystella",
+"b": "sems",
+"winner": "sems",
+"loser": "Crystella",
+"map": "Coastal Forest",
+"wciv": "Tatars",
+"lciv": "Sicilians",
+"admin": false,
+"w_streak": 10,
+"l_streak": -3
+},
+{
+"game": 211,
+"group": "Top8",
+"stage": "Top 8",
+"a": "malon",
+"b": "PrinceFinnik",
+"winner": "PrinceFinnik",
+"loser": "malon",
+"map": "Roman Wall",
+"wciv": "Incas",
+"lciv": "Malians",
+"admin": true,
+"w_streak": 1,
+"l_streak": -1
+},
+{
+"game": 212,
+"group": "Top8",
+"stage": "Top 8",
+"a": "malon",
+"b": "PrinceFinnik",
+"winner": "PrinceFinnik",
+"loser": "malon",
+"map": "Steppe",
+"wciv": "Romans",
+"lciv": "Portuguese",
+"admin": false,
+"w_streak": 2,
+"l_streak": -2
+},
+{
+"game": 213,
+"group": "Top8",
+"stage": "Top 8",
+"a": "malon",
+"b": "PrinceFinnik",
+"winner": "PrinceFinnik",
+"loser": "malon",
+"map": "ZeWall",
+"wciv": "Khmer",
+"lciv": "Turks",
+"admin": false,
+"w_streak": 3,
+"l_streak": -3
+},
+{
+"game": 216,
+"group": "Top8",
+"stage": "Top 8",
+"a": "GreatestWarlord",
+"b": "Princess Dizzy",
+"winner": "GreatestWarlord",
+"loser": "Princess Dizzy",
+"map": "Roman Wall",
+"wciv": "Cumans",
+"lciv": "Magyars",
+"admin": true,
+"w_streak": 4,
+"l_streak": -1
+},
+{
+"game": 217,
+"group": "Top8",
+"stage": "Top 8",
+"a": "GreatestWarlord",
+"b": "Princess Dizzy",
+"winner": "Princess Dizzy",
+"loser": "GreatestWarlord",
+"map": "Wings",
+"wciv": "Sicilians",
+"lciv": "Franks",
+"admin": false,
+"w_streak": 1,
+"l_streak": -1
+},
+{
+"game": 218,
+"group": "Top8",
+"stage": "Top 8",
+"a": "GreatestWarlord",
+"b": "Princess Dizzy",
+"winner": "GreatestWarlord",
+"loser": "Princess Dizzy",
+"map": "ZeWall",
+"wciv": "Bengalis",
+"lciv": "Goths",
+"admin": false,
+"w_streak": 1,
+"l_streak": -1
+},
+{
+"game": 219,
+"group": "Top8",
+"stage": "Top 8",
+"a": "GreatestWarlord",
+"b": "Princess Dizzy",
+"winner": "GreatestWarlord",
+"loser": "Princess Dizzy",
+"map": "Tremor",
+"wciv": "Lithuanians",
+"lciv": "Romans",
+"admin": false,
+"w_streak": 2,
+"l_streak": -2
+},
+{
+"game": 221,
+"group": "Top8",
+"stage": "Top 8",
+"a": "Okamare",
+"b": "P0WMATT",
+"winner": "P0WMATT",
+"loser": "Okamare",
+"map": "Roman Wall",
+"wciv": "Georgians",
+"lciv": "Incas",
+"admin": true,
+"w_streak": 4,
+"l_streak": -1
+},
+{
+"game": 222,
+"group": "Top8",
+"stage": "Top 8",
+"a": "Okamare",
+"b": "P0WMATT",
+"winner": "P0WMATT",
+"loser": "Okamare",
+"map": "ZeWall",
+"wciv": "Spanish",
+"lciv": "Armenians",
+"admin": false,
+"w_streak": 5,
+"l_streak": -2
+},
+{
+"game": 223,
+"group": "Top8",
+"stage": "Top 8",
+"a": "Okamare",
+"b": "P0WMATT",
+"winner": "P0WMATT",
+"loser": "Okamare",
+"map": "Triple Tunnel",
+"wciv": "Romans",
+"lciv": "Hindustanis",
+"admin": false,
+"w_streak": 6,
+"l_streak": -3
+},
+{
+"game": 226,
+"group": "Top8",
+"stage": "Top 8",
+"a": "sems",
+"b": "JuGGer42",
+"winner": "JuGGer42",
+"loser": "sems",
+"map": "Roman Wall",
+"wciv": "Magyars",
+"lciv": "Persians",
+"admin": true,
+"w_streak": 9,
+"l_streak": -1
+},
+{
+"game": 227,
+"group": "Top8",
+"stage": "Top 8",
+"a": "sems",
+"b": "JuGGer42",
+"winner": "JuGGer42",
+"loser": "sems",
+"map": "Wings",
+"wciv": "Sicilians",
+"lciv": "Berbers",
+"admin": false,
+"w_streak": 10,
+"l_streak": -2
+},
+{
+"game": 228,
+"group": "Top8",
+"stage": "Top 8",
+"a": "sems",
+"b": "JuGGer42",
+"winner": "JuGGer42",
+"loser": "sems",
+"map": "Nomad Meadow",
+"wciv": "Romans",
+"lciv": "Teutons",
+"admin": false,
+"w_streak": 11,
+"l_streak": -3
+},
+{
+"game": 231,
+"group": "Top8",
+"stage": "Top 8",
+"a": "JH65",
+"b": "PrinceFinnik",
+"winner": "JH65",
+"loser": "PrinceFinnik",
+"map": "Roman Wall",
+"wciv": "Malay",
+"lciv": "Incas",
+"admin": true,
+"w_streak": 9,
+"l_streak": -1
+},
+{
+"game": 232,
+"group": "Top8",
+"stage": "Top 8",
+"a": "JH65",
+"b": "PrinceFinnik",
+"winner": "JH65",
+"loser": "PrinceFinnik",
+"map": "Copenhagen",
+"wciv": "Saracens",
+"lciv": "Portuguese",
+"admin": false,
+"w_streak": 10,
+"l_streak": -2
+},
+{
+"game": 233,
+"group": "Top8",
+"stage": "Top 8",
+"a": "JH65",
+"b": "PrinceFinnik",
+"winner": "JH65",
+"loser": "PrinceFinnik",
+"map": "Wings",
+"wciv": "Romans",
+"lciv": "Khmer",
+"admin": false,
+"w_streak": 11,
+"l_streak": -3
+},
+{
+"game": 236,
+"group": "Top8",
+"stage": "Top 8",
+"a": "EmperorNoob97",
+"b": "GreatestWarlord",
+"winner": "EmperorNoob97",
+"loser": "GreatestWarlord",
+"map": "Roman Wall",
+"wciv": "Incas",
+"lciv": "Burgundians",
+"admin": true,
+"w_streak": 3,
+"l_streak": -1
+},
+{
+"game": 237,
+"group": "Top8",
+"stage": "Top 8",
+"a": "EmperorNoob97",
+"b": "GreatestWarlord",
+"winner": "GreatestWarlord",
+"loser": "EmperorNoob97",
+"map": "Triple Tunnel",
+"wciv": "Japanese",
+"lciv": "Malay",
+"admin": false,
+"w_streak": 1,
+"l_streak": -1
+},
+{
+"game": 238,
+"group": "Top8",
+"stage": "Top 8",
+"a": "EmperorNoob97",
+"b": "GreatestWarlord",
+"winner": "GreatestWarlord",
+"loser": "EmperorNoob97",
+"map": "Evacuation",
+"wciv": "Vikings",
+"lciv": "Byzantines",
+"admin": false,
+"w_streak": 2,
+"l_streak": -2
+},
+{
+"game": 239,
+"group": "Top8",
+"stage": "Top 8",
+"a": "EmperorNoob97",
+"b": "GreatestWarlord",
+"winner": "EmperorNoob97",
+"loser": "GreatestWarlord",
+"map": "Copenhagen",
+"wciv": "Dravidians",
+"lciv": "Spanish",
+"admin": false,
+"w_streak": 1,
+"l_streak": -1
+},
+{
+"game": 240,
+"group": "Top8",
+"stage": "Top 8",
+"a": "EmperorNoob97",
+"b": "GreatestWarlord",
+"winner": "GreatestWarlord",
+"loser": "EmperorNoob97",
+"map": "ZeWall",
+"wciv": "Goths",
+"lciv": "Persians",
+"admin": false,
+"w_streak": 1,
+"l_streak": -1
+},
+{
+"game": 241,
+"group": "Top8",
+"stage": "Top 8",
+"a": "JH65",
+"b": "JuGGer42",
+"winner": "JuGGer42",
+"loser": "JH65",
+"map": "Roman Wall",
+"wciv": "Mongols",
+"lciv": "Ethiopians",
+"admin": true,
+"w_streak": 12,
+"l_streak": -1
+},
+{
+"game": 242,
+"group": "Top8",
+"stage": "Top 8",
+"a": "JH65",
+"b": "JuGGer42",
+"winner": "JuGGer42",
+"loser": "JH65",
+"map": "ZeWall",
+"wciv": "Burgundians",
+"lciv": "Bohemians",
+"admin": false,
+"w_streak": 13,
+"l_streak": -2
+},
+{
+"game": 243,
+"group": "Top8",
+"stage": "Top 8",
+"a": "JH65",
+"b": "JuGGer42",
+"winner": "JH65",
+"loser": "JuGGer42",
+"map": "Dzong",
+"wciv": "Saracens",
+"lciv": "Turks",
+"admin": false,
+"w_streak": 1,
+"l_streak": -1
+},
+{
+"game": 244,
+"group": "Top8",
+"stage": "Top 8",
+"a": "JH65",
+"b": "JuGGer42",
+"winner": "JH65",
+"loser": "JuGGer42",
+"map": "Low Tide",
+"wciv": "Romans",
+"lciv": "Goths",
+"admin": false,
+"w_streak": 2,
+"l_streak": -2
+},
+{
+"game": 245,
+"group": "Top8",
+"stage": "Top 8",
+"a": "JH65",
+"b": "JuGGer42",
+"winner": "JuGGer42",
+"loser": "JH65",
+"map": "Triple Tunnel",
+"wciv": "Bulgarians",
+"lciv": "Japanese",
+"admin": false,
+"w_streak": 1,
+"l_streak": -1
+},
+{
+"game": 246,
+"group": "Top8",
+"stage": "Top 8",
+"a": "GreatestWarlord",
+"b": "P0WMATT",
+"winner": "P0WMATT",
+"loser": "GreatestWarlord",
+"map": "Roman Wall",
+"wciv": "Romans",
+"lciv": "Magyars",
+"admin": true,
+"w_streak": 7,
+"l_streak": -1
+},
+{
+"game": 247,
+"group": "Top8",
+"stage": "Top 8",
+"a": "GreatestWarlord",
+"b": "P0WMATT",
+"winner": "GreatestWarlord",
+"loser": "P0WMATT",
+"map": "Nomad Meadow",
+"wciv": "Hindustanis",
+"lciv": "Huns",
+"admin": false,
+"w_streak": 1,
+"l_streak": -1
+},
+{
+"game": 248,
+"group": "Top8",
+"stage": "Top 8",
+"a": "GreatestWarlord",
+"b": "P0WMATT",
+"winner": "P0WMATT",
+"loser": "GreatestWarlord",
+"map": "Steppe",
+"wciv": "Mongols",
+"lciv": "Cumans",
+"admin": false,
+"w_streak": 1,
+"l_streak": -1
+},
+{
+"game": 249,
+"group": "Top8",
+"stage": "Top 8",
+"a": "GreatestWarlord",
+"b": "P0WMATT",
+"winner": "GreatestWarlord",
+"loser": "P0WMATT",
+"map": "ZeWall",
+"wciv": "Franks",
+"lciv": "Spanish",
+"admin": false,
+"w_streak": 1,
+"l_streak": -1
+},
+{
+"game": 250,
+"group": "Top8",
+"stage": "Top 8",
+"a": "GreatestWarlord",
+"b": "P0WMATT",
+"winner": "P0WMATT",
+"loser": "GreatestWarlord",
+"map": "Tremor",
+"wciv": "Malay",
+"lciv": "Poles",
+"admin": false,
+"w_streak": 1,
+"l_streak": -1
+},
+{
+"game": 256,
+"group": "Grand Finals",
+"stage": "Grand Finals",
+"a": "P0WMATT",
+"b": "JuGGer42",
+"winner": "JuGGer42",
+"loser": "P0WMATT",
+"map": "Roman Wall",
+"wciv": "Bohemians",
+"lciv": "Bulgarians",
+"admin": true,
+"w_streak": 2,
+"l_streak": -1
+},
+{
+"game": 257,
+"group": "Grand Finals",
+"stage": "Grand Finals",
+"a": "P0WMATT",
+"b": "JuGGer42",
+"winner": "JuGGer42",
+"loser": "P0WMATT",
+"map": "Dzong",
+"wciv": "Lithuanians",
+"lciv": "Spanish",
+"admin": false,
+"w_streak": 3,
+"l_streak": -2
+},
+{
+"game": 258,
+"group": "Grand Finals",
+"stage": "Grand Finals",
+"a": "P0WMATT",
+"b": "JuGGer42",
+"winner": "JuGGer42",
+"loser": "P0WMATT",
+"map": "Coastal Forest",
+"wciv": "Sicilians",
+"lciv": "Romans",
+"admin": false,
+"w_streak": 4,
+"l_streak": -3
+},
+{
+"game": 259,
+"group": "Grand Finals",
+"stage": "Grand Finals",
+"a": "P0WMATT",
+"b": "JuGGer42",
+"winner": "JuGGer42",
+"loser": "P0WMATT",
+"map": "ZeWall",
+"wciv": "Hindustanis",
+"lciv": "Malay",
+"admin": false,
+"w_streak": 5,
+"l_streak": -4
+}
+],
+"sankey": [
+{
+"source": "Group B",
+"target": "Out in groups",
+"value": 4
+},
+{
+"source": "Group C",
+"target": "Out in groups",
+"value": 4
+},
+{
+"source": "Group E",
+"target": "Out in groups",
+"value": 3
+},
+{
+"source": "Group A",
+"target": "Out in groups",
+"value": 4
+},
+{
+"source": "Group B",
+"target": "Top 8",
+"value": 2
+},
+{
+"source": "Top 8",
+"target": "Out in Top 8",
+"value": 8
+},
+{
+"source": "Group A",
+"target": "Top 8",
+"value": 2
+},
+{
+"source": "Group D",
+"target": "Out in groups",
+"value": 4
+},
+{
+"source": "Group C",
+"target": "Top 8",
+"value": 2
+},
+{
+"source": "Top 8",
+"target": "Grand Finals",
+"value": 2
+},
+{
+"source": "Grand Finals",
+"target": "Champion",
+"value": 1
+},
+{
+"source": "Group D",
+"target": "Top 8",
+"value": 2
+},
+{
+"source": "Grand Finals",
+"target": "Runner-up",
+"value": 1
+},
+{
+"source": "Group E",
+"target": "Top 8",
+"value": 2
+}
+],
+"legions": [
+{
+"legion": "The 11th Legion",
+"wins": 23
+},
+{
+"legion": "N\u00famen\u00f3rean Legion",
+"wins": 17
+},
+{
+"legion": "Elephantastic Legion",
+"wins": 10
+},
+{
+"legion": "Red Legion",
+"wins": 9
+},
+{
+"legion": "Legio IV Flavia Felix",
+"wins": 0
+},
+{
+"legion": "Masty's Legion",
+"wins": 0
+},
+{
+"legion": "Lamer Legion",
+"wins": 0
+},
+{
+"legion": "The SOAAP Legion",
+"wins": 0
+},
+{
+"legion": "Blue2 Legion",
+"wins": 0
+},
+{
+"legion": "BlindBun Legion",
+"wins": 0
+}
+]
+}

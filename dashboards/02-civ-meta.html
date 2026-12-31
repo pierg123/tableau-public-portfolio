@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Decimation Cup 3: The Civ Meta</title>
+<meta name="claude:search" content="Civilization balance dashboard for an Age of Empires 2 community tournament. A tier list of civs, a beeswarm of win rate with bubble size for games played, a bump chart of civ ranks across group stage, Top 8 and Grand Finals, and a wins versus losses butterfly chart. Dark gold styling. Inspiration piece for a Tableau Public portfolio with build notes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#1b1712;--panel:#231d17;--panel2:#2b241c;--line:#3d3328;--ink:#f1e7d2;--ink2:#b7a98c;--gold:#c98d22;--gold2:#e8b84a;
+ --s1:#c98d22;--s2:#3d8ee6;--s3:#e25d5a;--win:#1fae8f;--loss:#e25d5a}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--ink);font-family:"Source Sans 3",system-ui,sans-serif;font-size:15px;line-height:1.4}
+h1,h2,h3{font-family:Cinzel,serif;font-weight:700;letter-spacing:.03em;margin:0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.wrap{max-width:1380px;margin:0 auto;padding:22px 20px 60px}
+.hero{display:grid;grid-template-columns:1fr auto;gap:18px;align-items:end;padding:18px 0 14px;border-bottom:1px solid var(--line);position:relative}
+.hero::before{content:"";position:absolute;left:0;right:0;bottom:-3px;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+.kicker{font-family:Cinzel,serif;color:var(--gold2);font-size:13px;letter-spacing:.25em;text-transform:uppercase}
+h1{font-size:40px;line-height:1.05;margin-top:6px}.sub{color:var(--ink2);margin-top:8px;max-width:720px}
+.kpis{display:flex;gap:10px;flex-wrap:wrap}
+.kpi{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px 14px;min-width:120px;position:relative;overflow:hidden}
+.kpi::after{content:"";position:absolute;inset:auto 0 0 0;height:3px;background:var(--gold)}
+.kpi b{display:block;font-family:Cinzel,serif;font-size:24px;color:var(--gold2)}.kpi span{color:var(--ink2);font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+.controls{display:flex;gap:10px;align-items:center;margin:14px 0 0;font-size:13px;color:var(--ink2)}
+.controls input[type=range]{accent-color:var(--gold);width:180px}
+</style>
+<div class="wrap">
+<header class="hero">
+  <div>
+    <div class="kicker">Decimation Cup 3 · Example 2 of 4</div>
+    <h1>The Civ Meta</h1>
+    <p class="sub">Which civilizations carried players through the cup, and which were traps. Rates are from the games where both civs were recorded; the minimum-games slider removes small-sample noise everywhere at once.</p>
+  </div>
+  <div class="kpis" id="kpis"></div>
+</header>
+<div class="controls"><label for="minGames">Minimum games</label><input type="range" id="minGames" min="1" max="12" value="5"><b id="minGamesVal" style="color:var(--gold2)">5</b><span>· civs below the threshold fade out</span></div>
+
+<style>
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px;position:relative;min-width:0;margin-top:18px}
+.card h2{font-size:17px;color:var(--gold2)}.card .hint{color:var(--ink2);font-size:13px;margin:4px 0 8px}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
+@media(max-width:980px){.grid2{grid-template-columns:1fr}}
+svg{display:block;width:100%;height:auto}
+.tiers{display:grid;gap:6px;margin-top:6px}
+.tier{display:grid;grid-template-columns:64px 1fr;gap:10px;align-items:stretch}
+.tier .lab{display:flex;align-items:center;justify-content:center;font-family:Cinzel,serif;font-size:22px;border-radius:8px;color:#15110d}
+.tier .chips{display:flex;flex-wrap:wrap;gap:6px;align-content:flex-start;padding:4px 0;min-height:40px;border-bottom:1px solid var(--line)}
+.chip{display:inline-flex;align-items:center;gap:6px;background:#15110d;border:1px solid var(--line);border-radius:999px;padding:3px 10px 3px 6px;font-size:13px;cursor:default;transition:opacity .15s}
+.chip i{display:inline-block;width:18px;height:18px;border-radius:50%;background:conic-gradient(var(--win) var(--p),#4b3f33 0);border:2px solid #15110d}
+.chip.dim{opacity:.3}
+.tip{position:fixed;pointer-events:none;background:#0f0c09;border:1px solid var(--gold);border-radius:8px;padding:8px 11px;font-size:13px;color:var(--ink);box-shadow:0 8px 30px rgba(0,0,0,.5);opacity:0;transition:opacity .12s;max-width:280px;z-index:9}
+.tip b{color:var(--gold2)}
+.legend{display:flex;gap:12px;flex-wrap:wrap;font-size:12px;color:var(--ink2);margin:6px 0 2px}.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+.tablebtn{margin-top:10px;font-size:12px;color:var(--ink2);background:none;border:1px solid var(--line);border-radius:6px;padding:4px 10px;cursor:pointer}
+table{width:100%;border-collapse:collapse;font-size:12px;margin-top:8px}th,td{padding:4px 6px;border-bottom:1px solid var(--line);text-align:left}th{color:var(--ink2)}
+.hidden{display:none}
+</style>
+<section class="card">
+  <h2>Tier List</h2>
+  <div class="hint">Placed by win rate among civs over the threshold: S ≥ 70%, A ≥ 58%, B ≥ 45%, C ≥ 30%, D below. The ring inside each chip is the win rate. Civs under the threshold are shown faded in a holding row.</div>
+  <div class="tiers" id="tiers"></div>
+</section>
+
+<section class="grid2">
+  <div class="card">
+    <h2>Win Rate Beeswarm</h2>
+    <div class="hint">One bubble per civ, area = games played, pushed apart so nothing hides. Gold = over the threshold. Dashed line is the 50% mark.</div>
+    <svg id="bee" viewBox="0 0 660 360"></svg>
+  </div>
+  <div class="card">
+    <h2>Rank Across the Bracket</h2>
+    <div class="hint">Civs ranked by wins in each stage. Hover a line to follow a civ from the groups to the Grand Finals; names at both ends.</div>
+    <svg id="bump" viewBox="0 0 660 360"></svg>
+  </div>
+</section>
+
+<section class="card">
+  <h2>Wins and Losses, Face to Face</h2>
+  <div class="hint">Butterfly: wins fly left, losses fly right, sorted by win rate. The thin bar underneath is pick share of all recorded games.</div>
+  <div class="legend"><span><i style="background:var(--win)"></i>Wins</span><span><i style="background:var(--loss)"></i>Losses</span><span><i style="background:#5d4e3c"></i>Pick share</span></div>
+  <svg id="fly" viewBox="0 0 1320 820"></svg>
+  <button class="tablebtn" data-toggle="t-civs">Table view</button>
+  <div id="t-civs" class="hidden"></div>
+</section>
+
+<style>
+.notes{margin-top:22px;background:var(--panel2);border:1px dashed var(--gold);border-radius:14px;padding:6px 18px 14px}
+.notes summary{cursor:pointer;font-family:Cinzel,serif;color:var(--gold2);font-size:16px;padding:10px 0}.notes ol{padding-left:20px}.notes li{margin:7px 0}
+.notes code{background:#15110d;border:1px solid var(--line);border-radius:4px;padding:1px 5px;font-size:12.5px;color:#f3d79b}
+</style>
+<details class="notes">
+  <summary>How to build these in Tableau</summary>
+  <ol>
+    <li><b>Minimum-games slider.</b> A parameter <code>Min Games</code> (integer, slider) and a boolean calc <code>[Games] >= [Min Games]</code> on Color or Opacity of every sheet. Keeping failing civs visible but faded (instead of filtering) is what makes the slider feel like one control for the whole page.</li>
+    <li><b>Tier list.</b> It is a text table in disguise: a calc <code>Tier = IF [Win %]>=.7 THEN 'S' ELSEIF ... END</code> on Rows, civ names as a <code>Text</code> mark with <code>Tier</code> sorted S→D. For the ring, use a custom shape per rounded win-rate bucket (0, 10 … 100%) from the assets folder, or a tiny dual pie (win/loss) with a shape overlay. Tier labels get their colors from a manual color legend on <code>Tier</code>.</li>
+    <li><b>Beeswarm.</b> Tableau cannot run a collision force, so pre-compute the Y offset: sort civs by win rate, then in a table calc or in SQL assign each civ to the first "lane" whose last placed bubble is far enough away (x distance > sum of radii). Columns: <code>Win %</code> (continuous), Rows: <code>Lane</code> (continuous, hidden axis), Size: <code>Games</code>, Color: the threshold boolean. A reference line at 0.5. 6–8 lanes are enough for 45 civs.</li>
+    <li><b>Bump chart.</b> Rows: <code>RANK_UNIQUE(SUM([Wins]))</code> computed along Civ for each Stage, reversed axis; Columns: <code>Stage</code> (discrete, ordered Groups, Top 8, Grand Finals); Line mark with Civ on Detail and a Circle dual-axis for the nodes (synchronized, so it is still one scale). Labels: show mark labels only at line ends. Highlight-on-hover is a Highlight action on Civ.</li>
+    <li><b>Butterfly.</b> Columns: <code>-SUM([Wins])</code> and <code>SUM([Losses])</code> on a single continuous axis (one calc: <code>IF [Measure]='Wins' THEN -[Value] ELSE [Value] END</code> after a pivot), Rows: Civ sorted by win %. Center labels: a third column that is a text mark with a fixed width. The pick-share bar is a second row per civ (<code>Measure Names</code> on Rows inside Civ) with a smaller size and the neutral color.</li>
+  </ol>
+</details>
+</div>
+<div class="tip" id="tip"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script>
+const tip=document.getElementById('tip');
+function showTip(h,ev){tip.innerHTML=h;tip.style.opacity=1;moveTip(ev)}function moveTip(ev){tip.style.left=Math.min(ev.clientX+14,innerWidth-300)+'px';tip.style.top=Math.min(ev.clientY+14,innerHeight-120)+'px'}function hideTip(){tip.style.opacity=0}
+document.querySelectorAll('[data-toggle]').forEach(b=>b.addEventListener('click',()=>document.getElementById(b.dataset.toggle).classList.toggle('hidden')));
+const pct=d3.format('.0%');
+const TIERS=[['S',.7,'#e8b84a'],['A',.58,'#1fae8f'],['B',.45,'#3d8ee6'],['C',.30,'#9b7fe8'],['D',-1,'#e25d5a']];
+const tierOf=w=>TIERS.find(t=>w>=t[1]);
+
+fetch('dc3.json').then(r=>r.json()).then(D=>{
+  const civs=D.civs.map(c=>({...c,games:c.wins+c.losses})).filter(c=>c.games>0);
+  const totalGames=d3.sum(civs,c=>c.games);
+  const stageRows=D.civ_stage;
+  let minG=+document.getElementById('minGames').value;
+  const ok=c=>c.games>=minG;
+  const mostPicked=civs.slice().sort((a,b)=>b.games-a.games)[0];
+  document.getElementById('kpis').innerHTML=[[civs.length,'civs picked'],[mostPicked.civ,'most picked'],[D.meta.known_civ_games,'games with civs recorded'],[d3.sum(civs,c=>c.wins)/totalGames>0?pct(d3.mean(civs.filter(c=>c.games>=5),c=>c.win_rate)):'','mean win rate (≥5 games)']]
+    .map(([v,l])=>`<div class="kpi"><b>${v}</b><span>${l}</span></div>`).join('');
+
+  // ---------- TIER LIST ----------
+  const tiersEl=document.getElementById('tiers');
+  function renderTiers(){
+    const rows=TIERS.map(([t,,col])=>({t,col,civs:civs.filter(c=>ok(c)&&tierOf(c.win_rate)[0]===t).sort((a,b)=>b.win_rate-a.win_rate||b.games-a.games)}));
+    rows.push({t:'?',col:'#6b5c48',civs:civs.filter(c=>!ok(c)).sort((a,b)=>b.games-a.games),dim:true});
+    tiersEl.innerHTML=rows.map(r=>`<div class="tier"><div class="lab" style="background:${r.col}">${r.t}</div><div class="chips">${r.civs.map(c=>
+      `<span class="chip ${r.dim?'dim':''}" data-civ="${c.civ}"><i style="--p:${Math.round(c.win_rate*100)}%"></i>${c.civ}</span>`).join('')||'<span style="color:var(--ink2);font-size:12px;padding:8px 4px">none</span>'}</div></div>`).join('');
+    tiersEl.querySelectorAll('.chip').forEach(ch=>{const c=civs.find(x=>x.civ===ch.dataset.civ);
+      ch.addEventListener('mousemove',ev=>showTip(`<b>${c.civ}</b><br>${c.wins} W · ${c.losses} L · ${pct(c.win_rate)}<br>picked in ${pct(c.games/totalGames*2)} of recorded games`,ev));ch.addEventListener('mouseleave',hideTip)});
+  }
+
+  // ---------- BEESWARM ----------
+  const BW=660,BH=360,bm={l:30,r:30,t:26,b:40};
+  const bsvg=d3.select('#bee');
+  const bx=d3.scaleLinear().domain([0,1]).range([bm.l,BW-bm.r]);
+  const br=d3.scaleSqrt().domain([0,d3.max(civs,c=>c.games)]).range([3,22]);
+  bsvg.append('g').attr('transform',`translate(0,${BH-bm.b})`).call(d3.axisBottom(bx).ticks(10,'.0%').tickSize(-(BH-bm.t-bm.b))).call(g=>{g.selectAll('line').attr('stroke','#3d3328');g.select('.domain').remove();g.selectAll('text').attr('fill','#b7a98c').attr('font-size',11)});
+  bsvg.append('line').attr('x1',bx(.5)).attr('x2',bx(.5)).attr('y1',bm.t).attr('y2',BH-bm.b).attr('stroke','#e8b84a').attr('stroke-dasharray','4 4').attr('opacity',.6);
+  bsvg.append('text').attr('x',bx(.5)).attr('y',bm.t-8).attr('text-anchor','middle').attr('fill','#e8b84a').attr('font-size',11).text('50% win rate');
+  bsvg.append('text').attr('x',bm.l).attr('y',BH-6).attr('fill','#b7a98c').attr('font-size',11).text('weaker ←');
+  bsvg.append('text').attr('x',BW-bm.r).attr('y',BH-6).attr('text-anchor','end').attr('fill','#b7a98c').attr('font-size',11).text('→ stronger');
+  const nodes=civs.map(c=>({...c,x:bx(c.win_rate),y:(bm.t+BH-bm.b)/2,r:br(c.games)}));
+  d3.forceSimulation(nodes).force('x',d3.forceX(d=>bx(d.win_rate)).strength(1)).force('y',d3.forceY((bm.t+BH-bm.b)/2).strength(.08)).force('c',d3.forceCollide(d=>d.r+1.5).iterations(3)).stop().tick(200);
+  const bg=bsvg.append('g');
+  const bubbles=bg.selectAll('circle').data(nodes).join('circle').attr('cx',d=>d.x).attr('cy',d=>d.y).attr('r',d=>d.r).attr('stroke','#1b1712').attr('stroke-width',1.5)
+    .on('mousemove',(ev,d)=>showTip(`<b>${d.civ}</b><br>${pct(d.win_rate)} win rate · ${d.games} games<br>${d.wins} W · ${d.losses} L`,ev)).on('mouseleave',hideTip);
+  const blabels=bg.selectAll('text').data(nodes.filter(d=>d.r>=14)).join('text').attr('x',d=>d.x).attr('y',d=>d.y+3.5).attr('text-anchor','middle').attr('font-size',9.5).attr('fill','#15110d').attr('font-weight',600).attr('pointer-events','none').text(d=>d.r>=16?d.civ:d.civ.slice(0,4));
+  function renderBee(){bubbles.attr('fill',d=>ok(d)?'#c98d22':'#4b3f33').attr('fill-opacity',d=>ok(d)?.95:.6);blabels.attr('fill',d=>ok(d)?'#15110d':'#b7a98c')}
+
+  // ---------- BUMP ----------
+  const stages=D.meta.stages; const SW=660,SH=360,sm={l:120,r:120,t:26,b:30};
+  const byStage=d3.rollup(stageRows,v=>v,d=>d.stage);
+  const ranks={};stages.forEach(s=>{const rows=(byStage.get(s)||[]).filter(r=>r.wins>0).sort((a,b)=>b.wins-a.wins||b.games-a.games);rows.forEach((r,i)=>{(ranks[r.civ]??={})[s]={rank:i+1,wins:r.wins,games:r.games}})});
+  const topCivs=Object.entries(ranks).filter(([c,r])=>r['Groups']&&r['Groups'].rank<=10).map(([c])=>c);
+  const TOPN=10;
+  const sx=d3.scalePoint().domain(stages).range([sm.l,SW-sm.r]);
+  const sy=d3.scaleLinear().domain([1,TOPN+1]).range([sm.t,SH-sm.b]);
+  const ssvg=d3.select('#bump');
+  ssvg.append('g').selectAll('line').data(stages).join('line').attr('x1',d=>sx(d)).attr('x2',d=>sx(d)).attr('y1',sm.t-10).attr('y2',SH-sm.b).attr('stroke','#3d3328');
+  ssvg.append('g').selectAll('text').data(stages).join('text').attr('x',d=>sx(d)).attr('y',sm.t-14).attr('text-anchor','middle').attr('fill','#e8b84a').attr('font-size',12).attr('font-family','Cinzel').text(d=>`${d} · ${d3.sum(byStage.get(d)||[],r=>r.wins)} games`);
+  ssvg.append('text').attr('x',sm.l-8).attr('y',sy(TOPN+1)+4).attr('text-anchor','end').attr('fill','#6b5c48').attr('font-size',10).text('outside top 10');
+  ssvg.append('g').selectAll('text').data(d3.range(1,TOPN+1)).join('text').attr('x',sm.l-8).attr('y',d=>sy(d)+4).attr('text-anchor','end').attr('fill','#6b5c48').attr('font-size',10).text(d=>'#'+d);
+  const series=topCivs.map(c=>({civ:c,pts:stages.map(s=>ranks[c][s]?{stage:s,...ranks[c][s]}:null).filter(Boolean)}));
+  const line=d3.line().x(d=>sx(d.stage)).y(d=>sy(Math.min(d.rank,TOPN+1))).curve(d3.curveMonotoneX);
+  const bgp=ssvg.append('g');
+  const paths=bgp.selectAll('path').data(series).join('path').attr('d',d=>line(d.pts)).attr('fill','none').attr('stroke','#8a7458').attr('stroke-width',2.5).attr('stroke-linecap','round');
+  const dots=bgp.append('g').selectAll('circle').data(series.flatMap(s=>s.pts.map(p=>({...p,civ:s.civ})))).join('circle').attr('cx',d=>sx(d.stage)).attr('cy',d=>sy(Math.min(d.rank,TOPN+1))).attr('r',5).attr('fill','#231d17').attr('stroke','#8a7458').attr('stroke-width',2);
+  const ends=bgp.append('g').selectAll('text').data(series.flatMap(s=>{const f=s.pts[0],l=s.pts.at(-1);return [{...f,civ:s.civ,side:-1},...(l!==f&&l.rank<=TOPN?[{...l,civ:s.civ,side:1}]:[])]})).join('text')
+    .attr('x',d=>sx(d.stage)+d.side*10).attr('y',d=>sy(Math.min(d.rank,TOPN+1))+4).attr('text-anchor',d=>d.side<0?'end':'start').attr('font-size',10.5).attr('fill','#f1e7d2').text(d=>`${d.civ}${d.side>0?' ('+d.wins+' W)':''}`);
+  function hl(c){paths.attr('stroke',d=>c==null?'#8a7458':d.civ===c?'#e8b84a':'#3d3328').attr('stroke-width',d=>d.civ===c?4:2.5).filter(d=>d.civ===c).raise();
+    dots.attr('stroke',d=>c==null?'#8a7458':d.civ===c?'#e8b84a':'#3d3328');ends.attr('fill',d=>c==null||d.civ===c?'#f1e7d2':'#5d4e3c')}
+  paths.on('mousemove',(ev,d)=>{hl(d.civ);showTip(`<b>${d.civ}</b><br>`+d.pts.map(p=>`${p.stage}: #${p.rank} · ${p.wins} W / ${p.games}`).join('<br>'),ev)}).on('mouseleave',()=>{hl(null);hideTip()});
+  dots.on('mousemove',(ev,d)=>{hl(d.civ);showTip(`<b>${d.civ}</b> · ${d.stage}<br>rank #${d.rank} · ${d.wins} W of ${d.games}`,ev)}).on('mouseleave',()=>{hl(null);hideTip()});
+
+  // ---------- BUTTERFLY ----------
+  const FW=1320,FH=820,fm={l:20,r:20,t:30,b:20},mid=FW/2,labelW=110;
+  const fsvg=d3.select('#fly');
+  const fx=d3.scaleLinear().domain([0,d3.max(civs,c=>Math.max(c.wins,c.losses))]).range([0,mid-labelW/2-fm.l]);
+  const fxp=d3.scaleLinear().domain([0,d3.max(civs,c=>c.games/totalGames)]).range([0,mid-labelW/2-fm.l]);
+  const fg=fsvg.append('g');
+  fsvg.append('text').attr('x',mid-labelW/2-6).attr('y',fm.t-10).attr('text-anchor','end').attr('fill','#1fae8f').attr('font-size',12).attr('font-family','Cinzel').text('← wins');
+  fsvg.append('text').attr('x',mid+labelW/2+6).attr('y',fm.t-10).attr('fill','#e25d5a').attr('font-size',12).attr('font-family','Cinzel').text('losses →');
+  function renderFly(){
+    const rows=civs.slice().sort((a,b)=>(ok(b)-ok(a))||b.win_rate-a.win_rate||b.games-a.games);
+    const fy=d3.scaleBand().domain(rows.map(r=>r.civ)).range([fm.t,FH-fm.b]).paddingInner(.35);
+    const g=fg.selectAll('g.row').data(rows,d=>d.civ).join(enter=>{const g=enter.append('g').attr('class','row');
+      g.append('rect').attr('class','w');g.append('rect').attr('class','l');g.append('rect').attr('class','p');g.append('text').attr('class','n');g.append('text').attr('class','wv');g.append('text').attr('class','lv');return g});
+    g.transition().duration(500).attr('transform',d=>`translate(0,${fy(d.civ)})`).attr('opacity',d=>ok(d)?1:.35);
+    const h=fy.bandwidth()*.68;
+    g.select('rect.w').attr('x',d=>mid-labelW/2-2-fx(d.wins)).attr('width',d=>fx(d.wins)).attr('height',h).attr('rx',2).attr('fill','#1fae8f');
+    g.select('rect.l').attr('x',mid+labelW/2+2).attr('width',d=>fx(d.losses)).attr('height',h).attr('rx',2).attr('fill','#e25d5a');
+    g.select('rect.p').attr('x',mid+labelW/2+2).attr('y',h+1.5).attr('width',d=>fxp(d.games/totalGames)).attr('height',fy.bandwidth()-h-1.5).attr('fill','#5d4e3c');
+    g.select('text.n').attr('x',mid).attr('y',h/2+4).attr('text-anchor','middle').attr('font-size',11).attr('fill','#f1e7d2').text(d=>`${d.civ} · ${pct(d.win_rate)}`);
+    g.select('text.wv').attr('x',d=>mid-labelW/2-6-fx(d.wins)).attr('y',h/2+4).attr('text-anchor','end').attr('font-size',10).attr('fill','#b7a98c').text(d=>d.wins||'');
+    g.select('text.lv').attr('x',d=>mid+labelW/2+6+fx(d.losses)).attr('y',h/2+4).attr('font-size',10).attr('fill','#b7a98c').text(d=>d.losses||'');
+    g.on('mousemove',(ev,d)=>showTip(`<b>${d.civ}</b><br>${d.wins} W · ${d.losses} L · ${pct(d.win_rate)}<br>${pct(d.games/totalGames*2)} of recorded games`,ev)).on('mouseleave',hideTip);
+  }
+  document.getElementById('t-civs').innerHTML='<table><tr><th>Civ</th><th>Games</th><th>Wins</th><th>Losses</th><th>Win %</th></tr>'+civs.slice().sort((a,b)=>b.win_rate-a.win_rate).map(c=>`<tr><td>${c.civ}</td><td>${c.games}</td><td>${c.wins}</td><td>${c.losses}</td><td>${pct(c.win_rate)}</td></tr>`).join('')+'</table>';
+
+  function renderAll(){renderTiers();renderBee();renderFly()}
+  document.getElementById('minGames').addEventListener('input',e=>{minG=+e.target.value;document.getElementById('minGamesVal').textContent=minG;renderAll()});
+  renderAll();
+});
+</script>
+</body>
+</html>

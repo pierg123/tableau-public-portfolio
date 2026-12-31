@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Decimation Cup 3: Maps and Nations</title>
+<meta name="claude:search" content="Maps and countries dashboard for an Age of Empires 2 community tournament. A hexagon tile cartogram of wins by country, a dumbbell chart of player map picks versus admin map picks, segmented bars of map usage per stage, and a heat grid of civilization wins by map. Dark gold styling, inspiration piece for a Tableau Public portfolio with build notes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#1b1712;--panel:#231d17;--panel2:#2b241c;--line:#3d3328;--ink:#f1e7d2;--ink2:#b7a98c;--gold:#c98d22;--gold2:#e8b84a;
+ --s1:#c98d22;--s2:#3d8ee6;--s3:#e25d5a;--s4:#1fae8f;--s5:#9b7fe8;--s6:#c54f8f}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--ink);font-family:"Source Sans 3",system-ui,sans-serif;font-size:15px;line-height:1.4}
+h1,h2,h3{font-family:Cinzel,serif;font-weight:700;letter-spacing:.03em;margin:0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.wrap{max-width:1380px;margin:0 auto;padding:22px 20px 60px}
+.hero{display:grid;grid-template-columns:1fr auto;gap:18px;align-items:end;padding:18px 0 14px;border-bottom:1px solid var(--line);position:relative}
+.hero::before{content:"";position:absolute;left:0;right:0;bottom:-3px;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+.kicker{font-family:Cinzel,serif;color:var(--gold2);font-size:13px;letter-spacing:.25em;text-transform:uppercase}
+h1{font-size:40px;line-height:1.05;margin-top:6px}.sub{color:var(--ink2);margin-top:8px;max-width:720px}
+.kpis{display:flex;gap:10px;flex-wrap:wrap}
+.kpi{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px 14px;min-width:120px;position:relative;overflow:hidden}
+.kpi::after{content:"";position:absolute;inset:auto 0 0 0;height:3px;background:var(--gold)}
+.kpi b{display:block;font-family:Cinzel,serif;font-size:24px;color:var(--gold2)}.kpi span{color:var(--ink2);font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+</style>
+<div class="wrap">
+<header class="hero">
+  <div>
+    <div class="kicker">Decimation Cup 3 · Example 4 of 4</div>
+    <h1>Maps and Nations</h1>
+    <p class="sub">Where the wins came from and where they were fought. A hex cartogram keeps small countries visible, dumbbells show the gap between what players chose and what admins forced, and the heat grid shows which civ owned which map.</p>
+  </div>
+  <div class="kpis" id="kpis"></div>
+</header>
+
+<style>
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px;position:relative;min-width:0;margin-top:18px}
+.card h2{font-size:17px;color:var(--gold2)}.card .hint{color:var(--ink2);font-size:13px;margin:4px 0 8px}
+.grid2{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:18px}
+@media(max-width:980px){.grid2{grid-template-columns:1fr}}
+svg{display:block;width:100%;height:auto}
+.legend{display:flex;gap:12px;flex-wrap:wrap;font-size:12px;color:var(--ink2);margin:6px 0 2px;align-items:center}.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+.ramp{display:inline-block;width:90px;height:10px;border-radius:3px;background:linear-gradient(90deg,#3a2d1a,#e8b84a);vertical-align:-1px;margin:0 5px}
+.tip{position:fixed;pointer-events:none;background:#0f0c09;border:1px solid var(--gold);border-radius:8px;padding:8px 11px;font-size:13px;color:var(--ink);box-shadow:0 8px 30px rgba(0,0,0,.5);opacity:0;transition:opacity .12s;max-width:300px;z-index:9}
+.tip b{color:var(--gold2)}
+.tablebtn{margin-top:10px;font-size:12px;color:var(--ink2);background:none;border:1px solid var(--line);border-radius:6px;padding:4px 10px;cursor:pointer}
+table{width:100%;border-collapse:collapse;font-size:12px;margin-top:8px}th,td{padding:4px 6px;border-bottom:1px solid var(--line);text-align:left}th{color:var(--ink2)}
+.hidden{display:none}
+</style>
+<section class="grid2">
+  <div class="card">
+    <h2>Wins by Nation, Hex by Hex</h2>
+    <div class="hint">Tile cartogram: one hexagon per country, placed roughly where it sits on the globe, shaded by games won by its players. Hover for players from that country.</div>
+    <div class="legend"><span>fewer wins<i class="ramp"></i>more wins</span></div>
+    <svg id="hex" viewBox="0 0 700 420"></svg>
+  </div>
+  <div class="card">
+    <h2>Players Picked vs Admins Picked</h2>
+    <div class="hint">Dumbbell per map: gold dot = picked by players, blue dot = set by admins; the bar is the gap. Sorted by total games.</div>
+    <div class="legend"><span><i style="background:#c98d22;border-radius:50%"></i>Player pick</span><span><i style="background:#3d8ee6;border-radius:50%"></i>Admin pick</span></div>
+    <svg id="dumb" viewBox="0 0 620 420"></svg>
+    <button class="tablebtn" data-toggle="t-maps">Table view</button>
+    <div id="t-maps" class="hidden"></div>
+  </div>
+</section>
+
+<section class="grid2">
+  <div class="card">
+    <h2>What the Bracket Was Played On</h2>
+    <div class="hint">Segmented bars: share of games per map in each stage, top five maps named, the rest folded into "Other". Bar width is the stage's game count. Games with no map recorded are left out.</div>
+    <div class="legend" id="seg-legend"></div>
+    <svg id="seg" viewBox="0 0 700 360"></svg>
+  </div>
+  <div class="card">
+    <h2>Civ × Map Heat Grid</h2>
+    <div class="hint">The fifteen most-played civs against every map. Shade = games played there, number = wins–losses. Hover a cell for the record.</div>
+    <div class="legend"><span>fewer games<i class="ramp"></i>more games</span></div>
+    <svg id="heat" viewBox="0 0 620 440"></svg>
+  </div>
+</section>
+
+<style>
+.notes{margin-top:22px;background:var(--panel2);border:1px dashed var(--gold);border-radius:14px;padding:6px 18px 14px}
+.notes summary{cursor:pointer;font-family:Cinzel,serif;color:var(--gold2);font-size:16px;padding:10px 0}.notes ol{padding-left:20px}.notes li{margin:7px 0}
+.notes code{background:#15110d;border:1px solid var(--line);border-radius:4px;padding:1px 5px;font-size:12.5px;color:#f3d79b}
+</style>
+<details class="notes">
+  <summary>How to build these in Tableau</summary>
+  <ol>
+    <li><b>Hex tile cartogram.</b> Make a small lookup table <code>Country, Col, Row</code> with the hex positions (the ones used here are in <code>assets/hex_positions.csv</code>). Join to the wins table on Country. Calcs: <code>X = [Col] + IF [Row] % 2 = 1 THEN 0.5 ELSE 0 END</code>, <code>Y = -[Row] * 0.866</code>. Shape mark with a custom hexagon shape (PNG in the assets folder; put it in <em>My Tableau Repository/Shapes/Portfolio</em>), size fixed large, Color on <code>SUM(Wins)</code> with a single-hue sequential ramp (#3a2d1a → #e8b84a). Label with Country and Wins. Hide axes and set both to a fixed range so the grid stays square-ish.</li>
+    <li><b>Dumbbell.</b> Rows: <code>Map</code> sorted by Total desc. Columns: <code>Picked</code> and <code>Admin pick</code> on a <em>single</em> axis via Measure Values, Circle mark, Measure Names on Color. Then a second copy of the same single axis for the connecting bar: Line mark with Measure Names on Path. Dual-axis only to layer the two marks; synchronize so there is still one scale.</li>
+    <li><b>Segmented bars with widths.</b> A Marimekko: Columns <code>RUNNING_SUM(SUM([Games]))</code> along Stage with Size = <code>SUM([Games])</code> set to fixed-width bars aligned right; Rows: <code>Share of games</code> (percent of total within the stage). Map on Color with a top-N set: <code>IF [Map] IN (top 5 set) THEN [Map] ELSE 'Other' END</code>, six colors, 2px white (here dark) borders on the mark for the gap.</li>
+    <li><b>Heat grid.</b> Civ on Rows (top 15 by games via a set), Map on Columns, Square mark, Color = <code>SUM(Games)</code> with the gold ramp, Label = <code>SUM([Wins])-SUM([Losses])</code> with a sign: <code>IIF([net]>0,'+','')+STR([net])</code>. Text color flips to dark above the midpoint of the ramp: a second text mark on a dual axis or, simpler, keep labels light and set the ramp's top at 70% opacity.</li>
+  </ol>
+</details>
+</div>
+<div class="tip" id="tip"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script>
+const tip=document.getElementById('tip');
+function showTip(h,ev){tip.innerHTML=h;tip.style.opacity=1;moveTip(ev)}function moveTip(ev){tip.style.left=Math.min(ev.clientX+14,innerWidth-320)+'px';tip.style.top=Math.min(ev.clientY+14,innerHeight-140)+'px'}function hideTip(){tip.style.opacity=0}
+document.querySelectorAll('[data-toggle]').forEach(b=>b.addEventListener('click',()=>document.getElementById(b.dataset.toggle).classList.toggle('hidden')));
+const GOLD=d3.interpolateRgb('#3a2d1a','#e8b84a');
+// hex positions: col,row on an offset grid, placed to echo the globe
+const HEX={'Canada':[1,0],'USA':[1,1],'Uruguay':[2,4],'Cuba':[2,2],'Iceland':[4,0],'Ireland':[4,1],'Wales':[5,1],'England':[5,0],'Norway':[6,0],'Belgium':[5,2],'Italy':[6,2],'Hungary':[7,1],'Romania':[8,1],'Greece':[7,2],'New Zealand':[11,4],'-':[11,0]};
+
+fetch('dc3.json').then(r=>r.json()).then(D=>{
+  const maps=D.maps.slice().sort((a,b)=>b.total-a.total);
+  const countries=D.countries.slice().sort((a,b)=>b.wins-a.wins);
+  const playersBy=d3.group(D.players,p=>p.country);
+  document.getElementById('kpis').innerHTML=[[countries.filter(c=>c.country!=='-').length,'countries'],[maps[0].map,'most played map'],[d3.sum(maps,m=>m.admin),'admin-picked games'],[countries[0].country,'most wins']]
+    .map(([v,l])=>`<div class="kpi"><b>${v}</b><span>${l}</span></div>`).join('');
+
+  // ---------- HEX ----------
+  const HW=700,HH=420,r=34,hx=d3.scaleLinear().domain([0,12]).range([50,HW-50]);
+  const step=hx(1)-hx(0);
+  const hexPath=d3.line()(d3.range(6).map(i=>{const a=Math.PI/3*i+Math.PI/6;return [r*Math.cos(a),r*Math.sin(a)]}))+'Z';
+  const cw=d3.scaleSequential(GOLD).domain([0,d3.max(countries,c=>c.wins)]);
+  const hsvg=d3.select('#hex');
+  const hg=hsvg.append('g').selectAll('g').data(countries.filter(c=>HEX[c.country])).join('g')
+    .attr('transform',c=>{const [col,row]=HEX[c.country];return `translate(${hx(col)+(row%2?step/2:0)},${60+row*step*.87})`});
+  hg.append('path').attr('d',hexPath).attr('fill',c=>cw(c.wins)).attr('stroke','#1b1712').attr('stroke-width',3);
+  hg.append('text').attr('text-anchor','middle').attr('y',-4).attr('font-size',c=>c.country.length>8?8.5:10).attr('fill',c=>c.wins>45?'#15110d':'#f1e7d2').text(c=>c.country==='-'?'Unknown':c.country);
+  hg.append('text').attr('text-anchor','middle').attr('y',12).attr('font-family','Cinzel').attr('font-size',13).attr('fill',c=>c.wins>45?'#15110d':'#e8b84a').text(c=>c.wins);
+  hg.on('mousemove',(ev,c)=>showTip(`<b>${c.country==='-'?'Unknown country':c.country}</b> · ${c.wins} wins<br><span style="color:#b7a98c">${(playersBy.get(c.country)||[]).map(p=>p.name).join(', ')||'no player listed with this country'}</span>`,ev)).on('mouseleave',hideTip);
+  hsvg.append('text').attr('x',hx(1)).attr('y',HH-14).attr('fill','#6b5c48').attr('font-size',11).text('Americas');
+  hsvg.append('text').attr('x',hx(6)).attr('y',HH-14).attr('fill','#6b5c48').attr('font-size',11).text('Europe');
+  hsvg.append('text').attr('x',hx(11)).attr('y',HH-14).attr('text-anchor','middle').attr('fill','#6b5c48').attr('font-size',11).text('Oceania');
+
+  // ---------- DUMBBELL ----------
+  const DW=620,DH=420,dm={l:120,r:62,t:24,b:30};
+  const dsvg=d3.select('#dumb');
+  const dx=d3.scaleLinear().domain([0,d3.max(maps,m=>Math.max(m.picked,m.admin))]).nice().range([dm.l,DW-dm.r]);
+  const dy=d3.scaleBand().domain(maps.map(m=>m.map)).range([dm.t,DH-dm.b]).padding(.4);
+  dsvg.append('g').attr('transform',`translate(0,${DH-dm.b})`).call(d3.axisBottom(dx).ticks(6).tickSize(-(DH-dm.t-dm.b))).call(g=>{g.selectAll('line').attr('stroke','#3d3328');g.select('.domain').remove();g.selectAll('text').attr('fill','#b7a98c').attr('font-size',11)});
+  dsvg.append('g').selectAll('text').data(maps).join('text').attr('x',dm.l-10).attr('y',m=>dy(m.map)+dy.bandwidth()/2+4).attr('text-anchor','end').attr('font-size',11.5).attr('fill','#f1e7d2').text(m=>m.map);
+  const dg=dsvg.append('g').selectAll('g').data(maps).join('g');
+  dg.append('line').attr('x1',m=>dx(m.picked)).attr('x2',m=>dx(m.admin)).attr('y1',m=>dy(m.map)+dy.bandwidth()/2).attr('y2',m=>dy(m.map)+dy.bandwidth()/2).attr('stroke','#6b5c48').attr('stroke-width',4).attr('stroke-linecap','round');
+  dg.append('circle').attr('cx',m=>dx(m.picked)).attr('cy',m=>dy(m.map)+dy.bandwidth()/2).attr('r',7).attr('fill','#c98d22').attr('stroke','#1b1712').attr('stroke-width',2);
+  dg.append('circle').attr('cx',m=>dx(m.admin)).attr('cy',m=>dy(m.map)+dy.bandwidth()/2).attr('r',7).attr('fill','#3d8ee6').attr('stroke','#1b1712').attr('stroke-width',2);
+  dg.append('text').attr('x',m=>dx(Math.max(m.picked,m.admin))+11).attr('y',m=>dy(m.map)+dy.bandwidth()/2+4).attr('font-size',10.5).attr('fill','#b7a98c').text(m=>m.total+' total');
+  dg.on('mousemove',(ev,m)=>showTip(`<b>${m.map}</b><br>${m.picked} player picks · ${m.admin} admin picks<br>${m.total} games`,ev)).on('mouseleave',hideTip);
+  document.getElementById('t-maps').innerHTML='<table><tr><th>Map</th><th>Player picks</th><th>Admin picks</th><th>Total</th></tr>'+maps.map(m=>`<tr><td>${m.map}</td><td>${m.picked}</td><td>${m.admin}</td><td>${m.total}</td></tr>`).join('')+'</table>';
+
+  // ---------- SEGMENTED (Marimekko) ----------
+  const stages=D.meta.stages;const T=D.timeline.filter(t=>t.map&&t.map!=='-');
+  const top5=d3.rollups(T,v=>v.length,t=>t.map).sort((a,b)=>b[1]-a[1]).slice(0,5).map(d=>d[0]);
+  const SEGC={[top5[0]]:'#c98d22',[top5[1]]:'#3d8ee6',[top5[2]]:'#e25d5a',[top5[3]]:'#1fae8f',[top5[4]]:'#9b7fe8','Other':'#6b5c48'};
+  document.getElementById('seg-legend').innerHTML=Object.entries(SEGC).map(([k,c])=>`<span><i style="background:${c}"></i>${k}</span>`).join('');
+  const SW=700,SH=360,sm={l:40,r:20,t:30,b:40};
+  const perStage=stages.map(s=>{const rows=T.filter(t=>t.stage===s);const cnt=d3.rollup(rows,v=>v.length,t=>top5.includes(t.map)?t.map:'Other');
+    const order=[...top5,'Other'].filter(k=>cnt.get(k));let acc=0;return {stage:s,n:rows.length,segs:order.map(k=>{const v=cnt.get(k);const o={key:k,v,y0:acc/rows.length,y1:(acc+v)/rows.length};acc+=v;return o})}});
+  const total=d3.sum(perStage,s=>s.n);
+  const ssvg=d3.select('#seg');const gap=14;const innerW=SW-sm.l-sm.r-gap*(stages.length-1);
+  const sy=d3.scaleLinear().domain([0,1]).range([SH-sm.b,sm.t]);
+  let xcur=sm.l;
+  perStage.forEach(s=>{const w=innerW*s.n/total;const g=ssvg.append('g');
+    g.selectAll('rect').data(s.segs).join('rect').attr('x',xcur).attr('width',w).attr('y',d=>sy(d.y1)+1).attr('height',d=>Math.max(0,sy(d.y0)-sy(d.y1)-2)).attr('rx',3).attr('fill',d=>SEGC[d.key])
+      .on('mousemove',(ev,d)=>showTip(`<b>${d.key}</b> · ${s.stage}<br>${d.v} of ${s.n} games (${d3.format('.0%')(d.v/s.n)})`,ev)).on('mouseleave',hideTip);
+    g.selectAll('text').data(s.segs.filter(d=>(d.y1-d.y0)*(SH-sm.t-sm.b)>14&&w>60)).join('text').attr('x',xcur+w/2).attr('y',d=>(sy(d.y0)+sy(d.y1))/2+4).attr('text-anchor','middle').attr('font-size',10.5).attr('fill',d=>d.key==='Other'?'#f1e7d2':'#15110d').attr('font-weight',600).attr('pointer-events','none').text(d=>`${d.key} ${d3.format('.0%')(d.v/s.n)}`);
+    g.append('text').attr('x',xcur+w/2).attr('y',SH-sm.b+18).attr('text-anchor','middle').attr('font-family','Cinzel').attr('font-size',w<70?10:12).attr('fill','#e8b84a').text(w<70?s.stage.replace('Grand Finals','Finals'):s.stage);
+    g.append('text').attr('x',xcur+w/2).attr('y',SH-sm.b+32).attr('text-anchor','middle').attr('font-size',10.5).attr('fill','#b7a98c').text(s.n+' games');
+    xcur+=w+gap});
+  ssvg.append('g').attr('transform',`translate(${sm.l-6},0)`).call(d3.axisLeft(sy).ticks(4,'.0%').tickSize(0)).call(g=>{g.select('.domain').remove();g.selectAll('text').attr('fill','#b7a98c').attr('font-size',10)});
+
+  // ---------- HEAT ----------
+  const civGames=d3.rollups(D.civ_map,v=>d3.sum(v,d=>d.wins+d.losses),d=>d.civ).sort((a,b)=>b[1]-a[1]).slice(0,15).map(d=>d[0]);
+  const mapOrder=maps.filter(m=>m.total>0).map(m=>m.map);
+  const HW2=620,HH2=440,hm={l:92,r:10,t:70,b:10};
+  const hsvg2=d3.select('#heat');
+  const cx=d3.scaleBand().domain(mapOrder).range([hm.l,HW2-hm.r]).padding(.08);
+  const cy=d3.scaleBand().domain(civGames).range([hm.t,HH2-hm.b]).padding(.12);
+  const cells=D.civ_map.filter(d=>civGames.includes(d.civ)&&mapOrder.includes(d.map));
+  const cc=d3.scaleSequential(GOLD).domain([0,d3.max(cells,d=>d.wins+d.losses)]);
+  hsvg2.append('g').selectAll('text').data(mapOrder).join('text').attr('transform',m=>`translate(${cx(m)+cx.bandwidth()/2},${hm.t-6}) rotate(-50)`).attr('font-size',10).attr('fill','#b7a98c').text(m=>m);
+  hsvg2.append('g').selectAll('text').data(civGames).join('text').attr('x',hm.l-8).attr('y',c=>cy(c)+cy.bandwidth()/2+4).attr('text-anchor','end').attr('font-size',11).attr('fill','#f1e7d2').text(c=>c);
+  const cg=hsvg2.append('g').selectAll('g').data(cells).join('g');
+  cg.append('rect').attr('x',d=>cx(d.map)).attr('y',d=>cy(d.civ)).attr('width',cx.bandwidth()).attr('height',cy.bandwidth()).attr('rx',3).attr('fill',d=>cc(d.wins+d.losses));
+  cg.append('text').attr('x',d=>cx(d.map)+cx.bandwidth()/2).attr('y',d=>cy(d.civ)+cy.bandwidth()/2+4).attr('text-anchor','middle').attr('font-size',10).attr('font-weight',600).attr('fill',d=>(d.wins+d.losses)>=cc.domain()[1]*.55?'#15110d':'#f1e7d2').text(d=>{const n=d.wins-d.losses;return (n>0?'+':'')+n});
+  cg.on('mousemove',(ev,d)=>showTip(`<b>${d.civ}</b> on <b>${d.map}</b><br>${d.wins} W · ${d.losses} L`,ev)).on('mouseleave',hideTip);
+});
+</script>
+</body>
+</html>

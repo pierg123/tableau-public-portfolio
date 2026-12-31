@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Decimation Cup 3: The Road to the Final</title>
+<meta name="claude:search" content="Player journey dashboard for an Age of Empires 2 community tournament. A Sankey flow from the five groups through the Top 8 to the Grand Finals, a barcode timeline of every player's wins and losses with streaks, a radar chart of map win rates for a selected player, and small multiples of each finalist's form. Dark gold styling, inspiration piece for a Tableau Public portfolio with build notes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#1b1712;--panel:#231d17;--panel2:#2b241c;--line:#3d3328;--ink:#f1e7d2;--ink2:#b7a98c;--gold:#c98d22;--gold2:#e8b84a;--win:#1fae8f;--loss:#e25d5a;
+ --gA:#c98d22;--gB:#3d8ee6;--gC:#e25d5a;--gD:#1fae8f;--gE:#9b7fe8}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--ink);font-family:"Source Sans 3",system-ui,sans-serif;font-size:15px;line-height:1.4}
+h1,h2,h3{font-family:Cinzel,serif;font-weight:700;letter-spacing:.03em;margin:0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.wrap{max-width:1380px;margin:0 auto;padding:22px 20px 60px}
+.hero{display:grid;grid-template-columns:1fr auto;gap:18px;align-items:end;padding:18px 0 14px;border-bottom:1px solid var(--line);position:relative}
+.hero::before{content:"";position:absolute;left:0;right:0;bottom:-3px;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+.kicker{font-family:Cinzel,serif;color:var(--gold2);font-size:13px;letter-spacing:.25em;text-transform:uppercase}
+h1{font-size:40px;line-height:1.05;margin-top:6px}.sub{color:var(--ink2);margin-top:8px;max-width:720px}
+.kpis{display:flex;gap:10px;flex-wrap:wrap}
+.kpi{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px 14px;min-width:120px;position:relative;overflow:hidden}
+.kpi::after{content:"";position:absolute;inset:auto 0 0 0;height:3px;background:var(--gold)}
+.kpi b{display:block;font-family:Cinzel,serif;font-size:24px;color:var(--gold2)}.kpi span{color:var(--ink2);font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+</style>
+<div class="wrap">
+<header class="hero">
+  <div>
+    <div class="kicker">Decimation Cup 3 · Example 3 of 4</div>
+    <h1>The Road to the Final</h1>
+    <p class="sub">Twenty-nine players entered five groups; ten reached the Top 8 bracket and two the Grand Finals. Follow the flow, then read every player's form game by game. Click a player anywhere to load their map radar.</p>
+  </div>
+  <div class="kpis" id="kpis"></div>
+</header>
+
+<style>
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px;position:relative;min-width:0;margin-top:18px}
+.card h2{font-size:17px;color:var(--gold2)}.card .hint{color:var(--ink2);font-size:13px;margin:4px 0 8px}
+.grid2{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:18px}
+@media(max-width:980px){.grid2{grid-template-columns:1fr}}
+svg{display:block;width:100%;height:auto}
+.legend{display:flex;gap:12px;flex-wrap:wrap;font-size:12px;color:var(--ink2);margin:6px 0 2px}.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+.tip{position:fixed;pointer-events:none;background:#0f0c09;border:1px solid var(--gold);border-radius:8px;padding:8px 11px;font-size:13px;color:var(--ink);box-shadow:0 8px 30px rgba(0,0,0,.5);opacity:0;transition:opacity .12s;max-width:300px;z-index:9}
+.tip b{color:var(--gold2)}
+.tablebtn{margin-top:10px;font-size:12px;color:var(--ink2);background:none;border:1px solid var(--line);border-radius:6px;padding:4px 10px;cursor:pointer}
+table{width:100%;border-collapse:collapse;font-size:12px;margin-top:8px}th,td{padding:4px 6px;border-bottom:1px solid var(--line);text-align:left}th{color:var(--ink2)}
+.hidden{display:none}
+.multi{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-top:8px}
+@media(max-width:980px){.multi{grid-template-columns:repeat(2,1fr)}}
+.sm{background:#15110d;border:1px solid var(--line);border-radius:10px;padding:8px 10px 4px;cursor:pointer}
+.sm.on{border-color:var(--gold)}
+.sm h4{margin:0;font-size:13px;font-family:Cinzel,serif;color:var(--ink);display:flex;justify-content:space-between}
+.sm h4 span{color:var(--gold2);font-size:12px}
+</style>
+<section class="grid2">
+  <div class="card">
+    <h2>From Five Groups to One Champion</h2>
+    <div class="hint">Sankey: each band is players. Width = how many took that road. Hover a band for the names.</div>
+    <svg id="sankey" viewBox="0 0 820 400"></svg>
+  </div>
+  <div class="card">
+    <h2>Map Radar · <span id="radarName" style="color:var(--ink)">—</span></h2>
+    <div class="hint">Win rate per map for the selected player, maps with at least one game. Ring = 50%.</div>
+    <svg id="radar" viewBox="0 0 520 400"></svg>
+  </div>
+</section>
+
+<section class="card">
+  <h2>Every Game, Every Player</h2>
+  <div class="hint">Barcode timeline: one column per game in the order played, one row per player sorted by how far they went. Bars grow with the streak: a tall teal bar is the fourth or fifth straight win. Click a name to select.</div>
+  <div class="legend"><span><i style="background:var(--win)"></i>Win</span><span><i style="background:var(--loss)"></i>Loss</span><span><i style="background:#5d4e3c"></i>Stage divider</span></div>
+  <svg id="barcode" viewBox="0 0 1320 760"></svg>
+  <button class="tablebtn" data-toggle="t-players">Table view</button>
+  <div id="t-players" class="hidden"></div>
+</section>
+
+<section class="card">
+  <h2>Form of the Top 8</h2>
+  <div class="hint">Small multiples: net wins (wins minus losses) after each game played. Gold fill above zero. Click one to select that player.</div>
+  <div class="multi" id="multi"></div>
+</section>
+
+<style>
+.notes{margin-top:22px;background:var(--panel2);border:1px dashed var(--gold);border-radius:14px;padding:6px 18px 14px}
+.notes summary{cursor:pointer;font-family:Cinzel,serif;color:var(--gold2);font-size:16px;padding:10px 0}.notes ol{padding-left:20px}.notes li{margin:7px 0}
+.notes code{background:#15110d;border:1px solid var(--line);border-radius:4px;padding:1px 5px;font-size:12.5px;color:#f3d79b}
+</style>
+<details class="notes">
+  <summary>How to build these in Tableau</summary>
+  <ol>
+    <li><b>Sankey.</b> The standard Tableau method: a data-densified sigmoid. Make a link table (<code>Source</code>, <code>Target</code>, <code>Players</code>) and join it to a scaffold of 50 rows (<code>T</code> from 0 to 1). Calcs: <code>X = [T]</code>, <code>Sigmoid = 1/(1+EXP(6-12*[T]))</code>, <code>Y = [Y0] + ([Y1]-[Y0]) * [Sigmoid]</code> where Y0/Y1 are the cumulative stack positions of the link at source and target (RUNNING_SUM of Players, computed along Target within Source). Line mark, <code>Size = Players</code>, <code>T</code> on Path, link ID on Detail. Nodes are a separate Gantt bar sheet floated on top. Hover names come from a comma-joined string calc in the link table.</li>
+    <li><b>Barcode timeline.</b> Columns: <code>Game#</code> (continuous). Rows: <code>Player</code> sorted by a <code>Reach</code> rank then wins. Mark: Bar (or Gantt), <code>Size</code> fixed thin. Height is the streak: <code>Streak</code> is a table calc, <code>IF [W/L]=PREVIOUS_VALUE([W/L]) THEN PREVIOUS_VALUE([Streak])+1 ELSE 1 END</code>, computed along Game# per Player, then signed by win/loss and placed on a dual axis with the bar anchored at the row center. Color on <code>W/L</code> with the win/loss pair. Stage dividers are reference lines at the first game number of each stage.</li>
+    <li><b>Radar.</b> Polygon mark from a polar transform: for each map i of n, <code>Angle = 2*PI()*(INDEX()-1)/n</code>, <code>X = [Win %]*SIN([Angle])</code>, <code>Y = [Win %]*COS([Angle])</code>, <code>INDEX()</code> on Path, player from a parameter set by a <code>Change Parameter</code> dashboard action on the barcode. Rings are a second polygon layer with fixed radii 0.25, 0.5, 0.75, 1 drawn from a scaffold.</li>
+    <li><b>Small multiples.</b> One sheet, <code>Player</code> on Columns as a discrete header with a 5-wide wrap: compute <code>Col = (INDEX()-1) % 5</code> and <code>Row = INT((INDEX()-1)/5)</code> along Player and put them on Columns and Rows as discrete. Inside, a running sum: <code>RUNNING_SUM(IF [W/L]='Win' THEN 1 ELSE -1 END)</code> along Game#. Area mark with a step curve (right-click the axis, Edit, step line) and a zero reference line.</li>
+  </ol>
+</details>
+</div>
+<div class="tip" id="tip"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3-sankey/0.12.3/d3-sankey.min.js"></script>
+<script>
+const tip=document.getElementById('tip');
+function showTip(h,ev){tip.innerHTML=h;tip.style.opacity=1;moveTip(ev)}function moveTip(ev){tip.style.left=Math.min(ev.clientX+14,innerWidth-320)+'px';tip.style.top=Math.min(ev.clientY+14,innerHeight-140)+'px'}function hideTip(){tip.style.opacity=0}
+document.querySelectorAll('[data-toggle]').forEach(b=>b.addEventListener('click',()=>document.getElementById(b.dataset.toggle).classList.toggle('hidden')));
+const GC={A:'#c98d22',B:'#3d8ee6',C:'#e25d5a',D:'#1fae8f',E:'#9b7fe8'};
+const pct=d3.format('.0%');
+const REACH_ORDER={'Champion':0,'Grand Finals':1,'Top 8':2,'Groups':3};
+
+fetch('dc3.json').then(r=>r.json()).then(D=>{
+  const players=D.players.slice().sort((a,b)=>REACH_ORDER[a.reach]-REACH_ORDER[b.reach]||b.wins-a.wins||a.name.localeCompare(b.name));
+  const byName=Object.fromEntries(players.map(p=>[p.name,p]));
+  const T=D.timeline;
+  const best=d3.max(T,t=>t.w_streak); const bestP=T.find(t=>t.w_streak===best);
+  document.getElementById('kpis').innerHTML=[[players.length,'players'],[players.filter(p=>p.reach!=='Groups').length,'reached top 8'],[best,'longest win streak'],[bestP.winner,'streak holder']]
+    .map(([v,l])=>`<div class="kpi"><b>${v}</b><span>${l}</span></div>`).join('');
+  let selected=D.meta.champion;
+
+  // ---------- SANKEY ----------
+  const names={};D.sankey.forEach(l=>{names[l.source]??=new Set();names[l.target]??=new Set()});
+  players.forEach(p=>{const g='Group '+p.group;names[g].add(p.name);if(p.reach!=='Groups'){names['Top 8'].add(p.name);if(p.reach==='Groups')0;}
+    if(p.reach==='Groups')names['Out in groups'].add(p.name);else if(p.reach==='Top 8')names['Out in Top 8'].add(p.name);else{names['Grand Finals'].add(p.name);names[p.reach==='Champion'?'Champion':'Runner-up'].add(p.name)}});
+  const linkNames=l=>[...names[l.source]].filter(n=>names[l.target].has(n));
+  const nodeOrder=['Group A','Group B','Group C','Group D','Group E','Top 8','Out in groups','Grand Finals','Out in Top 8','Champion','Runner-up'];
+  const graph={nodes:nodeOrder.map(id=>({id})),links:D.sankey.map(l=>({source:nodeOrder.indexOf(l.source),target:nodeOrder.indexOf(l.target),value:l.value,src:l.source,tgt:l.target}))};
+  const SW=820,SH=400;
+  const sk=d3.sankey().nodeWidth(14).nodePadding(14).nodeSort((a,b)=>nodeOrder.indexOf(a.id)-nodeOrder.indexOf(b.id)).extent([[10,16],[SW-10,SH-10]]);
+  const {nodes,links}=sk(graph);
+  const ssvg=d3.select('#sankey');
+  const nodeColor=n=>n.id.startsWith('Group')?GC[n.id.slice(-1)]:n.id==='Champion'?'#e8b84a':n.id.startsWith('Out')?'#5d4e3c':'#b7a98c';
+  ssvg.append('g').attr('fill','none').selectAll('path').data(links).join('path').attr('d',d3.sankeyLinkHorizontal()).attr('stroke',d=>d.src.startsWith('Group')?GC[d.src.slice(-1)]:d.tgt==='Champion'?'#e8b84a':'#8a7458').attr('stroke-opacity',.45).attr('stroke-width',d=>Math.max(1,d.width))
+    .on('mousemove',function(ev,d){d3.select(this).attr('stroke-opacity',.8);showTip(`<b>${d.src} → ${d.tgt}</b><br>${d.value} player${d.value>1?'s':''}<br><span style="color:#b7a98c">${linkNames(d).join(', ')}</span>`,ev)})
+    .on('mouseleave',function(){d3.select(this).attr('stroke-opacity',.45);hideTip()});
+  const ng=ssvg.append('g').selectAll('g').data(nodes).join('g');
+  ng.append('rect').attr('x',d=>d.x0).attr('y',d=>d.y0).attr('width',d=>d.x1-d.x0).attr('height',d=>Math.max(2,d.y1-d.y0)).attr('fill',nodeColor).attr('rx',3);
+  ng.append('text').attr('x',d=>d.x0<SW/2?d.x1+6:d.x0-6).attr('y',d=>(d.y0+d.y1)/2).attr('dy','.35em').attr('text-anchor',d=>d.x0<SW/2?'start':'end').attr('fill','#f1e7d2').attr('font-size',11.5).text(d=>`${d.id} (${d.value})`);
+  ng.on('mousemove',(ev,d)=>showTip(`<b>${d.id}</b><br>${[...names[d.id]].join(', ')}`,ev)).on('mouseleave',hideTip);
+
+  // ---------- BARCODE ----------
+  const BW=1320,BH=760,bm={l:150,r:20,t:30,b:10};
+  const bsvg=d3.select('#barcode');
+  const games=d3.extent(T,t=>t.game);
+  const bx=d3.scaleLinear().domain([games[0]-1,games[1]+1]).range([bm.l,BW-bm.r]);
+  const by=d3.scaleBand().domain(players.map(p=>p.name)).range([bm.t,BH-bm.b]).paddingInner(.25);
+  const rowH=by.bandwidth();
+  // stage dividers
+  const firstGame=d3.rollups(T,v=>d3.min(v,t=>t.game),t=>t.stage);
+  bsvg.append('g').selectAll('line').data(firstGame.slice(1)).join('line').attr('x1',d=>bx(d[1]-.5)).attr('x2',d=>bx(d[1]-.5)).attr('y1',bm.t-8).attr('y2',BH-bm.b).attr('stroke','#5d4e3c').attr('stroke-dasharray','3 3');
+  bsvg.append('g').selectAll('text').data(firstGame).join('text').attr('x',(d,i)=>bx(d[1])+(i===2?-4:2)).attr('text-anchor',(d,i)=>i===2?'end':'start').attr('y',bm.t-12).attr('fill','#e8b84a').attr('font-size',11).attr('font-family','Cinzel').text(d=>d[0]);
+  const rows=bsvg.append('g').selectAll('g').data(players).join('g').attr('transform',d=>`translate(0,${by(d.name)})`);
+  rows.append('rect').attr('x',bm.l).attr('width',BW-bm.l-bm.r).attr('height',rowH).attr('fill',(d,i)=>i%2?'#1f1a14':'transparent');
+  rows.append('line').attr('x1',bm.l).attr('x2',BW-bm.r).attr('y1',rowH/2).attr('y2',rowH/2).attr('stroke','#3d3328');
+  const nameT=rows.append('text').attr('x',bm.l-10).attr('y',rowH/2+4).attr('text-anchor','end').attr('font-size',11.5).attr('fill','#f1e7d2').style('cursor','pointer').text(d=>d.name);
+  rows.append('rect').attr('class','grp').attr('x',bm.l-6).attr('y',rowH*.2).attr('width',3).attr('height',rowH*.6).attr('fill',d=>GC[d.group]);
+  const cells=T.flatMap(t=>[{t,player:t.winner,win:true,streak:t.w_streak},{t,player:t.loser,win:false,streak:-t.l_streak}]);
+  const sh=d3.scaleLinear().domain([1,5]).range([rowH*.3,rowH*.5]).clamp(true);
+  const marks=bsvg.append('g').selectAll('rect').data(cells).join('rect').attr('x',d=>bx(d.t.game)-1.6).attr('width',3.2).attr('rx',1)
+    .attr('y',d=>by(d.player)+(d.win?rowH/2-sh(d.streak):rowH/2)).attr('height',d=>sh(d.streak)).attr('fill',d=>d.win?'#1fae8f':'#e25d5a')
+    .on('mousemove',(ev,d)=>{const t=d.t,opp=d.player===t.a?t.b:t.a;showTip(`<b>${d.player}</b> ${d.win?'beat':'lost to'} ${opp}<br>Game ${t.game} · ${t.group} · ${t.map}${t.admin?' (admin map)':''}<br>${t.wciv&&t.wciv!=='-'?`${t.wciv} vs ${t.lciv}`:'civs not recorded'}<br>${d.win?'win':'loss'} streak: ${d.streak}`,ev)}).on('mouseleave',hideTip);
+  function markSelect(){nameT.attr('fill',d=>d.name===selected?'#e8b84a':'#f1e7d2').attr('font-weight',d=>d.name===selected?700:400);
+    rows.select('rect').attr('fill',(d,i)=>d.name===selected?'#2b241c':i%2?'#1f1a14':'transparent');
+    document.querySelectorAll('.sm').forEach(e=>e.classList.toggle('on',e.dataset.p===selected));
+    renderRadar()}
+  nameT.on('click',(ev,d)=>{selected=d.name;markSelect()});
+  document.getElementById('t-players').innerHTML='<table><tr><th>Player</th><th>Group</th><th>Country</th><th>W</th><th>L</th><th>Reached</th></tr>'+players.map(p=>`<tr><td>${p.name}</td><td>${p.group}</td><td>${p.country}</td><td>${p.wins}</td><td>${p.losses}</td><td>${p.reach}</td></tr>`).join('')+'</table>';
+
+  // ---------- RADAR ----------
+  const RW=520,RH=400,cx=RW/2,cy=RH/2+8,R=150;
+  const rsvg=d3.select('#radar');
+  const rg=rsvg.append('g');
+  function renderRadar(){
+    document.getElementById('radarName').textContent=selected;
+    const rows=D.player_map.filter(d=>d.player===selected&&d.map&&d.map!=='-').map(d=>({...d,games:d.wins+d.losses,rate:d.wins/(d.wins+d.losses)})).sort((a,b)=>b.games-a.games);
+    const n=rows.length,ang=i=>i/n*2*Math.PI-Math.PI/2;
+    rg.selectAll('*').remove();
+    [.25,.5,.75,1].forEach(r=>rg.append('circle').attr('cx',cx).attr('cy',cy).attr('r',R*r).attr('fill','none').attr('stroke',r===.5?'#e8b84a':'#3d3328').attr('stroke-dasharray',r===.5?'4 3':null));
+    rg.append('g').selectAll('line').data(rows).join('line').attr('x1',cx).attr('y1',cy).attr('x2',(d,i)=>cx+R*Math.cos(ang(i))).attr('y2',(d,i)=>cy+R*Math.sin(ang(i))).attr('stroke','#3d3328');
+    const pts=rows.map((d,i)=>[cx+R*d.rate*Math.cos(ang(i)),cy+R*d.rate*Math.sin(ang(i))]);
+    rg.append('path').attr('d',d3.line().curve(d3.curveLinearClosed)(pts)).attr('fill','#c98d22').attr('fill-opacity',.3).attr('stroke','#e8b84a').attr('stroke-width',2);
+    rg.append('g').selectAll('circle').data(rows).join('circle').attr('cx',(d,i)=>pts[i][0]).attr('cy',(d,i)=>pts[i][1]).attr('r',d=>3+Math.sqrt(d.games)*1.5).attr('fill','#e8b84a').attr('stroke','#1b1712')
+      .on('mousemove',(ev,d)=>showTip(`<b>${d.map}</b><br>${d.wins} W · ${d.losses} L · ${pct(d.rate)}`,ev)).on('mouseleave',hideTip);
+    rg.append('g').selectAll('text').data(rows).join('text').attr('x',(d,i)=>cx+(R+16)*Math.cos(ang(i))).attr('y',(d,i)=>cy+(R+16)*Math.sin(ang(i))+4)
+      .attr('text-anchor',(d,i)=>{const c=Math.cos(ang(i));return c>.2?'start':c<-.2?'end':'middle'}).attr('font-size',10.5).attr('fill','#f1e7d2').text(d=>`${d.map} ${d.wins}–${d.losses}`);
+    const p=byName[selected];
+    rg.append('text').attr('x',cx).attr('y',RH-6).attr('text-anchor','middle').attr('fill','#b7a98c').attr('font-size',11).text(`${p.wins} W · ${p.losses} L overall · Group ${p.group} · ${p.country}`);
+  }
+
+  // ---------- SMALL MULTIPLES ----------
+  const top=players.filter(p=>p.reach!=='Groups');
+  const mult=d3.select('#multi').selectAll('div').data(top).join('div').attr('class','sm').attr('data-p',d=>d.name).on('click',(ev,d)=>{selected=d.name;markSelect()});
+  mult.append('h4').html(d=>`${d.name}<span>${d.wins}–${d.losses}</span>`);
+  const MW=240,MH=90;
+  mult.append('svg').attr('viewBox',`0 0 ${MW} ${MH}`).each(function(p){
+    const g=d3.select(this);const seq=T.filter(t=>t.a===p.name||t.b===p.name);let net=0;const pts=[[0,0]];seq.forEach((t,i)=>{net+=t.winner===p.name?1:-1;pts.push([i+1,net])});
+    const x=d3.scaleLinear().domain([0,d3.max(top,q=>T.filter(t=>t.a===q.name||t.b===q.name).length)]).range([6,MW-6]);
+    const ext=d3.max(top,q=>{let n=0,m=0;T.filter(t=>t.a===q.name||t.b===q.name).forEach(t=>{n+=t.winner===q.name?1:-1;m=Math.max(m,Math.abs(n))});return m});
+    const y=d3.scaleLinear().domain([-ext,ext]).range([MH-12,6]);
+    g.append('line').attr('x1',6).attr('x2',MW-6).attr('y1',y(0)).attr('y2',y(0)).attr('stroke','#3d3328');
+    g.append('path').attr('d',d3.area().x(d=>x(d[0])).y0(y(0)).y1(d=>y(d[1])).curve(d3.curveStepAfter)(pts)).attr('fill',net>=0?'#c98d22':'#e25d5a').attr('fill-opacity',.35);
+    g.append('path').attr('d',d3.line().x(d=>x(d[0])).y(d=>y(d[1])).curve(d3.curveStepAfter)(pts)).attr('fill','none').attr('stroke',net>=0?'#e8b84a':'#e25d5a').attr('stroke-width',1.8);
+    g.append('text').attr('x',MW-6).attr('y',y(net)+(net>=0?-4:12)).attr('text-anchor','end').attr('font-size',10).attr('fill','#f1e7d2').text((net>0?'+':'')+net);
+  });
+
+  markSelect();
+});
+</script>
+</body>
+</html>
