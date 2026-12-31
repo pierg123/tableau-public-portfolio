@@ -1,0 +1,1147 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<workbook locale='en_US' original-version='18.1' source-build='2025.1.0 (20251.25.0402.1004)' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AnimationOnByDefault />
+    <IntuitiveSorting />
+    <IntuitiveSorting_SP2 />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SheetIdentifierTracking />
+    <SortTagCleanup />
+    <WindowsPersistSimpleIdentifiers />
+    <WorksheetBackgroundTransparency />
+    <ZoneBackgroundTransparency />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='Releases by genre' inline='true' name='federated.sstream0' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='stream.csv' name='textscan.sstream1'>
+            <connection class='textscan' directory='Data/steam' filename='stream.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.sstream1' name='stream.csv' table='[stream#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+            <column datatype='integer' name='year' ordinal='0' />
+            <column datatype='string' name='genre' ordinal='1' />
+            <column datatype='integer' name='releases' ordinal='2' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='column'>
+            <remote-name>year</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[year]</local-name>
+            <parent-name>[stream.csv]</parent-name>
+            <remote-alias>year</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>genre</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[genre]</local-name>
+            <parent-name>[stream.csv]</parent-name>
+            <remote-alias>genre</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>releases</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[releases]</local-name>
+            <parent-name>[stream.csv]</parent-name>
+            <remote-alias>releases</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <column datatype='integer' name='[year]' role='dimension' type='ordinal' />
+      <column datatype='string' name='[genre]' role='dimension' type='nominal' />
+      <column datatype='integer' name='[releases]' role='measure' type='quantitative' />
+
+      <layout dim-ordering='alphabetic' dim-percentage='0.5' measure-ordering='alphabetic' measure-percentage='0.4' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+    </datasource>
+    <datasource caption='Most-owned games' inline='true' name='federated.shits0' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='hits.csv' name='textscan.shits1'>
+            <connection class='textscan' directory='Data/steam' filename='hits.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.shits1' name='hits.csv' table='[hits#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+            <column datatype='string' name='name' ordinal='0' />
+            <column datatype='string' name='genre' ordinal='1' />
+            <column datatype='real' name='owners' ordinal='2' />
+            <column datatype='real' name='positive' ordinal='3' />
+            <column datatype='integer' name='year' ordinal='4' />
+            <column datatype='real' name='price' ordinal='5' />
+            <column datatype='integer' name='reviews' ordinal='6' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='column'>
+            <remote-name>name</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[name]</local-name>
+            <parent-name>[hits.csv]</parent-name>
+            <remote-alias>name</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>genre</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[genre]</local-name>
+            <parent-name>[hits.csv]</parent-name>
+            <remote-alias>genre</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>owners</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[owners]</local-name>
+            <parent-name>[hits.csv]</parent-name>
+            <remote-alias>owners</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>positive</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[positive]</local-name>
+            <parent-name>[hits.csv]</parent-name>
+            <remote-alias>positive</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>year</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[year]</local-name>
+            <parent-name>[hits.csv]</parent-name>
+            <remote-alias>year</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>price</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[price]</local-name>
+            <parent-name>[hits.csv]</parent-name>
+            <remote-alias>price</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>reviews</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[reviews]</local-name>
+            <parent-name>[hits.csv]</parent-name>
+            <remote-alias>reviews</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <column datatype='string' name='[name]' role='dimension' type='nominal' />
+      <column datatype='string' name='[genre]' role='dimension' type='nominal' />
+      <column datatype='real' name='[owners]' role='measure' type='quantitative' />
+      <column datatype='real' name='[positive]' role='measure' type='quantitative' />
+      <column datatype='integer' name='[year]' role='dimension' type='ordinal' />
+      <column datatype='real' name='[price]' role='measure' type='quantitative' />
+      <column datatype='integer' name='[reviews]' role='measure' type='quantitative' />
+
+      <layout dim-ordering='alphabetic' dim-percentage='0.5' measure-ordering='alphabetic' measure-percentage='0.4' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+    </datasource>
+    <datasource caption='Release calendar' inline='true' name='federated.sseason0' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='season.csv' name='textscan.sseason1'>
+            <connection class='textscan' directory='Data/steam' filename='season.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.sseason1' name='season.csv' table='[season#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+            <column datatype='integer' name='year' ordinal='0' />
+            <column datatype='integer' name='month' ordinal='1' />
+            <column datatype='string' name='month_name' ordinal='2' />
+            <column datatype='integer' name='releases' ordinal='3' />
+            <column datatype='real' name='share' ordinal='4' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='column'>
+            <remote-name>year</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[year]</local-name>
+            <parent-name>[season.csv]</parent-name>
+            <remote-alias>year</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>month</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[month]</local-name>
+            <parent-name>[season.csv]</parent-name>
+            <remote-alias>month</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>month_name</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[month_name]</local-name>
+            <parent-name>[season.csv]</parent-name>
+            <remote-alias>month_name</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>releases</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[releases]</local-name>
+            <parent-name>[season.csv]</parent-name>
+            <remote-alias>releases</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>share</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[share]</local-name>
+            <parent-name>[season.csv]</parent-name>
+            <remote-alias>share</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <column datatype='integer' name='[year]' role='dimension' type='ordinal' />
+      <column datatype='integer' name='[month]' role='dimension' type='ordinal' />
+      <column datatype='string' name='[month_name]' role='dimension' type='nominal' />
+      <column datatype='integer' name='[releases]' role='measure' type='quantitative' />
+      <column datatype='real' name='[share]' role='measure' type='quantitative' />
+
+      <layout dim-ordering='alphabetic' dim-percentage='0.5' measure-ordering='alphabetic' measure-percentage='0.4' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+    </datasource>
+    <datasource caption='Price vs reception' inline='true' name='federated.sheat0' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='heat.csv' name='textscan.sheat1'>
+            <connection class='textscan' directory='Data/steam' filename='heat.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.sheat1' name='heat.csv' table='[heat#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+            <column datatype='string' name='price_band' ordinal='0' />
+            <column datatype='integer' name='price_order' ordinal='1' />
+            <column datatype='string' name='rating' ordinal='2' />
+            <column datatype='integer' name='rating_order' ordinal='3' />
+            <column datatype='integer' name='games' ordinal='4' />
+            <column datatype='real' name='median_playtime_hours' ordinal='5' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='column'>
+            <remote-name>price_band</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[price_band]</local-name>
+            <parent-name>[heat.csv]</parent-name>
+            <remote-alias>price_band</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>price_order</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[price_order]</local-name>
+            <parent-name>[heat.csv]</parent-name>
+            <remote-alias>price_order</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>rating</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[rating]</local-name>
+            <parent-name>[heat.csv]</parent-name>
+            <remote-alias>rating</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>rating_order</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[rating_order]</local-name>
+            <parent-name>[heat.csv]</parent-name>
+            <remote-alias>rating_order</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>games</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[games]</local-name>
+            <parent-name>[heat.csv]</parent-name>
+            <remote-alias>games</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>median_playtime_hours</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[median_playtime_hours]</local-name>
+            <parent-name>[heat.csv]</parent-name>
+            <remote-alias>median_playtime_hours</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <column datatype='string' name='[price_band]' role='dimension' type='nominal' />
+      <column datatype='integer' name='[price_order]' role='dimension' type='ordinal' />
+      <column datatype='string' name='[rating]' role='dimension' type='nominal' />
+      <column datatype='integer' name='[rating_order]' role='dimension' type='ordinal' />
+      <column datatype='integer' name='[games]' role='measure' type='quantitative' />
+      <column datatype='real' name='[median_playtime_hours]' role='measure' type='quantitative' />
+
+      <layout dim-ordering='alphabetic' dim-percentage='0.5' measure-ordering='alphabetic' measure-percentage='0.4' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+    </datasource>
+    <datasource caption='Long tail' inline='true' name='federated.stail0' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='tail.csv' name='textscan.stail1'>
+            <connection class='textscan' directory='Data/steam' filename='tail.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.stail1' name='tail.csv' table='[tail#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+            <column datatype='integer' name='year' ordinal='0' />
+            <column datatype='string' name='review_band' ordinal='1' />
+            <column datatype='integer' name='band_order' ordinal='2' />
+            <column datatype='integer' name='games' ordinal='3' />
+            <column datatype='real' name='share' ordinal='4' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='column'>
+            <remote-name>year</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[year]</local-name>
+            <parent-name>[tail.csv]</parent-name>
+            <remote-alias>year</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>review_band</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[review_band]</local-name>
+            <parent-name>[tail.csv]</parent-name>
+            <remote-alias>review_band</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>band_order</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[band_order]</local-name>
+            <parent-name>[tail.csv]</parent-name>
+            <remote-alias>band_order</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>games</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[games]</local-name>
+            <parent-name>[tail.csv]</parent-name>
+            <remote-alias>games</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>share</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[share]</local-name>
+            <parent-name>[tail.csv]</parent-name>
+            <remote-alias>share</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <column datatype='integer' name='[year]' role='dimension' type='ordinal' />
+      <column datatype='string' name='[review_band]' role='dimension' type='nominal' />
+      <column datatype='integer' name='[band_order]' role='dimension' type='ordinal' />
+      <column datatype='integer' name='[games]' role='measure' type='quantitative' />
+      <column datatype='real' name='[share]' role='measure' type='quantitative' />
+
+      <layout dim-ordering='alphabetic' dim-percentage='0.5' measure-ordering='alphabetic' measure-percentage='0.4' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='Releases by genre'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#f0f0f0' fontsize='14'>Steam releases per year by first-listed genre, 2006-2025</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Releases by genre' name='federated.sstream0' />
+          </datasources>
+          <datasource-dependencies datasource='federated.sstream0'>
+            <column datatype='string' name='[genre]' role='dimension' type='nominal' />
+            <column datatype='integer' name='[year]' role='dimension' type='ordinal' />
+            <column datatype='integer' name='[releases]' role='measure' type='quantitative' />
+            <column-instance column='[genre]' derivation='None' name='[none:genre:nk]' pivot='key' type='nominal' />
+            <column-instance column='[year]' derivation='None' name='[none:year:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[releases]' derivation='Sum' name='[sum:releases:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+
+
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='worksheet'>
+            <format attr='color' value='#f0f0f0' />
+          </style-rule>
+          <style-rule element='pane'>
+            <format attr='background-color' value='#00000000' />
+            <format attr='border-style' value='none' />
+          </style-rule>
+          <style-rule element='header'>
+            <format attr='background-color' value='#00000000' />
+            <format attr='color' value='#d8d8d8' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#00000000' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+          <style-rule element='zeroline'>
+            <format attr='stroke-color' value='#555555' />
+          </style-rule>
+          <style-rule element='axis'>
+            <format attr='color' value='#c8c8c8' />
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='color' value='#f0f0f0' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Area' />
+            <encodings>
+              <color column='[federated.sstream0].[none:genre:nk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <encoding attr='color' field='[federated.sstream0].[none:genre:nk]' type='palette'>
+                  <map to='#a66ef5'>
+                    <bucket>&quot;Action&quot;</bucket>
+                  </map>
+                  <map to='#1fb886'>
+                    <bucket>&quot;Indie&quot;</bucket>
+                  </map>
+                  <map to='#e8782a'>
+                    <bucket>&quot;Casual&quot;</bucket>
+                  </map>
+                  <map to='#3d8ee6'>
+                    <bucket>&quot;Adventure&quot;</bucket>
+                  </map>
+                  <map to='#e05a9c'>
+                    <bucket>&quot;Simulation&quot;</bucket>
+                  </map>
+                  <map to='#5a5470'>
+                    <bucket>&quot;Other&quot;</bucket>
+                  </map>
+                </encoding>
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.sstream0].[sum:releases:qk]</rows>
+        <cols>[federated.sstream0].[none:year:qk]</cols>
+      </table>
+      <simple-id uuid='{0F03C14B-55E0-4E30-9FF3-5CA397D2585D}' />
+    </worksheet>
+    <worksheet name='Constellation of hits'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#f0f0f0' fontsize='14'>The 120 most-owned games, area = estimated owners</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Most-owned games' name='federated.shits0' />
+          </datasources>
+          <datasource-dependencies datasource='federated.shits0'>
+            <column datatype='string' name='[genre]' role='dimension' type='nominal' />
+            <column datatype='string' name='[name]' role='dimension' type='nominal' />
+            <column datatype='integer' name='[year]' role='dimension' type='ordinal' />
+            <column datatype='real' name='[owners]' role='measure' type='quantitative' />
+            <column datatype='real' name='[positive]' role='measure' type='quantitative' />
+            <column datatype='real' name='[price]' role='measure' type='quantitative' />
+            <column datatype='integer' name='[reviews]' role='measure' type='quantitative' />
+            <column-instance column='[genre]' derivation='None' name='[none:genre:nk]' pivot='key' type='nominal' />
+            <column-instance column='[name]' derivation='None' name='[none:name:nk]' pivot='key' type='nominal' />
+            <column-instance column='[year]' derivation='None' name='[none:year:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[owners]' derivation='Sum' name='[sum:owners:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[positive]' derivation='Sum' name='[sum:positive:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[price]' derivation='Sum' name='[sum:price:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[reviews]' derivation='Sum' name='[sum:reviews:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+
+
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='worksheet'>
+            <format attr='color' value='#f0f0f0' />
+          </style-rule>
+          <style-rule element='pane'>
+            <format attr='background-color' value='#00000000' />
+            <format attr='border-style' value='none' />
+          </style-rule>
+          <style-rule element='header'>
+            <format attr='background-color' value='#00000000' />
+            <format attr='color' value='#d8d8d8' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#00000000' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+          <style-rule element='zeroline'>
+            <format attr='stroke-color' value='#555555' />
+          </style-rule>
+          <style-rule element='axis'>
+            <format attr='color' value='#c8c8c8' />
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='color' value='#f0f0f0' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Circle' />
+            <encodings>
+              <color column='[federated.shits0].[none:genre:nk]' />
+              <size column='[federated.shits0].[sum:owners:qk]' />
+              <text column='[federated.shits0].[none:name:nk]' />
+              <lod column='[federated.shits0].[none:name:nk]' />
+              <tooltip column='[federated.shits0].[sum:positive:qk]' />
+              <tooltip column='[federated.shits0].[sum:reviews:qk]' />
+              <tooltip column='[federated.shits0].[sum:price:qk]' />
+              <tooltip column='[federated.shits0].[none:year:ok]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <encoding attr='color' field='[federated.shits0].[none:genre:nk]' type='palette'>
+                  <map to='#a66ef5'>
+                    <bucket>&quot;Action&quot;</bucket>
+                  </map>
+                  <map to='#1fb886'>
+                    <bucket>&quot;Indie&quot;</bucket>
+                  </map>
+                  <map to='#e8782a'>
+                    <bucket>&quot;Casual&quot;</bucket>
+                  </map>
+                  <map to='#3d8ee6'>
+                    <bucket>&quot;Adventure&quot;</bucket>
+                  </map>
+                  <map to='#e05a9c'>
+                    <bucket>&quot;Simulation&quot;</bucket>
+                  </map>
+                  <map to='#5a5470'>
+                    <bucket>&quot;Other&quot;</bucket>
+                  </map>
+                </encoding>
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows></rows>
+        <cols></cols>
+      </table>
+      <simple-id uuid='{F71F840C-7DE5-43D9-AFAD-92639FA842A8}' />
+    </worksheet>
+    <worksheet name='Release calendar'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#f0f0f0' fontsize='14'>Share of each year&#x27;s releases by month</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Release calendar' name='federated.sseason0' />
+          </datasources>
+          <datasource-dependencies datasource='federated.sseason0'>
+            <column datatype='integer' name='[year]' role='dimension' type='ordinal' />
+            <column datatype='integer' name='[month]' role='dimension' type='ordinal' />
+            <column datatype='string' name='[month_name]' role='dimension' type='nominal' />
+            <column datatype='integer' name='[releases]' role='measure' type='quantitative' />
+            <column datatype='real' name='[share]' role='measure' type='quantitative' />
+            <column-instance column='[year]' derivation='Min' name='[min:year:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[month]' derivation='None' name='[none:month:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[month_name]' derivation='None' name='[none:month_name:nk]' pivot='key' type='nominal' />
+            <column-instance column='[year]' derivation='None' name='[none:year:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[releases]' derivation='Sum' name='[sum:releases:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[share]' derivation='Sum' name='[sum:share:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+
+          <sort class='computed' column='[federated.sseason0].[none:year:ok]' direction='DESC' using='[federated.sseason0].[min:year:qk]' />
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='worksheet'>
+            <format attr='color' value='#f0f0f0' />
+          </style-rule>
+          <style-rule element='pane'>
+            <format attr='background-color' value='#00000000' />
+            <format attr='border-style' value='none' />
+          </style-rule>
+          <style-rule element='header'>
+            <format attr='background-color' value='#00000000' />
+            <format attr='color' value='#d8d8d8' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#00000000' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+          <style-rule element='zeroline'>
+            <format attr='stroke-color' value='#555555' />
+          </style-rule>
+          <style-rule element='axis'>
+            <format attr='color' value='#c8c8c8' />
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='color' value='#f0f0f0' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Square' />
+            <encodings>
+              <color column='[federated.sseason0].[sum:share:qk]' />
+              <text column='[federated.sseason0].[sum:releases:qk]' />
+              <tooltip column='[federated.sseason0].[none:month_name:nk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <encoding attr='color' field='[federated.sseason0].[sum:share:qk]' type='interpolated'>
+                  <map to='#241c3a'>
+                    <bucket>0</bucket>
+                  </map>
+                  <map to='#a66ef5'>
+                    <bucket>1</bucket>
+                  </map>
+                  <map to='#f1e6ff'>
+                    <bucket>2</bucket>
+                  </map>
+                </encoding>
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.sseason0].[none:year:ok]</rows>
+        <cols>[federated.sseason0].[none:month:ok]</cols>
+      </table>
+      <simple-id uuid='{851989E8-C442-467F-B45A-1A87A0D88E1B}' />
+    </worksheet>
+    <worksheet name='Price vs reception'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#f0f0f0' fontsize='14'>Games with 50+ reviews: price band vs share of positive reviews</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Price vs reception' name='federated.sheat0' />
+          </datasources>
+          <datasource-dependencies datasource='federated.sheat0'>
+            <column datatype='integer' name='[price_order]' role='dimension' type='ordinal' />
+            <column datatype='integer' name='[rating_order]' role='dimension' type='ordinal' />
+            <column datatype='string' name='[price_band]' role='dimension' type='nominal' />
+            <column datatype='string' name='[rating]' role='dimension' type='nominal' />
+            <column datatype='integer' name='[games]' role='measure' type='quantitative' />
+            <column datatype='real' name='[median_playtime_hours]' role='measure' type='quantitative' />
+            <column-instance column='[price_order]' derivation='Min' name='[min:price_order:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[rating_order]' derivation='Min' name='[min:rating_order:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[price_band]' derivation='None' name='[none:price_band:nk]' pivot='key' type='nominal' />
+            <column-instance column='[rating]' derivation='None' name='[none:rating:nk]' pivot='key' type='nominal' />
+            <column-instance column='[games]' derivation='Sum' name='[sum:games:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[median_playtime_hours]' derivation='Sum' name='[sum:median_playtime_hours:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+
+          <sort class='computed' column='[federated.sheat0].[none:rating:nk]' direction='ASC' using='[federated.sheat0].[min:rating_order:qk]' />
+          <sort class='computed' column='[federated.sheat0].[none:price_band:nk]' direction='ASC' using='[federated.sheat0].[min:price_order:qk]' />
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='worksheet'>
+            <format attr='color' value='#f0f0f0' />
+          </style-rule>
+          <style-rule element='pane'>
+            <format attr='background-color' value='#00000000' />
+            <format attr='border-style' value='none' />
+          </style-rule>
+          <style-rule element='header'>
+            <format attr='background-color' value='#00000000' />
+            <format attr='color' value='#d8d8d8' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#00000000' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+          <style-rule element='zeroline'>
+            <format attr='stroke-color' value='#555555' />
+          </style-rule>
+          <style-rule element='axis'>
+            <format attr='color' value='#c8c8c8' />
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='color' value='#f0f0f0' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Square' />
+            <encodings>
+              <color column='[federated.sheat0].[sum:games:qk]' />
+              <text column='[federated.sheat0].[sum:games:qk]' />
+              <tooltip column='[federated.sheat0].[sum:median_playtime_hours:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <encoding attr='color' field='[federated.sheat0].[sum:games:qk]' type='interpolated'>
+                  <map to='#241c3a'>
+                    <bucket>0</bucket>
+                  </map>
+                  <map to='#a66ef5'>
+                    <bucket>1</bucket>
+                  </map>
+                  <map to='#f1e6ff'>
+                    <bucket>2</bucket>
+                  </map>
+                </encoding>
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.sheat0].[none:rating:nk]</rows>
+        <cols>[federated.sheat0].[none:price_band:nk]</cols>
+      </table>
+      <simple-id uuid='{BC1F4A39-4CBD-41B3-ADB4-4579A88D45EF}' />
+    </worksheet>
+    <worksheet name='Long tail'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#f0f0f0' fontsize='14'>Share of each year&#x27;s releases by lifetime review count</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Long tail' name='federated.stail0' />
+          </datasources>
+          <datasource-dependencies datasource='federated.stail0'>
+            <column datatype='integer' name='[band_order]' role='dimension' type='ordinal' />
+            <column datatype='string' name='[review_band]' role='dimension' type='nominal' />
+            <column datatype='integer' name='[year]' role='dimension' type='ordinal' />
+            <column datatype='integer' name='[games]' role='measure' type='quantitative' />
+            <column datatype='real' name='[share]' role='measure' type='quantitative' />
+            <column-instance column='[band_order]' derivation='Min' name='[min:band_order:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[review_band]' derivation='None' name='[none:review_band:nk]' pivot='key' type='nominal' />
+            <column-instance column='[year]' derivation='None' name='[none:year:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[games]' derivation='Sum' name='[sum:games:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[share]' derivation='Sum' name='[sum:share:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+
+          <sort class='computed' column='[federated.stail0].[none:review_band:nk]' direction='ASC' using='[federated.stail0].[min:band_order:qk]' />
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' field='[federated.stail0].[sum:share:qk]' field-type='quantitative' max='1' min='0' range-type='fixed' scope='rows' type='space' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='color' value='#f0f0f0' />
+          </style-rule>
+          <style-rule element='pane'>
+            <format attr='background-color' value='#00000000' />
+            <format attr='border-style' value='none' />
+          </style-rule>
+          <style-rule element='header'>
+            <format attr='background-color' value='#00000000' />
+            <format attr='color' value='#d8d8d8' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#00000000' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+          <style-rule element='zeroline'>
+            <format attr='stroke-color' value='#555555' />
+          </style-rule>
+          <style-rule element='axis'>
+            <format attr='color' value='#c8c8c8' />
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='color' value='#f0f0f0' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Area' />
+            <encodings>
+              <color column='[federated.stail0].[none:review_band:nk]' />
+              <tooltip column='[federated.stail0].[sum:games:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <encoding attr='color' field='[federated.stail0].[none:review_band:nk]' type='palette'>
+                  <map to='#2a2340'>
+                    <bucket>&quot;0&quot;</bucket>
+                  </map>
+                  <map to='#453a68'>
+                    <bucket>&quot;1–9&quot;</bucket>
+                  </map>
+                  <map to='#67529a'>
+                    <bucket>&quot;10–99&quot;</bucket>
+                  </map>
+                  <map to='#8b6fc9'>
+                    <bucket>&quot;100–999&quot;</bucket>
+                  </map>
+                  <map to='#b093ee'>
+                    <bucket>&quot;1k–10k&quot;</bucket>
+                  </map>
+                  <map to='#d9c6ff'>
+                    <bucket>&quot;10k+&quot;</bucket>
+                  </map>
+                </encoding>
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.stail0].[sum:share:qk]</rows>
+        <cols>[federated.stail0].[none:year:qk]</cols>
+      </table>
+      <simple-id uuid='{E34DF3B4-4514-4F3D-9AAB-5545F076758C}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='The Steam Flood'>
+      <style>
+        <style-rule element='table'>
+          <format attr='background-color' value='#0e0b14' />
+        </style-rule>
+      </style>
+      <size maxheight='1000' maxwidth='1600' minheight='1000' minwidth='1600' sizing-mode='fixed' />
+      <zones>
+        <zone h='100000' id='17' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone forceUpdate='true' h='9000' id='11' type-v2='text' w='98000' x='1000' y='1000'>
+            <formatted-text>
+              <run bold='true' fontcolor='#c9a8ff' fontname='Tableau Bold' fontsize='24'>The Steam Flood
+</run><run bold='false' fontcolor='#b8b8b8' fontname='Tableau Book' fontsize='11'>Steam Games Dataset (Fronkon Games, CC BY 4.0). 148,520 games listed 2006-2026; playtests, demos and soundtracks removed.</run>
+            </formatted-text>
+              <zone-style>
+                <format attr='border-style' value='none' />
+                <format attr='margin' value='4' />
+              </zone-style>
+          </zone>
+          <zone h='30000' id='12' name='Releases by genre' w='98000' x='1000' y='11000'>
+              <zone-style>
+                <format attr='border-style' value='none' />
+                <format attr='margin' value='4' />
+              </zone-style>
+          </zone>
+          <zone h='57000' id='13' name='Constellation of hits' w='49000' x='1000' y='42000'>
+              <zone-style>
+                <format attr='border-style' value='none' />
+                <format attr='margin' value='4' />
+              </zone-style>
+          </zone>
+          <zone h='28000' id='14' name='Release calendar' w='48000' x='51000' y='42000'>
+              <zone-style>
+                <format attr='border-style' value='none' />
+                <format attr='margin' value='4' />
+              </zone-style>
+          </zone>
+          <zone h='28000' id='15' name='Price vs reception' w='24000' x='51000' y='71000'>
+              <zone-style>
+                <format attr='border-style' value='none' />
+                <format attr='margin' value='4' />
+              </zone-style>
+          </zone>
+          <zone h='28000' id='16' name='Long tail' w='23000' x='76000' y='71000'>
+              <zone-style>
+                <format attr='border-style' value='none' />
+                <format attr='margin' value='4' />
+              </zone-style>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+      </zones>
+      <simple-id uuid='{810DC78F-093F-4BAA-A441-393796864734}' />
+    </dashboard>
+  </dashboards>
+  <windows source-height='30'>
+    <window class='dashboard' maximized='true' name='The Steam Flood'>
+      <viewpoints>
+        <viewpoint name='Releases by genre' />
+        <viewpoint name='Constellation of hits' />
+        <viewpoint name='Release calendar' />
+        <viewpoint name='Price vs reception' />
+        <viewpoint name='Long tail' />
+      </viewpoints>
+      <active id='-1' />
+      <simple-id uuid='{25524FB7-DE07-48FC-90D8-08AB488755C2}' />
+    </window>
+    <window class='worksheet' name='Releases by genre'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{5AD14421-3BF1-4036-95EA-BBE06F35EFC7}' />
+    </window>
+    <window class='worksheet' name='Constellation of hits'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{661EEB9A-6157-4D81-8E5B-11F1CC0CAD69}' />
+    </window>
+    <window class='worksheet' name='Release calendar'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{BA73CF6D-BCF2-4C2D-9494-EFD3253FD459}' />
+    </window>
+    <window class='worksheet' name='Price vs reception'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{B72707E2-C2CF-4FE3-9F4C-3E2D24D84D1D}' />
+    </window>
+    <window class='worksheet' name='Long tail'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{01370E20-4D19-4837-959C-54A41685C891}' />
+    </window>
+  </windows>
+</workbook>

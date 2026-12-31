@@ -1,0 +1,52 @@
+st,state,col,row,life_med,life_min,life_max,gap,best,worst,label,highlight
+AK,Alaska,0,0,77.4,65.0,88.6,23.6,Denali Borough,Kusilvak Census Area,AK  77.4,Other states
+AL,Alabama,7,-6,72.2,67.6,79.4,11.8,Shelby County,Lowndes County,AL  72.2,Other states
+AR,Arkansas,5,-5,72.4,67.4,78.2,10.8,Benton County,Phillips County,AR  72.4,Other states
+AZ,Arizona,2,-5,75.9,63.8,79.9,16.0,Santa Cruz County,Apache County,AZ  75.9,Other states
+CA,California,1,-4,78.2,73.1,93.6,20.4,Mono County,Siskiyou County,CA  78.2,Other states
+CO,Colorado,3,-4,77.9,69.8,94.2,24.5,Pitkin County,Baca County,CO  77.9,Other states
+CT,Connecticut,11,-3,78.7,77.2,81.2,3.9,Fairfield County,Windham County,CT  78.7,Other states
+DC,District of Columbia,9,-5,76.5,76.5,76.5,0.0,District of Columbia,District of Columbia,DC  76.5,Other states
+DE,Delaware,10,-4,77.1,75.1,77.1,2.0,Sussex County,Kent County,DE  77.1,Other states
+FL,Florida,9,-7,75.3,67.9,84.0,16.1,Collier County,Union County,FL  75.3,Other states
+GA,Georgia,8,-6,72.9,67.3,81.0,13.8,Forsyth County,Miller County,GA  72.9,Other states
+HI,Hawaii,0,-7,81.7,79.5,82.4,2.8,Kauai County,Hawaii County,HI  81.7,Other states
+IA,Iowa,5,-3,77.6,74.5,82.6,8.1,Sioux County,Webster County,IA  77.6,Other states
+ID,Idaho,2,-2,77.4,73.4,85.3,11.9,Blaine County,Lewis County,ID  77.4,Other states
+IL,Illinois,6,-3,75.9,69.7,81.3,11.6,DuPage County,Alexander County,IL  75.9,Other states
+IN,Indiana,7,-3,75.0,69.1,80.7,11.6,Hamilton County,Scott County,IN  75.0,Other states
+KS,Kansas,4,-5,75.5,61.0,80.6,19.6,Johnson County,Kingman County,KS  75.5,Other states
+KY,Kentucky,6,-4,72.5,64.5,79.7,15.2,Oldham County,Owsley County,KY  72.5,Other states
+LA,Louisiana,5,-6,72.2,68.2,78.5,10.3,Cameron Parish,Morehouse Parish,LA  72.2,Other states
+MA,Massachusetts,10,-2,79.6,76.3,83.1,6.8,Dukes County,Hampden County,MA  79.6,Other states
+MD,Maryland,9,-4,76.9,70.6,83.2,12.6,Montgomery County,Baltimore city,MD  76.9,Other states
+ME,Maine,10,0,76.2,72.3,80.1,7.8,Sagadahoc County,Washington County,ME  76.2,Other states
+MI,Michigan,7,-2,76.3,72.8,80.9,8.1,Leelanau County,Oscoda County,MI  76.3,Other states
+MN,Minnesota,5,-2,79.0,68.5,83.0,14.5,Cook County,Mahnomen County,MN  79.0,Other states
+MO,Missouri,5,-4,74.7,65.6,80.2,14.6,Nodaway County,Pemiscot County,MO  74.7,Other states
+MS,Mississippi,6,-6,70.9,65.3,77.2,11.9,Lamar County,Coahoma County,MS  70.9,Other states
+MT,Montana,3,-2,76.5,60.4,84.7,24.2,Liberty County,Roosevelt County,MT  76.5,Other states
+NC,North Carolina,7,-5,74.2,67.3,81.6,14.2,Orange County,Swain County,NC  74.2,Other states
+ND,North Dakota,4,-2,78.0,59.6,92.2,32.6,Oliver County,Sioux County,ND  78.0,Other states
+NE,Nebraska,4,-4,77.5,63.2,82.5,19.3,Wayne County,Thurston County,NE  77.5,Other states
+NH,New Hampshire,10,-1,78.6,73.9,80.5,6.6,Rockingham County,Coos County,NH  78.6,Other states
+NJ,New Jersey,10,-3,78.4,73.7,82.8,9.0,Hunterdon County,Cumberland County,NJ  78.4,New Jersey
+NM,New Mexico,3,-5,74.0,63.9,83.0,19.0,Los Alamos County,McKinley County,NM  74.0,Other states
+NV,Nevada,2,-3,75.3,68.4,83.8,15.4,Storey County,Mineral County,NV  75.3,Other states
+NY,New York,9,-2,77.7,74.5,83.0,8.6,New York County,Cattaraugus County,NY  77.7,Other states
+OH,Ohio,8,-3,75.0,67.6,81.1,13.6,Delaware County,Vinton County,OH  75.0,Other states
+OK,Oklahoma,4,-6,72.5,68.2,78.2,10.0,Harper County,McCurtain County,OK  72.5,Other states
+OR,Oregon,1,-3,76.5,73.3,82.4,9.1,Benton County,Klamath County,OR  76.5,Other states
+PA,Pennsylvania,9,-3,76.2,70.9,81.3,10.4,Centre County,Forest County,PA  76.2,Other states
+RI,Rhode Island,11,-2,80.3,78.2,82.1,3.9,Newport County,Kent County,RI  80.3,Other states
+SC,South Carolina,8,-5,72.7,67.2,80.6,13.4,Beaufort County,Dillon County,SC  72.7,Other states
+SD,South Dakota,4,-3,78.1,54.0,83.8,29.8,Lincoln County,Buffalo County,SD  78.1,Other states
+TN,Tennessee,6,-5,71.9,68.0,81.5,13.4,Williamson County,Cocke County,TN  71.9,Other states
+TX,Texas,4,-7,73.9,68.2,84.2,16.0,Concho County,Red River County,TX  73.9,Other states
+UT,Utah,2,-4,77.6,72.8,84.0,11.3,Summit County,Carbon County,UT  77.6,Other states
+VA,Virginia,8,-4,75.2,64.3,88.9,24.6,Manassas Park city,Petersburg city,VA  75.2,Other states
+VT,Vermont,9,-1,78.2,76.2,80.8,4.6,Chittenden County,Orleans County,VT  78.2,Other states
+WA,Washington,1,-2,77.8,72.9,87.4,14.5,San Juan County,Pend Oreille County,WA  77.8,Other states
+WI,Wisconsin,6,-2,78.0,63.0,81.8,18.8,Pepin County,Menominee County,WI  78.0,Other states
+WV,West Virginia,7,-4,73.1,65.1,77.6,12.5,Monongalia County,McDowell County,WV  73.1,Other states
+WY,Wyoming,3,-3,76.5,70.5,87.6,17.1,Teton County,Fremont County,WY  76.5,Other states
