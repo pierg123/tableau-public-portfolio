@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Who New Jersey Pays: State Purchasing by Agency and Vendor</title>
+<meta name="claude:search" content="New Jersey state purchasing dashboard built on the YourMoney Agency Purchasing open data from data.nj.gov, fiscal years 2004 to 2025. A stacked area of purchasing by agency with a share toggle, a treemap of commodity sectors, a bump chart of the top fifteen vendors over ten fiscal years, a lollipop chart of vendor concentration by agency, a sector by agency heat grid, and a vendor search table. Slate blue and copper styling. Policy set piece for a Tableau Public portfolio with build notes.">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600&family=Zilla+Slab:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#1d2632;--panel:#273241;--panel2:#2e3b4c;--line:#3e4d61;--ink:#f1f4f8;--ink2:#b4c0cf;--acc:#cf8058;--acc2:#f0b08c;--deep:#141b24}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--ink);font-family:"Public Sans",system-ui,sans-serif;font-size:15px;line-height:1.4}
+body{overflow-wrap:break-word}
+h1,h2{font-family:"Zilla Slab",Georgia,serif;font-weight:700;margin:0;letter-spacing:-.005em}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.wrap{max-width:1400px;margin:0 auto;padding:22px 20px 60px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,540px);gap:24px;align-items:end;padding:14px 0 18px;border-bottom:1px solid var(--line);position:relative}
+.hero::after{content:"";position:absolute;left:0;bottom:-2px;width:220px;height:3px;background:linear-gradient(90deg,var(--acc),transparent)}
+.kicker{color:var(--acc2);font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:600}
+h1{font-size:46px;line-height:1.02;margin-top:6px}.sub{color:var(--ink2);margin:10px 0 0;max-width:760px}
+.src{color:var(--ink2);font-size:12px;margin-top:8px;max-width:760px}a{color:var(--acc2)}
+.kpis{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.kpi{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px 14px;min-width:0}
+.kpi b{display:block;font-family:"Zilla Slab",serif;font-size:27px;line-height:1.1;color:var(--acc2)}.kpi b.name{font-size:20px;line-height:1.2}
+.kpi span{display:block;color:var(--ink2);font-size:12px;margin-top:3px}
+.flag{background:var(--panel2);border:1px solid var(--line);border-left:4px solid var(--acc);border-radius:10px;padding:10px 14px;margin-top:18px;font-size:14px;color:var(--ink)}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px;min-width:0;margin-top:18px}
+.card h2{font-size:21px}.hint{color:var(--ink2);font-size:13px;margin:4px 0 8px}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
+svg{display:block;width:100%;height:auto}svg text{font-family:"Public Sans",system-ui,sans-serif}
+.legend{display:flex;gap:6px 14px;flex-wrap:wrap;font-size:12px;color:var(--ink2);margin:6px 0 4px;align-items:center}.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+.legend i.ramp{display:inline-block;width:120px;height:10px;border-radius:3px;background:linear-gradient(90deg,#7d5544,#a96f53,#d98d65,#f8d5b8);vertical-align:-1px;margin:0 6px}
+.tip{position:fixed;pointer-events:none;background:var(--deep);border:1px solid var(--acc);border-radius:8px;padding:8px 11px;font-size:13px;color:var(--ink);box-shadow:0 8px 30px rgba(0,0,0,.5);opacity:0;transition:opacity .12s;max-width:300px;z-index:9}.tip b{color:var(--acc2)}
+.ctl{display:flex;gap:0;margin:4px 0 8px}.ctl button{background:none;color:var(--ink2);border:1px solid var(--line);padding:6px 14px;font:inherit;font-size:13px;cursor:pointer}
+.ctl button:first-child{border-radius:8px 0 0 8px}.ctl button:last-child{border-radius:0 8px 8px 0;border-left:0}.ctl button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:var(--deep);font-weight:600}
+button:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid var(--acc2);outline-offset:2px}
+.tablebtn{margin-top:10px;font:inherit;font-size:12px;color:var(--ink2);background:none;border:1px solid var(--line);border-radius:6px;padding:5px 10px;cursor:pointer}
+table{width:100%;border-collapse:collapse;font-size:13px;margin-top:8px}th,td{padding:5px 8px 5px 0;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}th{color:var(--ink2);font-weight:600}.num{text-align:right;padding-right:0;font-variant-numeric:tabular-nums;white-space:nowrap}
+#q{width:100%;max-width:520px;background:var(--deep);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:10px 12px;font:inherit}#q::placeholder{color:#8f9db0}
+.swipe{display:none;color:var(--ink2);font-size:12px;margin:2px 0 6px}.count{color:var(--ink2);font-size:13px;margin-top:8px}.hidden{display:none}
+.notes{margin-top:22px;background:var(--panel2);border:1px dashed var(--acc);border-radius:14px;padding:6px 18px 14px}
+.notes summary{cursor:pointer;font-family:"Zilla Slab",serif;color:var(--acc2);font-size:18px;padding:10px 0}.notes ol{padding-left:20px}.notes li{margin:7px 0}
+.notes code{background:var(--deep);border:1px solid var(--line);border-radius:4px;padding:1px 5px;font-size:12.5px;color:#f8d5b8}
+@media(max-width:1000px){.hero,.grid2{grid-template-columns:minmax(0,1fr)}.grid2{gap:0}}
+@media(max-width:640px){.wrap{padding:14px 12px 40px}h1{font-size:36px}.kicker{letter-spacing:.1em}.card{padding:14px 12px}.scroll{overflow-x:auto}.swipe{display:block}.scroll svg{min-width:680px}.scroll svg.wide{min-width:900px}
+ #results thead{display:none}#results tr{display:grid;grid-template-columns:minmax(0,1fr) auto;border-bottom:1px solid var(--line);padding:6px 0}#results td{border:0;padding:1px 8px 1px 0}#results td:nth-child(2),#results td:nth-child(3){grid-column:1;color:var(--ink2);font-size:12px}#results .num{grid-column:2;grid-row:1}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="hero">
+  <div>
+    <div class="kicker">NJ YourMoney transparency data · Policy set · 3 of 3 · State spending</div>
+    <h1>Who New Jersey Pays</h1>
+    <p class="sub" id="sub"></p>
+    <div class="src" id="src"></div>
+  </div>
+  <div class="kpis" id="kpis"></div>
+</header>
+<div class="flag" id="flag"></div>
+
+<section class="card">
+  <h2>Purchasing by Agency, Year by Year</h2>
+  <div class="hint" id="h-area"></div>
+  <div class="ctl" role="group" aria-label="Scale"><button id="b-abs" aria-pressed="true">Dollars</button><button id="b-pct" aria-pressed="false">100% share</button></div>
+  <div class="legend" id="leg-area"></div>
+  <div class="swipe">Swipe the chart sideways to see all of it.</div>
+  <div class="scroll"><svg id="area" viewBox="0 0 1340 400" role="img" aria-label="Stacked area of purchasing by agency and fiscal year"></svg></div>
+  <button class="tablebtn" data-toggle="t-area">Table view</button><div id="t-area" class="hidden scroll"></div>
+</section>
+
+<section class="grid2">
+  <div class="card">
+    <h2>What the Money Buys</h2>
+    <div class="hint" id="h-tree"></div>
+    <svg id="tree" viewBox="0 0 660 560" role="img" aria-label="Treemap of commodity sectors"></svg>
+    <button class="tablebtn" data-toggle="t-tree">Table view</button><div id="t-tree" class="hidden" style="max-height:420px;overflow-y:auto"></div>
+  </div>
+  <div class="card">
+    <h2>How Much Goes to Ten Vendors</h2>
+    <div class="hint" id="h-conc"></div>
+    <svg id="conc" viewBox="0 0 660 560" role="img" aria-label="Share of each agency's purchasing that goes to its ten largest vendors"></svg>
+    <button class="tablebtn" data-toggle="t-conc">Table view</button><div id="t-conc" class="hidden"></div>
+  </div>
+</section>
+
+<section class="card">
+  <h2>Fifteen Vendors at the Top</h2>
+  <div class="hint" id="h-bump"></div>
+  <div class="swipe">Swipe the chart sideways to see all of it.</div>
+  <div class="scroll"><svg id="bump" class="wide" viewBox="0 0 1340 540" role="img" aria-label="Bump chart of the fifteen largest vendors by rank"></svg></div>
+  <button class="tablebtn" data-toggle="t-bump">Table view</button><div id="t-bump" class="hidden scroll"></div>
+</section>
+
+<section class="card">
+  <h2>Which Agency Buys What</h2>
+  <div class="hint" id="h-heat"></div>
+  <div class="legend"><span>$1K<i class="ramp"></i>$1B, log scale</span><span><i style="background:#2e3b4c"></i>no purchasing recorded</span></div>
+  <div class="swipe">Swipe the chart sideways to see all of it.</div>
+  <div class="scroll"><svg id="heat" class="wide" viewBox="0 0 1340 760" role="img" aria-label="Heat grid of commodity sectors by agency"></svg></div>
+</section>
+
+<section class="card">
+  <h2>Look Up a Vendor</h2>
+  <div class="hint" id="h-find"></div>
+  <input id="q" type="search" placeholder="Vendor, agency or sector, for example: verizon" aria-label="Search vendors" autocomplete="off">
+  <div class="count" id="count" aria-live="polite"></div>
+  <table id="results"><thead><tr><th>Vendor</th><th>Agency</th><th>Sector</th><th class="num">Amount</th></tr></thead><tbody></tbody></table>
+</section>
+
+<details class="notes">
+  <summary>How to build these in Tableau</summary>
+  <ol>
+    <li><b>Stacked area.</b> <code>agency_year.csv</code>. Fiscal Year on Columns (continuous), <code>SUM([amount])</code> on Rows, Area mark, a group of the eight largest agencies plus Other on Color. For the toggle, make a parameter <code>Scale</code> and the field <code>IF [Scale] = "Dollars" THEN SUM([amount]) ELSE SUM([amount]) / TOTAL(SUM([amount])) END</code>, computed along agency. Filter out the newest year while it is partial.</li>
+    <li><b>Treemap.</b> <code>sector_year.csv</code> filtered to the latest complete year. Square mark, <code>SUM([amount])</code> on Size and Color, Sector on Label. Nothing on Rows or Columns.</li>
+    <li><b>Lollipop.</b> <code>vendor_concentration.csv</code>. Agency on Rows, <code>SUM([top10_share])</code> on Columns twice, dual axis, synchronized: a thin Bar and a Circle with <code>SUM([total])</code> on Size. From row-level data the share is <code>SUM(IF [Vendor Rank] &lt;= 10 THEN [amount] END) / SUM([amount])</code>, with the rank from a FIXED calculation or from data prep.</li>
+    <li><b>Bump chart.</b> <code>top_vendors_year.csv</code>. Fiscal Year on Columns (discrete), <code>RANK_UNIQUE(SUM([amount]))</code> on Rows computed along Vendor, filtered to 15 or less, axis reversed. Dual axis with a Line and a Circle. A Highlight action on Vendor traces one.</li>
+    <li><b>Heat grid.</b> <code>agency_sector_latest.csv</code>, filtered to the largest sectors. Agency on Columns, Sector on Rows, Square mark, Color = <code>LOG(SUM([amount]))</code>. On a plain scale one cell would take all the color.</li>
+    <li><b>Vendor lookup.</b> <code>vendors_latest.csv</code> as a text table, Vendor filter shown as Wildcard Match.</li>
+    <li><b>Check the years first.</b> The State also publishes a <a href="https://data.nj.gov/d/qvvf-qhtv">multi-year version</a> with one column per year. It matches this file through FY2016 and then falls behind, down to 18% of FY2025, so this page does not use it. <code>year_status.csv</code> has the comparison.</li>
+  </ol>
+</details>
+</div>
+<div class="tip" id="tip"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script>
+const $=id=>document.getElementById(id),tip=$('tip');
+function showTip(h,ev){tip.innerHTML=h;tip.style.opacity=1;tip.style.left=Math.max(6,Math.min(ev.clientX+14,innerWidth-tip.offsetWidth-8))+'px';tip.style.top=Math.max(6,Math.min(ev.clientY+14,innerHeight-tip.offsetHeight-8))+'px'}
+function hideTip(){tip.style.opacity=0}
+document.querySelectorAll('[data-toggle]').forEach(b=>b.addEventListener('click',()=>$(b.dataset.toggle).classList.toggle('hidden')));
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const AC={'Human Services':'#cf8058','Children and Families':'#9a86ee','Treasury':'#dd6688','Transportation':'#4a9be0','Inter-Departmental Accounts':'#86a83a','Law and Public Safety':'#3fa7c4','Corrections':'#b8982a','Judiciary':'#3aa98a','Other':'#6f7f94'};
+const INK='#f1f4f8',INK2='#b4c0cf',LINE='#3e4d61',PANEL='#273241',DEEP='#141b24',ACC='#cf8058',ACC2='#f0b08c';
+const RAMP=d3.interpolateRgbBasis(['#7d5544','#a96f53','#d98d65','#f8d5b8']);
+const money=v=>{const a=Math.abs(v),s=v<0?'-$':'$';return a>=1e9?s+(a/1e9).toFixed(2)+'B':a>=99.95e6?s+Math.round(a/1e6)+'M':a>=1e6?s+(a/1e6).toFixed(1)+'M':a>=1e3?s+Math.round(a/1e3)+'K':s+Math.round(a)};
+const full=v=>(v<0?'-$':'$')+d3.format(',')(Math.abs(Math.round(v))),pct=d3.format('.0%'),pct1=d3.format('.1%'),num=d3.format(',');
+const cut=(s,n)=>s.length>n?s.slice(0,n-1).trimEnd()+'…':s;
+const px=(ev,svg,W)=>(ev.clientX-svg.getBoundingClientRect().left)*W/svg.getBoundingClientRect().width;
+const tbl=(head,rows)=>'<table><thead><tr>'+head.map((h,i)=>`<th${i&&h[0]==='>'?' class="num"':''}>${esc(h.replace(/^>/,''))}</th>`).join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map((c,i)=>`<td${head[i][0]==='>'?' class="num"':''}>${esc(c)}</td>`).join('')+'</tr>').join('')+'</tbody></table>';
+fetch('nj-spend.json').then(r=>r.json()).then(D=>{
+  const M=D.meta,Y=M.latest,FY='FY'+Y,bad=D.years.filter(y=>y.status!=='complete'),last=D.years.at(-1),by=new Map(D.years.map(y=>[y.fiscal_year,y]));
+  const url='https://data.nj.gov/d/'+M.dataset,asof=new Date(M.as_of+'T12:00:00').toLocaleDateString('en-US',{year:'numeric',month:'long',day:'numeric'});
+  const conc=D.concentration,big=conc[0];
+  $('sub').textContent=`What state agencies buy, and from whom, in fiscal years ${M.years[0]} to ${Y}. In ${FY}, the latest complete year, ${num(M.vendors)} vendors shared ${money(M.total)}, and ${pct(M.top_agency_amount/M.total)} of it went through ${M.top_agency}.`;
+  $('src').innerHTML=`Source: NJ Division of Purchase and Property, ${esc(M.dataset_name)}, <a href="${url}">data.nj.gov/d/${M.dataset}</a>, data as of ${asof}. Purchasing counts money spent, money owed under orders and contracts, and money set aside for purchases about to happen. New Jersey fiscal years run July to June.`;
+  $('kpis').innerHTML=[[money(M.total),`total purchasing, ${FY}`],[num(M.vendors),`vendors with purchasing, ${FY}`],[M.top_agency,`largest agency, ${money(M.top_agency_amount)}`,1],[M.top_vendor,`largest vendor, ${money(M.top_vendor_amount)}`,1]].map(([v,l,n])=>`<div class="kpi"><b${n?' class="name"':''}>${esc(v)}</b><span>${esc(l)}</span></div>`).join('');
+  if(bad.length)$('flag').innerHTML=`<b>FY${last.fiscal_year} looks partial and is left out of the charts.</b> The file holds ${money(last.amount)} for it, against ${money(by.get(Y).amount)} for ${FY}, and the State may still be adjusting its newest year. The table under the first chart lists it.`;else $('flag').remove();
+  $('h-area').textContent='Colored bands are the eight largest agencies over all years, plus Other. Nominal dollars. Hover for any year.';
+
+  // ---------- AREA ----------
+  const KEYS=Object.keys(AC),yrs=D.years.filter(d=>d.status==='complete').map(d=>d.fiscal_year),cell=new Map(D.area.map(d=>[d.year+'|'+d.agency,d.amount]));
+  const rows=yrs.map(y=>({year:y,...Object.fromEntries(KEYS.map(k=>[k,Math.max(0,cell.get(y+'|'+k)||0)]))}));
+  $('leg-area').innerHTML=KEYS.map(k=>`<span><i style="background:${AC[k]}"></i>${k}</span>`).join('');
+  const W=1340,H=400,m={l:54,r:34,t:16,b:30},svg=d3.select('#area'),x=d3.scaleLinear().domain(d3.extent(yrs)).range([m.l,W-m.r]);
+  const gy=svg.append('g').attr('transform',`translate(${m.l},0)`),gb=svg.append('g');
+  svg.append('g').attr('transform',`translate(0,${H-m.b+6})`).call(d3.axisBottom(x).tickValues(yrs.filter(y=>y%2===1)).tickFormat(d=>'FY'+d).tickSize(0)).call(g=>{g.select('.domain').remove();g.selectAll('text').attr('fill',INK2).attr('font-size',12)});
+  const cur=svg.append('line').attr('y1',m.t).attr('y2',H-m.b).attr('stroke',INK).attr('stroke-width',1).attr('opacity',0);
+  const bands=gb.selectAll('path').data(KEYS).join('path').attr('fill',k=>AC[k]).attr('stroke',PANEL).attr('stroke-width',1.5);
+  function drawArea(share,dur){
+    const st=d3.stack().keys(KEYS).offset(share?d3.stackOffsetExpand:d3.stackOffsetNone)(rows);
+    const y=d3.scaleLinear().domain([0,share?1:d3.max(rows,d=>d3.sum(KEYS,k=>d[k]))*1.05]).range([H-m.b,m.t]);
+    gy.call(d3.axisLeft(y).ticks(5).tickFormat(share?pct:v=>v?'$'+v/1e9+'B':'$0').tickSize(-(W-m.l-m.r))).call(g=>{g.select('.domain').remove();g.selectAll('line').attr('stroke',LINE);g.selectAll('text').attr('fill',INK2).attr('font-size',12)});
+    bands.data(st).transition().duration(dur).attr('d',d3.area().x(d=>x(d.data.year)).y0(d=>y(d[0])).y1(d=>y(d[1])));
+    $('b-abs').setAttribute('aria-pressed',!share);$('b-pct').setAttribute('aria-pressed',share)}
+  drawArea(false,0);$('b-abs').onclick=()=>drawArea(false,450);$('b-pct').onclick=()=>drawArea(true,450);
+  svg.append('rect').attr('x',m.l).attr('y',m.t).attr('width',W-m.l-m.r).attr('height',H-m.t-m.b).attr('fill','transparent').on('mousemove',ev=>{
+    const yr=Math.max(yrs[0],Math.min(yrs.at(-1),Math.round(x.invert(px(ev,$('area'),W))))),r=rows.find(d=>d.year===yr),s=by.get(yr),t=d3.sum(KEYS,k=>r[k]);cur.attr('x1',x(yr)).attr('x2',x(yr)).attr('opacity',.7);
+    showTip(`<b>FY${yr}</b> · ${money(s.amount)} · ${num(s.vendors)} vendors<br>`+KEYS.map(k=>[k,r[k]]).sort((a,b)=>b[1]-a[1]).map(([k,v])=>`<i style="display:inline-block;width:8px;height:8px;border-radius:2px;background:${AC[k]}"></i> ${k}: ${money(v)} (${pct(v/t)})`).join('<br>'),ev)}).on('mouseleave',()=>{cur.attr('opacity',0);hideTip()});
+  $('t-area').innerHTML=tbl(['Fiscal year','>Purchasing','>Vendors','Status'],D.years.map(d=>['FY'+d.fiscal_year,money(d.amount),num(d.vendors),d.status]));
+
+  // ---------- TREEMAP ----------
+  const sec=D.sectors.filter(d=>d.amount>0),s0=sec[0];
+  $('h-tree').textContent=`Commodity sectors in ${FY}, area = purchasing. ${s0.sector} is the largest of ${sec.length} at ${pct(s0.amount/M.total)}. Hover the small tiles, or open the table.`;
+  const phone=innerWidth<=640,TW=phone?360:660,TH=phone?460:560;$('tree').setAttribute('viewBox',`0 0 ${TW} ${TH}`);const root=d3.treemap().size([TW,TH]).paddingInner(2).round(true)(d3.hierarchy({children:sec}).sum(d=>d.amount)),tc=d3.scaleSqrt().domain([0,s0.amount]).range([0,1]);
+  const short=s=>/^Social/.test(s)?s:s.replace(/,? and (Related )?Services$| And (Related )?Services$|, Supplies, And Services$|, Supplies$/,'').replace(/ And /g,' and ');
+  const tg=d3.select('#tree').selectAll('g').data(root.leaves()).join('g').attr('transform',d=>`translate(${d.x0},${d.y0})`).on('mousemove',(ev,d)=>showTip(`<b>${esc(d.data.sector)}</b><br>${full(d.data.amount)}<br>${pct1(d.data.amount/M.total)} of ${FY} purchasing`,ev)).on('mouseleave',hideTip);
+  const tfill=d=>RAMP(.06+.66*tc(d.data.amount)),tink=d=>d3.lab(tfill(d)).l>58?DEEP:INK;
+  tg.append('rect').attr('width',d=>d.x1-d.x0).attr('height',d=>d.y1-d.y0).attr('rx',3).attr('fill',tfill);
+  tg.each(function(d){const w=d.x1-d.x0,h=d.y1-d.y0,g=d3.select(this),fs=w>200?16:12,n=Math.floor((w-12)/(fs*.56));if(h<fs*2+12)return;
+    const wrap=t=>{const lines=[];let l='';t.split(' ').forEach(q=>{if((l+' '+q).trim().length>n&&l){lines.push(l);l=q}else l=(l+' '+q).trim()});lines.push(l);return lines.some(q=>q.length>n)||(lines.length+1)*(fs+3)+8>h?null:lines};
+    const lines=wrap(short(d.data.sector))||wrap(d.data.sector.split(/,| and /)[0]);if(!lines)return;
+    lines.forEach((q,i)=>g.append('text').attr('x',7).attr('y',8+fs+i*(fs+3)).attr('font-size',fs).attr('font-weight',600).attr('fill',tink(d)).text(q));
+    g.append('text').attr('x',7).attr('y',8+fs+lines.length*(fs+3)).attr('font-size',fs).attr('fill',tink(d)).text(money(d.data.amount))});
+  $('t-tree').innerHTML=tbl(['Sector','>Amount','>Share'],sec.map(d=>[d.sector,money(d.amount),pct1(d.amount/M.total)]));
+
+  // ---------- CONCENTRATION ----------
+  const cs=conc.filter(d=>d.total>=1e6).sort((a,b)=>b.top10_share-a.top10_share),small=conc.length-cs.length,lo=cs.at(-1);
+  $('h-conc').textContent=`Share of each agency's ${FY} purchasing that went to its ten largest vendors. Dot area = the agency's total. ${cs[0].agency} is the most concentrated at ${pct(cs[0].top10_share)}, ${lo.agency} the least at ${pct(lo.top10_share)}.${small?` Agencies under $1M (${small}) are left out of the chart.`:''}`;
+  const CW=phone?380:660,CH=560;$('conc').setAttribute('viewBox',`0 0 ${CW} ${CH}`);const cm={l:phone?186:196,r:46,t:26,b:10},cx=d3.scaleLinear().domain([0,1]).range([cm.l,CW-cm.r]),cy=d3.scaleBand().domain(cs.map(d=>d.agency)).range([cm.t,CH-cm.b]),cr=d3.scaleSqrt().domain([0,big.total]).range([3,17]),cv=d3.select('#conc');
+  cv.append('g').attr('transform',`translate(0,${cm.t})`).call(d3.axisTop(cx).ticks(phone?3:5,'%').tickSize(-(CH-cm.t-cm.b))).call(g=>{g.select('.domain').remove();g.selectAll('line').attr('stroke',LINE);g.selectAll('text').attr('fill',INK2).attr('font-size',12)});
+  const cg=cv.append('g').selectAll('g').data(cs).join('g').attr('transform',d=>`translate(0,${cy(d.agency)+cy.bandwidth()/2})`).on('mousemove',(ev,d)=>showTip(`<b>${d.agency}</b><br>${pct1(d.top10_share)} to ten vendors<br>${money(d.total)} across ${num(d.vendor_count)} vendors<br>Largest: ${esc(d.top_vendor)} (${pct1(d.top_vendor_share)})`,ev)).on('mouseleave',hideTip);
+  cg.append('rect').attr('x',0).attr('width',CW).attr('y',-cy.bandwidth()/2).attr('height',cy.bandwidth()).attr('fill','transparent');
+  cg.append('line').attr('x1',cm.l).attr('x2',d=>cx(d.top10_share)).attr('stroke','#8a6a5c').attr('stroke-width',2);
+  cg.append('circle').attr('cx',d=>cx(d.top10_share)).attr('r',d=>cr(d.total)).attr('fill',ACC).attr('stroke',PANEL).attr('stroke-width',2);
+  cg.append('text').attr('x',cm.l-10).attr('y',4).attr('text-anchor','end').attr('font-size',13).attr('fill',INK).text(d=>d.agency);
+  cg.append('text').attr('x',d=>cx(d.top10_share)+cr(d.total)+5).attr('y',4).attr('font-size',12).attr('fill',INK2).text(d=>pct(d.top10_share));
+  $('t-conc').innerHTML=tbl(['Agency','>Total','>Top ten','>Vendors'],[...conc].sort((a,b)=>b.total-a.total).map(d=>[d.agency,money(d.total),pct1(d.top10_share),num(d.vendor_count)]));
+
+  // ---------- BUMP ----------
+  const bys=[...new Set(D.bump.map(d=>d.year))].sort(),bv=d3.group(D.bump,d=>d.vendor),always=[...bv].filter(([,r])=>r.length===bys.length).length;
+  $('h-bump').textContent=`Rank by purchasing, FY${bys[0]} to FY${bys.at(-1)}, the ten latest complete years. ${bv.size} vendors reached the top fifteen at least once; ${always===0?'none stayed':always===1?'one stayed':always+' stayed'} there all ten years. Copper marks the FY${bys.at(-1)} leader. Hover any dot, line or name to trace a vendor. Breaks mean the vendor left the top fifteen.`;
+  const BW=1340,BH=540,bm={l:250,r:250,t:30,b:8},bx=d3.scalePoint().domain(bys).range([bm.l,BW-bm.r]),br=d3.scaleLinear().domain([1,15]).range([bm.t+16,BH-bm.b-16]),bs=d3.select('#bump');
+  bs.append('g').selectAll('text').data(bys).join('text').attr('x',y=>bx(y)).attr('y',18).attr('text-anchor','middle').attr('font-size',13).attr('fill',INK2).text(y=>'FY'+y);
+  const lead=D.bump.find(d=>d.year===bys.at(-1)&&d.rank===1).vendor;
+  const vg=bs.append('g').selectAll('g').data([...bv]).join('g').style('cursor','pointer');
+  vg.each(function([v,r]){const g=d3.select(this);r.sort((a,b)=>a.year-b.year);
+    const seg=[];r.forEach((d,i)=>{if(i&&d.year===r[i-1].year+1)seg.at(-1).push(d);else seg.push([d])});
+    const ln=d3.line().x(d=>bx(d.year)).y(d=>br(d.rank)).curve(d3.curveBumpX);
+    seg.filter(s=>s.length>1).forEach(s=>{g.append('path').attr('d',ln(s)).attr('fill','none').attr('stroke','transparent').attr('stroke-width',14);g.append('path').attr('class','l').attr('d',ln(s)).attr('fill','none')});
+    g.selectAll('circle').data(r).join('circle').attr('cx',d=>bx(d.year)).attr('cy',d=>br(d.rank));
+    g.selectAll('text.k').data(r).join('text').attr('class','k').attr('x',d=>bx(d.year)).attr('y',d=>br(d.rank)+4).attr('text-anchor','middle').attr('font-size',11).attr('pointer-events','none').text(d=>d.rank);
+    [[bys[0],-18,'end'],[bys.at(-1),18,'start']].forEach(([y,dx,a])=>{const d=r.find(q=>q.year===y);if(d)g.append('text').attr('class','n').attr('x',bx(y)+dx).attr('y',br(d.rank)+4).attr('text-anchor',a).attr('font-size',12).text(cut(v,29))})});
+  function paint(v){vg.each(function([n]){const on=n===v,g=d3.select(this);g.selectAll('.l').attr('stroke',on?ACC:'#74869c').attr('stroke-width',on?3.5:2).attr('stroke-opacity',on?1:.55);
+    g.selectAll('circle').attr('r',on?12:10).attr('fill',on?ACC:'#45566c').attr('stroke',PANEL).attr('stroke-width',2);g.selectAll('.k').attr('fill',on?DEEP:INK).attr('font-weight',on?700:400);g.selectAll('.n').attr('fill',on?ACC2:INK).attr('font-weight',on?600:400)});vg.filter(([n])=>n===v).raise()}
+  paint(lead);
+  let traced=lead;
+  vg.on('mousemove',(ev,[v,r])=>{const yr=bys[Math.round((px(ev,$('bump'),BW)-bm.l)/bx.step())],d=r.find(q=>q.year===yr)||r.at(-1);if(v!==traced){traced=v;paint(v)}
+    showTip(`<b>${esc(v)}</b><br>FY${d.year}: #${d.rank}, ${money(d.amount)}<br>${r.length} of ${bys.length} years in the top fifteen`,ev)}).on('mouseleave',hideTip);
+  bs.on('mouseleave',()=>{traced=lead;paint(lead);hideTip()});
+  $('t-bump').innerHTML=tbl(['Vendor',...bys.map(y=>'>FY'+y)],[...bv].sort((a,b)=>b[1].length-a[1].length||d3.min(a[1],d=>d.rank)-d3.min(b[1],d=>d.rank)).map(([v,r])=>[v,...bys.map(y=>{const d=r.find(q=>q.year===y);return d?'#'+d.rank:''})]));
+
+  // ---------- HEAT GRID ----------
+  const hs=D.sectors.slice(0,31).map(d=>d.sector),ha=conc.filter(d=>d.total>=1e6).map(d=>d.agency),hm=new Map(D.grid.map(d=>[d.sector+'|'+d.agency,d.amount]));
+  const hc=D.grid.filter(d=>ha.includes(d.agency)),hot=hc.reduce((a,b)=>b.amount>a.amount?b:a);
+  $('h-heat').textContent=`${FY} purchasing, ${D.sectors.length>hs.length?`the ${hs.length} largest of ${sec.length} sectors (${pct(d3.sum(D.sectors.slice(0,31),d=>d.amount)/M.total)} of the total)`:'sectors'} down and agencies across, both sorted by total. Cells of $1M or more carry their value in millions. The brightest cell is ${hot.agency} buying ${hot.sector.toLowerCase()}: ${money(hot.amount)}.`;
+  const GW=1340,GH=760,gm={l:330,r:84,t:128,b:6},hx=d3.scaleBand().domain(ha).range([gm.l,GW-gm.r]).paddingInner(.05),hy=d3.scaleBand().domain(hs).range([gm.t,GH-gm.b]).paddingInner(.1),hcS=d3.scaleLog().domain([1e3,1e9]).range([0,1]).clamp(true),hv=d3.select('#heat');
+  hv.append('g').selectAll('text').data(ha).join('text').attr('transform',d=>`translate(${hx(d)+hx.bandwidth()/2-2},${gm.t-10}) rotate(-38)`).attr('font-size',12).attr('fill',INK).text(d=>cut(d,27));
+  hv.append('g').selectAll('text').data(hs).join('text').attr('x',gm.l-10).attr('y',d=>hy(d)+hy.bandwidth()/2+4).attr('text-anchor','end').attr('font-size',12).attr('fill',INK).text(d=>cut(d,50));
+  const hg=hv.append('g').selectAll('g').data(hs.flatMap(s=>ha.map(a=>({s,a,v:hm.get(s+'|'+a)||0})))).join('g').attr('transform',d=>`translate(${hx(d.a)},${hy(d.s)})`).on('mousemove',(ev,d)=>showTip(`<b>${d.a}</b><br>${esc(d.s)}<br>${d.v?full(d.v):'No purchasing recorded'}`,ev)).on('mouseleave',hideTip);
+  hg.append('rect').attr('width',hx.bandwidth()).attr('height',hy.bandwidth()).attr('rx',2).attr('fill',d=>d.v>0?RAMP(hcS(d.v)):'#2e3b4c');
+  hg.filter(d=>d.v>=1e6).append('text').attr('x',hx.bandwidth()/2).attr('y',hy.bandwidth()/2+4).attr('text-anchor','middle').attr('font-size',11).attr('fill',d=>d3.lab(RAMP(hcS(d.v))).l>58?DEEP:INK).text(d=>d.v>=9.95e6?num(Math.round(d.v/1e6)):(d.v/1e6).toFixed(1));
+
+  // ---------- SEARCH ----------
+  const V=D.vendors,clean=s=>s.toLowerCase().replace(/[^a-z0-9 ]/g,'').replace(/\s+/g,' ').trim();
+  const idx=V.rows.map(r=>({v:V.names[r[0]],a:V.agencies[r[1]],s:V.sectors[r[2]],m:r[3]}));idx.forEach(r=>r.k=clean(r.v)+' | '+clean(r.a)+' | '+clean(r.s));
+  $('h-find').textContent=`Every ${FY} line of ${full(M.min_row)} or more: ${num(idx.length)} lines, ${M.listed_share>=.999?'over 99.9%':pct1(M.listed_share)} of that year's purchasing. One line per vendor, agency and sector.`;
+  function find(){const w=clean($('q').value).split(' ').filter(Boolean),hit=w.length?idx.filter(r=>w.every(q=>r.k.includes(q))):idx,show=hit.slice(0,12);
+    $('count').textContent=hit.length?`${w.length?num(hit.length)+(hit.length===1?' line, ':' lines, ')+money(d3.sum(hit,r=>r.m))+' in total. ':''}${hit.length>12?'Showing the 12 largest.':''}`:`No ${FY} line of ${full(M.min_row)} or more matches. Try part of the name.`;
+    document.querySelector('#results tbody').innerHTML=show.map(r=>`<tr><td>${esc(r.v)}</td><td>${esc(r.a)}</td><td>${esc(r.s)}</td><td class="num">${full(r.m)}</td></tr>`).join('')}
+  $('q').addEventListener('input',find);find();
+  document.body.dataset.ready='1';
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,1463 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<workbook locale='en_US' original-version='18.1' source-build='2025.1.0 (20251.25.0402.1004)' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AnimationOnByDefault />
+    <IntuitiveSorting />
+    <IntuitiveSorting_SP2 />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SheetIdentifierTracking />
+    <SortTagCleanup />
+    <WindowsPersistSimpleIdentifiers />
+    <WorksheetBackgroundTransparency />
+    <ZoneBackgroundTransparency />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='Agency by year' inline='true' name='federated.njarea0' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='agency_year.csv' name='textscan.njarea1'>
+            <connection class='textscan' directory='Data/nj-spend' filename='agency_year.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.njarea1' name='agency_year.csv' table='[agency_year#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+            <column datatype='integer' name='fiscal_year' ordinal='0' />
+            <column datatype='string' name='agency_group' ordinal='1' />
+            <column datatype='real' name='amount' ordinal='2' />
+            <column datatype='real' name='share' ordinal='3' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='column'>
+            <remote-name>fiscal_year</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[fiscal_year]</local-name>
+            <parent-name>[agency_year.csv]</parent-name>
+            <remote-alias>fiscal_year</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>agency_group</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[agency_group]</local-name>
+            <parent-name>[agency_year.csv]</parent-name>
+            <remote-alias>agency_group</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>amount</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[amount]</local-name>
+            <parent-name>[agency_year.csv]</parent-name>
+            <remote-alias>amount</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>share</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[share]</local-name>
+            <parent-name>[agency_year.csv]</parent-name>
+            <remote-alias>share</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <column datatype='integer' name='[fiscal_year]' role='dimension' type='ordinal' />
+      <column datatype='string' name='[agency_group]' role='dimension' type='nominal' />
+      <column datatype='real' name='[amount]' role='measure' type='quantitative' />
+      <column datatype='real' name='[share]' role='measure' type='quantitative' />
+
+      <layout dim-ordering='alphabetic' dim-percentage='0.5' measure-ordering='alphabetic' measure-percentage='0.4' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+    </datasource>
+    <datasource caption='Sectors FY2025' inline='true' name='federated.njsector0' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='sectors_latest.csv' name='textscan.njsector1'>
+            <connection class='textscan' directory='Data/nj-spend' filename='sectors_latest.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.njsector1' name='sectors_latest.csv' table='[sectors_latest#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+            <column datatype='string' name='sector' ordinal='0' />
+            <column datatype='real' name='amount' ordinal='1' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='column'>
+            <remote-name>sector</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[sector]</local-name>
+            <parent-name>[sectors_latest.csv]</parent-name>
+            <remote-alias>sector</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>amount</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[amount]</local-name>
+            <parent-name>[sectors_latest.csv]</parent-name>
+            <remote-alias>amount</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <column datatype='string' name='[sector]' role='dimension' type='nominal' />
+      <column datatype='real' name='[amount]' role='measure' type='quantitative' />
+
+      <layout dim-ordering='alphabetic' dim-percentage='0.5' measure-ordering='alphabetic' measure-percentage='0.4' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+    </datasource>
+    <datasource caption='Top vendors by year' inline='true' name='federated.njbump0' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='top_vendors.csv' name='textscan.njbump1'>
+            <connection class='textscan' directory='Data/nj-spend' filename='top_vendors.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.njbump1' name='top_vendors.csv' table='[top_vendors#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+            <column datatype='integer' name='fiscal_year' ordinal='0' />
+            <column datatype='string' name='vendor' ordinal='1' />
+            <column datatype='integer' name='rank' ordinal='2' />
+            <column datatype='integer' name='rank_down' ordinal='3' />
+            <column datatype='real' name='amount' ordinal='4' />
+            <column datatype='string' name='highlight' ordinal='5' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='column'>
+            <remote-name>fiscal_year</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[fiscal_year]</local-name>
+            <parent-name>[top_vendors.csv]</parent-name>
+            <remote-alias>fiscal_year</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>vendor</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[vendor]</local-name>
+            <parent-name>[top_vendors.csv]</parent-name>
+            <remote-alias>vendor</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>rank</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[rank]</local-name>
+            <parent-name>[top_vendors.csv]</parent-name>
+            <remote-alias>rank</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>rank_down</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[rank_down]</local-name>
+            <parent-name>[top_vendors.csv]</parent-name>
+            <remote-alias>rank_down</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>amount</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[amount]</local-name>
+            <parent-name>[top_vendors.csv]</parent-name>
+            <remote-alias>amount</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>highlight</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[highlight]</local-name>
+            <parent-name>[top_vendors.csv]</parent-name>
+            <remote-alias>highlight</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <column datatype='integer' name='[fiscal_year]' role='dimension' type='ordinal' />
+      <column datatype='string' name='[vendor]' role='dimension' type='nominal' />
+      <column datatype='integer' name='[rank]' role='measure' type='quantitative' />
+      <column datatype='integer' name='[rank_down]' role='measure' type='quantitative' />
+      <column datatype='real' name='[amount]' role='measure' type='quantitative' />
+      <column datatype='string' name='[highlight]' role='dimension' type='nominal' />
+
+      <layout dim-ordering='alphabetic' dim-percentage='0.5' measure-ordering='alphabetic' measure-percentage='0.4' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+    </datasource>
+    <datasource caption='Vendor concentration FY2025' inline='true' name='federated.njconc0' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='vendor_concentration.csv' name='textscan.njconc1'>
+            <connection class='textscan' directory='Data/nj-spend' filename='vendor_concentration.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.njconc1' name='vendor_concentration.csv' table='[vendor_concentration#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+            <column datatype='string' name='agency' ordinal='0' />
+            <column datatype='real' name='total' ordinal='1' />
+            <column datatype='real' name='top10_share' ordinal='2' />
+            <column datatype='integer' name='vendor_count' ordinal='3' />
+            <column datatype='string' name='top_vendor' ordinal='4' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='column'>
+            <remote-name>agency</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[agency]</local-name>
+            <parent-name>[vendor_concentration.csv]</parent-name>
+            <remote-alias>agency</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>total</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[total]</local-name>
+            <parent-name>[vendor_concentration.csv]</parent-name>
+            <remote-alias>total</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>top10_share</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[top10_share]</local-name>
+            <parent-name>[vendor_concentration.csv]</parent-name>
+            <remote-alias>top10_share</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>vendor_count</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[vendor_count]</local-name>
+            <parent-name>[vendor_concentration.csv]</parent-name>
+            <remote-alias>vendor_count</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>top_vendor</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[top_vendor]</local-name>
+            <parent-name>[vendor_concentration.csv]</parent-name>
+            <remote-alias>top_vendor</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <column datatype='string' name='[agency]' role='dimension' type='nominal' />
+      <column datatype='real' name='[total]' role='measure' type='quantitative' />
+      <column datatype='real' name='[top10_share]' role='measure' type='quantitative' />
+      <column datatype='integer' name='[vendor_count]' role='measure' type='quantitative' />
+      <column datatype='string' name='[top_vendor]' role='dimension' type='nominal' />
+
+      <layout dim-ordering='alphabetic' dim-percentage='0.5' measure-ordering='alphabetic' measure-percentage='0.4' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+    </datasource>
+    <datasource caption='Agency by sector FY2025' inline='true' name='federated.njgrid0' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='agency_sector.csv' name='textscan.njgrid1'>
+            <connection class='textscan' directory='Data/nj-spend' filename='agency_sector.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.njgrid1' name='agency_sector.csv' table='[agency_sector#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+            <column datatype='string' name='agency' ordinal='0' />
+            <column datatype='string' name='sector' ordinal='1' />
+            <column datatype='real' name='amount' ordinal='2' />
+            <column datatype='real' name='log_amount' ordinal='3' />
+            <column datatype='real' name='millions' ordinal='4' />
+            <column datatype='real' name='agency_total' ordinal='5' />
+            <column datatype='real' name='sector_total' ordinal='6' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='column'>
+            <remote-name>agency</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[agency]</local-name>
+            <parent-name>[agency_sector.csv]</parent-name>
+            <remote-alias>agency</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>sector</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[sector]</local-name>
+            <parent-name>[agency_sector.csv]</parent-name>
+            <remote-alias>sector</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>amount</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[amount]</local-name>
+            <parent-name>[agency_sector.csv]</parent-name>
+            <remote-alias>amount</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>log_amount</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[log_amount]</local-name>
+            <parent-name>[agency_sector.csv]</parent-name>
+            <remote-alias>log_amount</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>millions</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[millions]</local-name>
+            <parent-name>[agency_sector.csv]</parent-name>
+            <remote-alias>millions</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>agency_total</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[agency_total]</local-name>
+            <parent-name>[agency_sector.csv]</parent-name>
+            <remote-alias>agency_total</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>sector_total</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[sector_total]</local-name>
+            <parent-name>[agency_sector.csv]</parent-name>
+            <remote-alias>sector_total</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <column datatype='string' name='[agency]' role='dimension' type='nominal' />
+      <column datatype='string' name='[sector]' role='dimension' type='nominal' />
+      <column datatype='real' name='[amount]' role='measure' type='quantitative' />
+      <column datatype='real' name='[log_amount]' role='measure' type='quantitative' />
+      <column datatype='real' name='[millions]' role='measure' type='quantitative' />
+      <column datatype='real' name='[agency_total]' role='measure' type='quantitative' />
+      <column datatype='real' name='[sector_total]' role='measure' type='quantitative' />
+
+      <layout dim-ordering='alphabetic' dim-percentage='0.5' measure-ordering='alphabetic' measure-percentage='0.4' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+    </datasource>
+    <datasource caption='Vendors FY2025' inline='true' name='federated.njvendors0' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='vendors_latest.csv' name='textscan.njvendors1'>
+            <connection class='textscan' directory='Data/nj-spend' filename='vendors_latest.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.njvendors1' name='vendors_latest.csv' table='[vendors_latest#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+            <column datatype='string' name='vendor' ordinal='0' />
+            <column datatype='string' name='agency' ordinal='1' />
+            <column datatype='string' name='sector' ordinal='2' />
+            <column datatype='real' name='amount' ordinal='3' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='column'>
+            <remote-name>vendor</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[vendor]</local-name>
+            <parent-name>[vendors_latest.csv]</parent-name>
+            <remote-alias>vendor</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>agency</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[agency]</local-name>
+            <parent-name>[vendors_latest.csv]</parent-name>
+            <remote-alias>agency</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>sector</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[sector]</local-name>
+            <parent-name>[vendors_latest.csv]</parent-name>
+            <remote-alias>sector</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>amount</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[amount]</local-name>
+            <parent-name>[vendors_latest.csv]</parent-name>
+            <remote-alias>amount</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <column datatype='string' name='[vendor]' role='dimension' type='nominal' />
+      <column datatype='string' name='[agency]' role='dimension' type='nominal' />
+      <column datatype='string' name='[sector]' role='dimension' type='nominal' />
+      <column datatype='real' name='[amount]' role='measure' type='quantitative' />
+
+      <layout dim-ordering='alphabetic' dim-percentage='0.5' measure-ordering='alphabetic' measure-percentage='0.4' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='Purchasing by agency'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#f0f0f0' fontsize='14'>Purchasing by agency and fiscal year, FY2004 to FY2025</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Agency by year' name='federated.njarea0' />
+          </datasources>
+          <datasource-dependencies datasource='federated.njarea0'>
+            <column datatype='string' name='[agency_group]' role='dimension' type='nominal' />
+            <column datatype='integer' name='[fiscal_year]' role='dimension' type='ordinal' />
+            <column datatype='real' name='[amount]' role='measure' type='quantitative' />
+            <column datatype='real' name='[share]' role='measure' type='quantitative' />
+            <column-instance column='[agency_group]' derivation='None' name='[none:agency_group:nk]' pivot='key' type='nominal' />
+            <column-instance column='[fiscal_year]' derivation='None' name='[none:fiscal_year:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[amount]' derivation='Sum' name='[sum:amount:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[share]' derivation='Sum' name='[sum:share:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+
+
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='worksheet'>
+            <format attr='color' value='#f0f0f0' />
+          </style-rule>
+          <style-rule element='pane'>
+            <format attr='background-color' value='#00000000' />
+            <format attr='border-style' value='none' />
+          </style-rule>
+          <style-rule element='header'>
+            <format attr='background-color' value='#00000000' />
+            <format attr='color' value='#d8d8d8' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#00000000' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+          <style-rule element='zeroline'>
+            <format attr='stroke-color' value='#555555' />
+          </style-rule>
+          <style-rule element='axis'>
+            <format attr='color' value='#c8c8c8' />
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='color' value='#f0f0f0' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Area' />
+            <encodings>
+              <color column='[federated.njarea0].[none:agency_group:nk]' />
+              <tooltip column='[federated.njarea0].[sum:share:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <encoding attr='color' field='[federated.njarea0].[none:agency_group:nk]' type='palette'>
+                  <map to='#cf8058'>
+                    <bucket>&quot;Human Services&quot;</bucket>
+                  </map>
+                  <map to='#9a86ee'>
+                    <bucket>&quot;Children and Families&quot;</bucket>
+                  </map>
+                  <map to='#dd6688'>
+                    <bucket>&quot;Treasury&quot;</bucket>
+                  </map>
+                  <map to='#4a9be0'>
+                    <bucket>&quot;Transportation&quot;</bucket>
+                  </map>
+                  <map to='#86a83a'>
+                    <bucket>&quot;Inter-Departmental Accounts&quot;</bucket>
+                  </map>
+                  <map to='#3fa7c4'>
+                    <bucket>&quot;Law and Public Safety&quot;</bucket>
+                  </map>
+                  <map to='#b8982a'>
+                    <bucket>&quot;Corrections&quot;</bucket>
+                  </map>
+                  <map to='#3aa98a'>
+                    <bucket>&quot;Judiciary&quot;</bucket>
+                  </map>
+                  <map to='#6f7f94'>
+                    <bucket>&quot;Other&quot;</bucket>
+                  </map>
+                </encoding>
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.njarea0].[sum:amount:qk]</rows>
+        <cols>[federated.njarea0].[none:fiscal_year:qk]</cols>
+      </table>
+      <simple-id uuid='{7CA085A6-C14D-4E20-87AB-B2EDE4C5780A}' />
+    </worksheet>
+    <worksheet name='Agency share'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#f0f0f0' fontsize='14'>Share of each year by agency, FY2004 to FY2025</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Agency by year' name='federated.njarea0' />
+          </datasources>
+          <datasource-dependencies datasource='federated.njarea0'>
+            <column datatype='string' name='[agency_group]' role='dimension' type='nominal' />
+            <column datatype='integer' name='[fiscal_year]' role='dimension' type='ordinal' />
+            <column datatype='real' name='[amount]' role='measure' type='quantitative' />
+            <column datatype='real' name='[share]' role='measure' type='quantitative' />
+            <column-instance column='[agency_group]' derivation='None' name='[none:agency_group:nk]' pivot='key' type='nominal' />
+            <column-instance column='[fiscal_year]' derivation='None' name='[none:fiscal_year:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[amount]' derivation='Sum' name='[sum:amount:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[share]' derivation='Sum' name='[sum:share:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+
+
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' field='[federated.njarea0].[sum:share:qk]' field-type='quantitative' max='1' min='0' range-type='fixed' scope='rows' type='space' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='color' value='#f0f0f0' />
+          </style-rule>
+          <style-rule element='pane'>
+            <format attr='background-color' value='#00000000' />
+            <format attr='border-style' value='none' />
+          </style-rule>
+          <style-rule element='header'>
+            <format attr='background-color' value='#00000000' />
+            <format attr='color' value='#d8d8d8' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#00000000' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+          <style-rule element='zeroline'>
+            <format attr='stroke-color' value='#555555' />
+          </style-rule>
+          <style-rule element='axis'>
+            <format attr='color' value='#c8c8c8' />
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='color' value='#f0f0f0' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Area' />
+            <encodings>
+              <color column='[federated.njarea0].[none:agency_group:nk]' />
+              <tooltip column='[federated.njarea0].[sum:amount:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <encoding attr='color' field='[federated.njarea0].[none:agency_group:nk]' type='palette'>
+                  <map to='#cf8058'>
+                    <bucket>&quot;Human Services&quot;</bucket>
+                  </map>
+                  <map to='#9a86ee'>
+                    <bucket>&quot;Children and Families&quot;</bucket>
+                  </map>
+                  <map to='#dd6688'>
+                    <bucket>&quot;Treasury&quot;</bucket>
+                  </map>
+                  <map to='#4a9be0'>
+                    <bucket>&quot;Transportation&quot;</bucket>
+                  </map>
+                  <map to='#86a83a'>
+                    <bucket>&quot;Inter-Departmental Accounts&quot;</bucket>
+                  </map>
+                  <map to='#3fa7c4'>
+                    <bucket>&quot;Law and Public Safety&quot;</bucket>
+                  </map>
+                  <map to='#b8982a'>
+                    <bucket>&quot;Corrections&quot;</bucket>
+                  </map>
+                  <map to='#3aa98a'>
+                    <bucket>&quot;Judiciary&quot;</bucket>
+                  </map>
+                  <map to='#6f7f94'>
+                    <bucket>&quot;Other&quot;</bucket>
+                  </map>
+                </encoding>
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.njarea0].[sum:share:qk]</rows>
+        <cols>[federated.njarea0].[none:fiscal_year:qk]</cols>
+      </table>
+      <simple-id uuid='{31AB24E6-CD30-48D3-BB57-19BFEFC20290}' />
+    </worksheet>
+    <worksheet name='Sector treemap'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#f0f0f0' fontsize='14'>What the money buys, FY2025: area = purchasing</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Sectors FY2025' name='federated.njsector0' />
+          </datasources>
+          <datasource-dependencies datasource='federated.njsector0'>
+            <column datatype='string' name='[sector]' role='dimension' type='nominal' />
+            <column datatype='real' name='[amount]' role='measure' type='quantitative' />
+            <column-instance column='[sector]' derivation='None' name='[none:sector:nk]' pivot='key' type='nominal' />
+            <column-instance column='[amount]' derivation='Sum' name='[sum:amount:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+
+
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='worksheet'>
+            <format attr='color' value='#f0f0f0' />
+          </style-rule>
+          <style-rule element='pane'>
+            <format attr='background-color' value='#00000000' />
+            <format attr='border-style' value='none' />
+          </style-rule>
+          <style-rule element='header'>
+            <format attr='background-color' value='#00000000' />
+            <format attr='color' value='#d8d8d8' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#00000000' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+          <style-rule element='zeroline'>
+            <format attr='stroke-color' value='#555555' />
+          </style-rule>
+          <style-rule element='axis'>
+            <format attr='color' value='#c8c8c8' />
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='color' value='#f0f0f0' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Square' />
+            <encodings>
+              <color column='[federated.njsector0].[sum:amount:qk]' />
+              <size column='[federated.njsector0].[sum:amount:qk]' />
+              <text column='[federated.njsector0].[none:sector:nk]' />
+              <lod column='[federated.njsector0].[none:sector:nk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <encoding attr='color' field='[federated.njsector0].[sum:amount:qk]' type='interpolated'>
+                  <map to='#7d5544'>
+                    <bucket>0.0</bucket>
+                  </map>
+                  <map to='#a96f53'>
+                    <bucket>285997779.0</bucket>
+                  </map>
+                  <map to='#d98d65'>
+                    <bucket>571995558.0</bucket>
+                  </map>
+                </encoding>
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows></rows>
+        <cols></cols>
+      </table>
+      <simple-id uuid='{DE9E4310-6853-44F1-BCCA-93C4CE5B74F1}' />
+    </worksheet>
+    <worksheet name='Top vendors bump'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#f0f0f0' fontsize='14'>Top fifteen vendors by rank, FY2016 to FY2025</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Top vendors by year' name='federated.njbump0' />
+          </datasources>
+          <datasource-dependencies datasource='federated.njbump0'>
+            <column datatype='integer' name='[fiscal_year]' role='dimension' type='ordinal' />
+            <column datatype='string' name='[highlight]' role='dimension' type='nominal' />
+            <column datatype='string' name='[vendor]' role='dimension' type='nominal' />
+            <column datatype='real' name='[amount]' role='measure' type='quantitative' />
+            <column datatype='integer' name='[rank]' role='measure' type='quantitative' />
+            <column datatype='integer' name='[rank_down]' role='measure' type='quantitative' />
+            <column-instance column='[fiscal_year]' derivation='None' name='[none:fiscal_year:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[highlight]' derivation='None' name='[none:highlight:nk]' pivot='key' type='nominal' />
+            <column-instance column='[vendor]' derivation='None' name='[none:vendor:nk]' pivot='key' type='nominal' />
+            <column-instance column='[amount]' derivation='Sum' name='[sum:amount:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[rank]' derivation='Sum' name='[sum:rank:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[rank_down]' derivation='Sum' name='[sum:rank_down:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+
+
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' field='[federated.njbump0].[sum:rank_down:qk]' field-type='quantitative' max='-0.5' min='-15.5' range-type='fixed' scope='rows' type='space' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='color' value='#f0f0f0' />
+          </style-rule>
+          <style-rule element='pane'>
+            <format attr='background-color' value='#00000000' />
+            <format attr='border-style' value='none' />
+          </style-rule>
+          <style-rule element='header'>
+            <format attr='background-color' value='#00000000' />
+            <format attr='color' value='#d8d8d8' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#00000000' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+          <style-rule element='zeroline'>
+            <format attr='stroke-color' value='#555555' />
+          </style-rule>
+          <style-rule element='axis'>
+            <format attr='color' value='#c8c8c8' />
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='color' value='#f0f0f0' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Line' />
+            <encodings>
+              <color column='[federated.njbump0].[none:highlight:nk]' />
+              <text column='[federated.njbump0].[none:vendor:nk]' />
+              <lod column='[federated.njbump0].[none:vendor:nk]' />
+              <tooltip column='[federated.njbump0].[sum:rank:qk]' />
+              <tooltip column='[federated.njbump0].[sum:amount:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <encoding attr='color' field='[federated.njbump0].[none:highlight:nk]' type='palette'>
+                  <map to='#cf8058'>
+                    <bucket>&quot;FY2025 leader&quot;</bucket>
+                  </map>
+                  <map to='#74869c'>
+                    <bucket>&quot;Other vendors&quot;</bucket>
+                  </map>
+                </encoding>
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.njbump0].[sum:rank_down:qk]</rows>
+        <cols>[federated.njbump0].[none:fiscal_year:qk]</cols>
+      </table>
+      <simple-id uuid='{85C18CC2-7920-4BB1-AC50-08674DF5B8E9}' />
+    </worksheet>
+    <worksheet name='Vendor concentration'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#f0f0f0' fontsize='14'>Share of FY2025 purchasing that went to ten vendors; size = agency total</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Vendor concentration FY2025' name='federated.njconc0' />
+          </datasources>
+          <datasource-dependencies datasource='federated.njconc0'>
+            <column datatype='string' name='[agency]' role='dimension' type='nominal' />
+            <column datatype='string' name='[top_vendor]' role='dimension' type='nominal' />
+            <column datatype='real' name='[top10_share]' role='measure' type='quantitative' />
+            <column datatype='real' name='[total]' role='measure' type='quantitative' />
+            <column datatype='integer' name='[vendor_count]' role='measure' type='quantitative' />
+            <column-instance column='[agency]' derivation='None' name='[none:agency:nk]' pivot='key' type='nominal' />
+            <column-instance column='[top_vendor]' derivation='None' name='[none:top_vendor:nk]' pivot='key' type='nominal' />
+            <column-instance column='[top10_share]' derivation='Sum' name='[sum:top10_share:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[total]' derivation='Sum' name='[sum:total:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[vendor_count]' derivation='Sum' name='[sum:vendor_count:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+
+          <sort class='computed' column='[federated.njconc0].[none:agency:nk]' direction='DESC' using='[federated.njconc0].[sum:top10_share:qk]' />
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' field='[federated.njconc0].[sum:top10_share:qk]' field-type='quantitative' max='1.05' min='0' range-type='fixed' scope='cols' type='space' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='color' value='#f0f0f0' />
+          </style-rule>
+          <style-rule element='pane'>
+            <format attr='background-color' value='#00000000' />
+            <format attr='border-style' value='none' />
+          </style-rule>
+          <style-rule element='header'>
+            <format attr='background-color' value='#00000000' />
+            <format attr='color' value='#d8d8d8' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#00000000' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+          <style-rule element='zeroline'>
+            <format attr='stroke-color' value='#555555' />
+          </style-rule>
+          <style-rule element='axis'>
+            <format attr='color' value='#c8c8c8' />
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='color' value='#f0f0f0' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Circle' />
+            <encodings>
+              <color column='[federated.njconc0].[sum:top10_share:qk]' />
+              <size column='[federated.njconc0].[sum:total:qk]' />
+              <text column='[federated.njconc0].[sum:top10_share:qk]' />
+              <tooltip column='[federated.njconc0].[sum:vendor_count:qk]' />
+              <tooltip column='[federated.njconc0].[none:top_vendor:nk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <encoding attr='color' field='[federated.njconc0].[sum:top10_share:qk]' type='interpolated'>
+                  <map to='#cf8058'>
+                    <bucket>0.0</bucket>
+                  </map>
+                  <map to='#cf8058'>
+                    <bucket>1.0</bucket>
+                  </map>
+                </encoding>
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.njconc0].[none:agency:nk]</rows>
+        <cols>[federated.njconc0].[sum:top10_share:qk]</cols>
+      </table>
+      <simple-id uuid='{F9F2383F-E8A0-4F4B-AAAE-2EECC31FCF02}' />
+    </worksheet>
+    <worksheet name='Agency by sector'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#f0f0f0' fontsize='14'>Which agency buys what, FY2025, $ millions, log color</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Agency by sector FY2025' name='federated.njgrid0' />
+          </datasources>
+          <datasource-dependencies datasource='federated.njgrid0'>
+            <column datatype='real' name='[agency_total]' role='measure' type='quantitative' />
+            <column datatype='real' name='[sector_total]' role='measure' type='quantitative' />
+            <column datatype='string' name='[agency]' role='dimension' type='nominal' />
+            <column datatype='string' name='[sector]' role='dimension' type='nominal' />
+            <column datatype='real' name='[amount]' role='measure' type='quantitative' />
+            <column datatype='real' name='[log_amount]' role='measure' type='quantitative' />
+            <column datatype='real' name='[millions]' role='measure' type='quantitative' />
+            <column-instance column='[agency_total]' derivation='Max' name='[max:agency_total:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[sector_total]' derivation='Max' name='[max:sector_total:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[agency]' derivation='None' name='[none:agency:nk]' pivot='key' type='nominal' />
+            <column-instance column='[sector]' derivation='None' name='[none:sector:nk]' pivot='key' type='nominal' />
+            <column-instance column='[amount]' derivation='Sum' name='[sum:amount:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[log_amount]' derivation='Sum' name='[sum:log_amount:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[millions]' derivation='Sum' name='[sum:millions:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+
+          <sort class='computed' column='[federated.njgrid0].[none:sector:nk]' direction='DESC' using='[federated.njgrid0].[max:sector_total:qk]' />
+          <sort class='computed' column='[federated.njgrid0].[none:agency:nk]' direction='DESC' using='[federated.njgrid0].[max:agency_total:qk]' />
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='worksheet'>
+            <format attr='color' value='#f0f0f0' />
+          </style-rule>
+          <style-rule element='pane'>
+            <format attr='background-color' value='#00000000' />
+            <format attr='border-style' value='none' />
+          </style-rule>
+          <style-rule element='header'>
+            <format attr='background-color' value='#00000000' />
+            <format attr='color' value='#d8d8d8' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#00000000' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+          <style-rule element='zeroline'>
+            <format attr='stroke-color' value='#555555' />
+          </style-rule>
+          <style-rule element='axis'>
+            <format attr='color' value='#c8c8c8' />
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='color' value='#f0f0f0' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Square' />
+            <encodings>
+              <color column='[federated.njgrid0].[sum:log_amount:qk]' />
+              <text column='[federated.njgrid0].[sum:millions:qk]' />
+              <tooltip column='[federated.njgrid0].[sum:amount:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <encoding attr='color' field='[federated.njgrid0].[sum:log_amount:qk]' type='interpolated'>
+                  <map to='#7d5544'>
+                    <bucket>3.0</bucket>
+                  </map>
+                  <map to='#a96f53'>
+                    <bucket>5.0</bucket>
+                  </map>
+                  <map to='#d98d65'>
+                    <bucket>7.0</bucket>
+                  </map>
+                  <map to='#f8d5b8'>
+                    <bucket>9.0</bucket>
+                  </map>
+                </encoding>
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.njgrid0].[none:sector:nk]</rows>
+        <cols>[federated.njgrid0].[none:agency:nk]</cols>
+      </table>
+      <simple-id uuid='{577D7890-86B4-42E4-8627-E255E430E49A}' />
+    </worksheet>
+    <worksheet name='Vendor lookup'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#f0f0f0' fontsize='14'>Vendor lookup, FY2025, lines of $1,000 or more</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Vendors FY2025' name='federated.njvendors0' />
+          </datasources>
+          <datasource-dependencies datasource='federated.njvendors0'>
+            <column datatype='string' name='[agency]' role='dimension' type='nominal' />
+            <column datatype='string' name='[sector]' role='dimension' type='nominal' />
+            <column datatype='string' name='[vendor]' role='dimension' type='nominal' />
+            <column datatype='real' name='[amount]' role='measure' type='quantitative' />
+            <column-instance column='[agency]' derivation='None' name='[none:agency:nk]' pivot='key' type='nominal' />
+            <column-instance column='[sector]' derivation='None' name='[none:sector:nk]' pivot='key' type='nominal' />
+            <column-instance column='[vendor]' derivation='None' name='[none:vendor:nk]' pivot='key' type='nominal' />
+            <column-instance column='[amount]' derivation='Sum' name='[sum:amount:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+
+          <sort class='computed' column='[federated.njvendors0].[none:vendor:nk]' direction='DESC' using='[federated.njvendors0].[sum:amount:qk]' />
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='worksheet'>
+            <format attr='color' value='#f0f0f0' />
+          </style-rule>
+          <style-rule element='pane'>
+            <format attr='background-color' value='#00000000' />
+            <format attr='border-style' value='none' />
+          </style-rule>
+          <style-rule element='header'>
+            <format attr='background-color' value='#00000000' />
+            <format attr='color' value='#d8d8d8' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#00000000' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+          <style-rule element='zeroline'>
+            <format attr='stroke-color' value='#555555' />
+          </style-rule>
+          <style-rule element='axis'>
+            <format attr='color' value='#c8c8c8' />
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='color' value='#f0f0f0' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Text' />
+            <encodings>
+              <text column='[federated.njvendors0].[sum:amount:qk]' />
+            </encodings>
+
+          </pane>
+        </panes>
+        <rows>([federated.njvendors0].[none:vendor:nk] / ([federated.njvendors0].[none:agency:nk] / [federated.njvendors0].[none:sector:nk]))</rows>
+        <cols></cols>
+      </table>
+      <simple-id uuid='{CE1F66FD-03B4-4A99-894B-E9F0801AD031}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='Who New Jersey Pays'>
+      <style>
+        <style-rule element='table'>
+          <format attr='background-color' value='#1d2632' />
+        </style-rule>
+      </style>
+      <size maxheight='1400' maxwidth='1600' minheight='1400' minwidth='1600' sizing-mode='fixed' />
+      <zones>
+        <zone h='100000' id='23' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone forceUpdate='true' h='9000' id='11' type-v2='text' w='49000' x='1000' y='1000'>
+            <formatted-text>
+              <run bold='true' fontcolor='#f0b08c' fontname='Tableau Bold' fontsize='24'>Who New Jersey Pays
+</run><run bold='false' fontcolor='#b4c0cf' fontname='Tableau Book' fontsize='10'>data.nj.gov/d/ubnu-tqu7, NJ Division of Purchase and Property, as of 2026-09-03. Single-year charts use FY2025, the latest complete year. FY2026 looks partial and is left out.</run>
+            </formatted-text>
+              <zone-style>
+                <format attr='border-style' value='none' />
+                <format attr='margin' value='4' />
+              </zone-style>
+          </zone>
+          <zone forceUpdate='true' h='9000' id='12' type-v2='text' w='12000' x='51000' y='1000'>
+            <formatted-text>
+              <run bold='true' fontcolor='#f0b08c' fontname='Tableau Bold' fontsize='16'>$3.24B
+</run><run bold='false' fontcolor='#b4c0cf' fontname='Tableau Book' fontsize='9'>total purchasing, FY2025</run>
+            </formatted-text>
+              <zone-style>
+                <format attr='border-style' value='none' />
+                <format attr='margin' value='4' />
+              </zone-style>
+          </zone>
+          <zone forceUpdate='true' h='9000' id='13' type-v2='text' w='12000' x='63000' y='1000'>
+            <formatted-text>
+              <run bold='true' fontcolor='#f0b08c' fontname='Tableau Bold' fontsize='16'>1,569
+</run><run bold='false' fontcolor='#b4c0cf' fontname='Tableau Book' fontsize='9'>vendors with purchasing</run>
+            </formatted-text>
+              <zone-style>
+                <format attr='border-style' value='none' />
+                <format attr='margin' value='4' />
+              </zone-style>
+          </zone>
+          <zone forceUpdate='true' h='9000' id='14' type-v2='text' w='12000' x='75000' y='1000'>
+            <formatted-text>
+              <run bold='true' fontcolor='#f0b08c' fontname='Tableau Bold' fontsize='16'>Treasury
+</run><run bold='false' fontcolor='#b4c0cf' fontname='Tableau Book' fontsize='9'>largest agency, $722M</run>
+            </formatted-text>
+              <zone-style>
+                <format attr='border-style' value='none' />
+                <format attr='margin' value='4' />
+              </zone-style>
+          </zone>
+          <zone forceUpdate='true' h='9000' id='15' type-v2='text' w='12000' x='87000' y='1000'>
+            <formatted-text>
+              <run bold='true' fontcolor='#f0b08c' fontname='Tableau Bold' fontsize='16'>DELL MARKETING L.P.
+</run><run bold='false' fontcolor='#b4c0cf' fontname='Tableau Book' fontsize='9'>largest vendor, $183M</run>
+            </formatted-text>
+              <zone-style>
+                <format attr='border-style' value='none' />
+                <format attr='margin' value='4' />
+              </zone-style>
+          </zone>
+          <zone h='27000' id='16' name='Purchasing by agency' w='49000' x='1000' y='11000'>
+              <zone-style>
+                <format attr='border-style' value='none' />
+                <format attr='margin' value='4' />
+              </zone-style>
+          </zone>
+          <zone h='27000' id='17' name='Agency share' w='48000' x='51000' y='11000'>
+              <zone-style>
+                <format attr='border-style' value='none' />
+                <format attr='margin' value='4' />
+              </zone-style>
+          </zone>
+          <zone h='27000' id='18' name='Sector treemap' w='32000' x='1000' y='39000'>
+              <zone-style>
+                <format attr='border-style' value='none' />
+                <format attr='margin' value='4' />
+              </zone-style>
+          </zone>
+          <zone h='27000' id='19' name='Vendor concentration' w='28000' x='34000' y='39000'>
+              <zone-style>
+                <format attr='border-style' value='none' />
+                <format attr='margin' value='4' />
+              </zone-style>
+          </zone>
+          <zone h='27000' id='20' name='Top vendors bump' w='36000' x='63000' y='39000'>
+              <zone-style>
+                <format attr='border-style' value='none' />
+                <format attr='margin' value='4' />
+              </zone-style>
+          </zone>
+          <zone h='32000' id='21' name='Agency by sector' w='61000' x='1000' y='67000'>
+              <zone-style>
+                <format attr='border-style' value='none' />
+                <format attr='margin' value='4' />
+              </zone-style>
+          </zone>
+          <zone h='32000' id='22' name='Vendor lookup' w='36000' x='63000' y='67000'>
+              <zone-style>
+                <format attr='border-style' value='none' />
+                <format attr='margin' value='4' />
+              </zone-style>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+      </zones>
+      <simple-id uuid='{7E86DDD3-2664-4529-B7F5-926727AFACD0}' />
+    </dashboard>
+  </dashboards>
+  <windows source-height='30'>
+    <window class='dashboard' maximized='true' name='Who New Jersey Pays'>
+      <viewpoints>
+        <viewpoint name='Purchasing by agency' />
+        <viewpoint name='Agency share' />
+        <viewpoint name='Sector treemap' />
+        <viewpoint name='Vendor concentration' />
+        <viewpoint name='Top vendors bump' />
+        <viewpoint name='Agency by sector' />
+        <viewpoint name='Vendor lookup' />
+      </viewpoints>
+      <active id='-1' />
+      <simple-id uuid='{79D21A33-028D-4780-B7AC-8E9DA83E3512}' />
+    </window>
+    <window class='worksheet' name='Purchasing by agency'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{AD8904B8-3024-47CD-B5ED-7AF9ED2D8ED2}' />
+    </window>
+    <window class='worksheet' name='Agency share'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{2A6C70AF-7860-4E33-B883-8F064ACD7564}' />
+    </window>
+    <window class='worksheet' name='Sector treemap'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{2D955D92-3163-465E-82E9-9CE71B354718}' />
+    </window>
+    <window class='worksheet' name='Top vendors bump'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{03E54B45-6205-4E59-89DD-4450F61251E3}' />
+    </window>
+    <window class='worksheet' name='Vendor concentration'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{3A260C9D-A9FA-4E23-A145-2824F2B97F34}' />
+    </window>
+    <window class='worksheet' name='Agency by sector'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{2A08C71A-5DC6-40A6-BB63-4E2884C0CCA6}' />
+    </window>
+    <window class='worksheet' name='Vendor lookup'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{C943060F-F28B-4AFC-B608-6FA5F7E2F524}' />
+    </window>
+  </windows>
+</workbook>

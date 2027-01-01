@@ -1,0 +1,361 @@
+industry,year,jobs,size_rank
+Construction and mining,1990,150800,9
+Construction and mining,1991,125100,9
+Construction and mining,1992,114400,9
+Construction and mining,1993,118600,9
+Construction and mining,1994,124100,9
+Construction and mining,1995,125600,9
+Construction and mining,1996,127100,9
+Construction and mining,1997,134000,9
+Construction and mining,1998,138400,9
+Construction and mining,1999,145800,9
+Construction and mining,2000,151500,9
+Construction and mining,2001,160500,9
+Construction and mining,2002,164100,9
+Construction and mining,2003,162000,9
+Construction and mining,2004,167500,9
+Construction and mining,2005,170900,9
+Construction and mining,2006,176600,9
+Construction and mining,2007,173900,9
+Construction and mining,2008,166100,9
+Construction and mining,2009,140100,9
+Construction and mining,2010,130900,9
+Construction and mining,2011,131200,9
+Construction and mining,2012,131700,9
+Construction and mining,2013,138900,9
+Construction and mining,2014,143000,9
+Construction and mining,2015,149800,9
+Construction and mining,2016,154900,9
+Construction and mining,2017,157500,9
+Construction and mining,2018,159300,9
+Construction and mining,2019,162100,9
+Construction and mining,2020,153700,9
+Construction and mining,2021,159000,9
+Construction and mining,2022,165000,9
+Construction and mining,2023,167300,9
+Construction and mining,2024,166800,9
+Construction and mining,2025,167400,9
+Education and health,1990,361900,2
+Education and health,1991,373300,2
+Education and health,1992,385400,2
+Education and health,1993,397600,2
+Education and health,1994,410000,2
+Education and health,1995,422200,2
+Education and health,1996,432400,2
+Education and health,1997,448400,2
+Education and health,1998,462100,2
+Education and health,1999,476400,2
+Education and health,2000,490700,2
+Education and health,2001,499400,2
+Education and health,2002,520400,2
+Education and health,2003,530700,2
+Education and health,2004,538500,2
+Education and health,2005,550200,2
+Education and health,2006,559700,2
+Education and health,2007,570600,2
+Education and health,2008,580400,2
+Education and health,2009,587600,2
+Education and health,2010,590500,2
+Education and health,2011,595300,2
+Education and health,2012,609400,2
+Education and health,2013,622000,2
+Education and health,2014,634300,2
+Education and health,2015,646300,2
+Education and health,2016,660700,2
+Education and health,2017,679600,2
+Education and health,2018,691400,2
+Education and health,2019,704300,2
+Education and health,2020,654000,2
+Education and health,2021,680300,2
+Education and health,2022,709300,2
+Education and health,2023,742300,2
+Education and health,2024,774400,2
+Education and health,2025,801400,2
+Financial activities,1990,248300,6
+Financial activities,1991,238300,6
+Financial activities,1992,237000,6
+Financial activities,1993,238200,6
+Financial activities,1994,243300,6
+Financial activities,1995,242800,6
+Financial activities,1996,245100,6
+Financial activities,1997,252100,6
+Financial activities,1998,261900,6
+Financial activities,1999,271900,6
+Financial activities,2000,276700,6
+Financial activities,2001,275300,6
+Financial activities,2002,275100,6
+Financial activities,2003,276800,6
+Financial activities,2004,278200,6
+Financial activities,2005,282100,6
+Financial activities,2006,283000,6
+Financial activities,2007,279900,6
+Financial activities,2008,272600,6
+Financial activities,2009,257800,6
+Financial activities,2010,253300,6
+Financial activities,2011,251000,6
+Financial activities,2012,251200,6
+Financial activities,2013,254400,6
+Financial activities,2014,247600,6
+Financial activities,2015,247700,6
+Financial activities,2016,248900,6
+Financial activities,2017,253800,6
+Financial activities,2018,255500,6
+Financial activities,2019,255300,6
+Financial activities,2020,247800,6
+Financial activities,2021,255000,6
+Financial activities,2022,263700,6
+Financial activities,2023,269200,6
+Financial activities,2024,269700,6
+Financial activities,2025,270100,6
+Government,1990,584400,4
+Government,1991,578900,4
+Government,1992,578700,4
+Government,1993,577200,4
+Government,1994,579600,4
+Government,1995,579400,4
+Government,1996,576100,4
+Government,1997,575500,4
+Government,1998,576900,4
+Government,1999,582700,4
+Government,2000,593800,4
+Government,2001,614600,4
+Government,2002,622600,4
+Government,2003,631100,4
+Government,2004,642900,4
+Government,2005,650900,4
+Government,2006,656600,4
+Government,2007,656400,4
+Government,2008,658100,4
+Government,2009,661100,4
+Government,2010,648100,4
+Government,2011,626600,4
+Government,2012,623500,4
+Government,2013,623200,4
+Government,2014,624400,4
+Government,2015,618400,4
+Government,2016,617200,4
+Government,2017,617900,4
+Government,2018,617800,4
+Government,2019,620800,4
+Government,2020,593700,4
+Government,2021,589500,4
+Government,2022,599200,4
+Government,2023,608900,4
+Government,2024,619900,4
+Government,2025,623800,4
+Information,1990,120400,10
+Information,1991,115100,10
+Information,1992,113400,10
+Information,1993,111500,10
+Information,1994,114400,10
+Information,1995,119000,10
+Information,1996,116700,10
+Information,1997,121600,10
+Information,1998,117900,10
+Information,1999,121900,10
+Information,2000,125600,10
+Information,2001,125000,10
+Information,2002,111800,10
+Information,2003,100600,10
+Information,2004,96500,10
+Information,2005,95500,10
+Information,2006,95700,10
+Information,2007,94200,10
+Information,2008,89600,10
+Information,2009,82500,10
+Information,2010,77400,10
+Information,2011,74600,10
+Information,2012,75000,10
+Information,2013,74500,10
+Information,2014,75700,10
+Information,2015,74700,10
+Information,2016,73300,10
+Information,2017,72600,10
+Information,2018,71100,10
+Information,2019,69000,10
+Information,2020,67500,10
+Information,2021,70400,10
+Information,2022,76600,10
+Information,2023,78400,10
+Information,2024,77300,10
+Information,2025,76100,10
+Leisure and hospitality,1990,269900,5
+Leisure and hospitality,1991,259300,5
+Leisure and hospitality,1992,259100,5
+Leisure and hospitality,1993,262900,5
+Leisure and hospitality,1994,268500,5
+Leisure and hospitality,1995,275300,5
+Leisure and hospitality,1996,279600,5
+Leisure and hospitality,1997,286200,5
+Leisure and hospitality,1998,294200,5
+Leisure and hospitality,1999,300000,5
+Leisure and hospitality,2000,303300,5
+Leisure and hospitality,2001,304200,5
+Leisure and hospitality,2002,311000,5
+Leisure and hospitality,2003,321400,5
+Leisure and hospitality,2004,325500,5
+Leisure and hospitality,2005,333400,5
+Leisure and hospitality,2006,338500,5
+Leisure and hospitality,2007,340000,5
+Leisure and hospitality,2008,342000,5
+Leisure and hospitality,2009,334500,5
+Leisure and hospitality,2010,334200,5
+Leisure and hospitality,2011,335800,5
+Leisure and hospitality,2012,346000,5
+Leisure and hospitality,2013,353000,5
+Leisure and hospitality,2014,356900,5
+Leisure and hospitality,2015,360100,5
+Leisure and hospitality,2016,369800,5
+Leisure and hospitality,2017,376300,5
+Leisure and hospitality,2018,387600,5
+Leisure and hospitality,2019,394500,5
+Leisure and hospitality,2020,283800,5
+Leisure and hospitality,2021,330800,5
+Leisure and hospitality,2022,377500,5
+Leisure and hospitality,2023,398400,5
+Leisure and hospitality,2024,406700,5
+Leisure and hospitality,2025,407900,5
+Manufacturing,1990,529100,7
+Manufacturing,1991,496900,7
+Manufacturing,1992,471700,7
+Manufacturing,1993,459700,7
+Manufacturing,1994,451800,7
+Manufacturing,1995,443500,7
+Manufacturing,1996,431400,7
+Manufacturing,1997,428500,7
+Manufacturing,1998,428100,7
+Manufacturing,1999,421300,7
+Manufacturing,2000,420500,7
+Manufacturing,2001,400100,7
+Manufacturing,2002,366200,7
+Manufacturing,2003,349200,7
+Manufacturing,2004,337000,7
+Manufacturing,2005,329100,7
+Manufacturing,2006,322500,7
+Manufacturing,2007,310000,7
+Manufacturing,2008,297000,7
+Manufacturing,2009,262600,7
+Manufacturing,2010,253900,7
+Manufacturing,2011,248800,7
+Manufacturing,2012,243000,7
+Manufacturing,2013,240900,7
+Manufacturing,2014,241000,7
+Manufacturing,2015,241100,7
+Manufacturing,2016,244500,7
+Manufacturing,2017,247100,7
+Manufacturing,2018,250000,7
+Manufacturing,2019,251500,7
+Manufacturing,2020,238300,7
+Manufacturing,2021,241400,7
+Manufacturing,2022,250700,7
+Manufacturing,2023,254500,7
+Manufacturing,2024,254900,7
+Manufacturing,2025,252000,7
+Other services,1990,119800,8
+Other services,1991,115600,8
+Other services,1992,116100,8
+Other services,1993,118700,8
+Other services,1994,120800,8
+Other services,1995,123000,8
+Other services,1996,127500,8
+Other services,1997,129500,8
+Other services,1998,132800,8
+Other services,1999,138300,8
+Other services,2000,142800,8
+Other services,2001,144500,8
+Other services,2002,148800,8
+Other services,2003,153100,8
+Other services,2004,154700,8
+Other services,2005,158400,8
+Other services,2006,160900,8
+Other services,2007,164100,8
+Other services,2008,165000,8
+Other services,2009,161900,8
+Other services,2010,161100,8
+Other services,2011,161600,8
+Other services,2012,164600,8
+Other services,2013,166200,8
+Other services,2014,168300,8
+Other services,2015,168800,8
+Other services,2016,171300,8
+Other services,2017,170400,8
+Other services,2018,171300,8
+Other services,2019,172600,8
+Other services,2020,143300,8
+Other services,2021,152900,8
+Other services,2022,165100,8
+Other services,2023,170800,8
+Other services,2024,171900,8
+Other services,2025,168900,8
+Professional and business,1990,442200,3
+Professional and business,1991,425100,3
+Professional and business,1992,422900,3
+Professional and business,1993,446300,3
+Professional and business,1994,455700,3
+Professional and business,1995,470600,3
+Professional and business,1996,495800,3
+Professional and business,1997,529300,3
+Professional and business,1998,560200,3
+Professional and business,1999,585400,3
+Professional and business,2000,605100,3
+Professional and business,2001,599400,3
+Professional and business,2002,588100,3
+Professional and business,2003,585500,3
+Professional and business,2004,591400,3
+Professional and business,2005,599300,3
+Professional and business,2006,611600,3
+Professional and business,2007,623700,3
+Professional and business,2008,623800,3
+Professional and business,2009,593800,3
+Professional and business,2010,594700,3
+Professional and business,2011,610600,3
+Professional and business,2012,626200,3
+Professional and business,2013,638500,3
+Professional and business,2014,642700,3
+Professional and business,2015,654900,3
+Professional and business,2016,668800,3
+Professional and business,2017,674900,3
+Professional and business,2018,679700,3
+Professional and business,2019,685800,3
+Professional and business,2020,650100,3
+Professional and business,2021,692000,3
+Professional and business,2022,723900,3
+Professional and business,2023,718800,3
+Professional and business,2024,710600,3
+Professional and business,2025,710600,3
+"Trade, transport, utilities",1990,829700,1
+"Trade, transport, utilities",1991,790700,1
+"Trade, transport, utilities",1992,777100,1
+"Trade, transport, utilities",1993,778800,1
+"Trade, transport, utilities",1994,799800,1
+"Trade, transport, utilities",1995,813600,1
+"Trade, transport, utilities",1996,820400,1
+"Trade, transport, utilities",1997,831700,1
+"Trade, transport, utilities",1998,844700,1
+"Trade, transport, utilities",1999,870900,1
+"Trade, transport, utilities",2000,896100,1
+"Trade, transport, utilities",2001,887700,1
+"Trade, transport, utilities",2002,879700,1
+"Trade, transport, utilities",2003,872100,1
+"Trade, transport, utilities",2004,871100,1
+"Trade, transport, utilities",2005,874200,1
+"Trade, transport, utilities",2006,871200,1
+"Trade, transport, utilities",2007,870200,1
+"Trade, transport, utilities",2008,857600,1
+"Trade, transport, utilities",2009,815000,1
+"Trade, transport, utilities",2010,805800,1
+"Trade, transport, utilities",2011,812200,1
+"Trade, transport, utilities",2012,819100,1
+"Trade, transport, utilities",2013,823100,1
+"Trade, transport, utilities",2014,832500,1
+"Trade, transport, utilities",2015,847700,1
+"Trade, transport, utilities",2016,860100,1
+"Trade, transport, utilities",2017,875000,1
+"Trade, transport, utilities",2018,879100,1
+"Trade, transport, utilities",2019,882200,1
+"Trade, transport, utilities",2020,828400,1
+"Trade, transport, utilities",2021,866400,1
+"Trade, transport, utilities",2022,910600,1
+"Trade, transport, utilities",2023,908500,1
+"Trade, transport, utilities",2024,903600,1
+"Trade, transport, utilities",2025,898300,1

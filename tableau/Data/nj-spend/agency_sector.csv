@@ -1,0 +1,398 @@
+agency,sector,amount,log_amount,millions,agency_total,sector_total
+Agriculture,"Addressing, Copying, Mimeograph, and Duplicating Machine Supplies: Chemicals, Inks, Paper, Etc.",25840.44,4.4123,0.0,7479016.56,14966594.26
+Agriculture,"Building Maintenance, Installation and Repair Services",78.7,3.0,0.0,7479016.56,41657840.09
+Agriculture,Communications and Media Related Services,672349.41,5.8276,0.7,7479016.56,180584825.03
+Agriculture,Computer Hardware and Peripherals for Microcomputers,83013.31,4.9191,0.1,7479016.56,73790570.39
+Agriculture,"Computer Software for Microcomputers, Systems, Including Cloud-Based (Preprogrammed)",597593.72,5.7764,0.6,7479016.56,304273951.39
+Agriculture,Consulting Services,1486025.27,6.172,1.5,7479016.56,530296361.62
+Agriculture,"Data Processing, Computer, Programming, and Software Services",27704.17,4.4425,0.0,7479016.56,293716419.43
+Agriculture,Drugs and Pharmaceuticals,217.59,3.0,0.0,7479016.56,10937736.9
+Agriculture,"Equipment Maintenance and Repair Services for Computers, Office, Photographic, Radio and Television",2088.0,3.3197,0.0,7479016.56,34876575.93
+Agriculture,Financial Services,1298801.88,6.1135,1.3,7479016.56,130311288.51
+Agriculture,"Hospital, Surgical, and Medical Related Accessories and Sundry Items",163.44,3.0,0.0,7479016.56,34832615.61
+Agriculture,Management and Operation Services,4274.22,3.6309,0.0,7479016.56,101531717.23
+Agriculture,"Miscellaneous Services, No. 1 (Not Otherwise Classified)",4807.54,3.6819,0.0,7479016.56,25906025.1
+Agriculture,"Miscellaneous Services, No. 2 (Not Otherwise Classified)",772594.66,5.888,0.8,7479016.56,152995775.44
+Agriculture,"Office Machines, Equipment, and Accessories",27943.99,4.4463,0.0,7479016.56,13381525.9
+Agriculture,Real Property Rental or Lease,2291387.0,6.3601,2.3,7479016.56,15761840.02
+Banking and Insurance,Communications and Media Related Services,235.91,3.0,0.0,6800406.07,180584825.03
+Banking and Insurance,Computer Hardware and Peripherals for Microcomputers,225902.0,5.3539,0.2,6800406.07,73790570.39
+Banking and Insurance,"Computer Software for Microcomputers, Systems, Including Cloud-Based (Preprogrammed)",463273.81,5.6658,0.5,6800406.07,304273951.39
+Banking and Insurance,Consulting Services,1028412.12,6.0122,1.0,6800406.07,530296361.62
+Banking and Insurance,"Data Processing, Computer, Programming, and Software Services",44001.12,4.6435,0.0,6800406.07,293716419.43
+Banking and Insurance,"Equipment Maintenance and Repair Services for Computers, Office, Photographic, Radio and Television",388650.75,5.5896,0.4,6800406.07,34876575.93
+Banking and Insurance,Financial Services,4216347.03,6.6249,4.2,6800406.07,130311288.51
+Banking and Insurance,Furniture: Office,324.11,3.0,0.0,6800406.07,34106894.2
+Banking and Insurance,"Hospital, Surgical, and Medical Related Accessories and Sundry Items",136.5,3.0,0.0,6800406.07,34832615.61
+Banking and Insurance,Management and Operation Services,35427.79,4.5493,0.0,6800406.07,101531717.23
+Banking and Insurance,"Miscellaneous Services, No. 1 (Not Otherwise Classified)",50855.6,4.7063,0.1,6800406.07,25906025.1
+Banking and Insurance,"Miscellaneous Services, No. 2 (Not Otherwise Classified)",301256.09,5.4789,0.3,6800406.07,152995775.44
+Banking and Insurance,"Office Machines, Equipment, and Accessories",2223.22,3.347,0.0,6800406.07,13381525.9
+Children and Families,"Building Maintenance, Installation and Repair Services",491190.88,5.6913,0.5,561260180.25,41657840.09
+Children and Families,Communications and Media Related Services,2196482.31,6.3417,2.2,561260180.25,180584825.03
+Children and Families,Computer Hardware and Peripherals for Mainframes and Servers,7942.88,3.9,0.0,561260180.25,25257490.26
+Children and Families,Computer Hardware and Peripherals for Microcomputers,2087760.26,6.3197,2.1,561260180.25,73790570.39
+Children and Families,"Computer Software for Microcomputers, Systems, Including Cloud-Based (Preprogrammed)",10011304.86,7.0005,10.0,561260180.25,304273951.39
+Children and Families,Consulting Services,10805892.81,7.0337,10.8,561260180.25,530296361.62
+Children and Families,"Data Processing, Computer, Programming, and Software Services",7767379.26,6.8903,7.8,561260180.25,293716419.43
+Children and Families,Environmental and Ecological Services,10881.94,4.0367,0.0,561260180.25,36600228.11
+Children and Families,"Equipment Maintenance and Repair Services for Computers, Office, Photographic, Radio and Television",103486.24,5.0149,0.1,561260180.25,34876575.93
+Children and Families,Equipment Maintenance and Repair Services for General Equipment,49394.05,4.6937,0.0,561260180.25,12203160.15
+Children and Families,Financial Services,2732559.71,6.4366,2.7,561260180.25,130311288.51
+Children and Families,Furniture: Office,2709810.67,6.4329,2.7,561260180.25,34106894.2
+Children and Families,Health Related Services (See Class 952 for Human Services),1188245.88,6.0749,1.2,561260180.25,53205087.8
+Children and Families,"Hospital, Surgical, and Medical Related Accessories and Sundry Items",1913.0,3.2817,0.0,561260180.25,34832615.61
+Children and Families,Human Services,6459388.29,6.8102,6.5,561260180.25,25626323.74
+Children and Families,Management and Operation Services,2046188.57,6.3109,2.0,561260180.25,101531717.23
+Children and Families,"Miscellaneous Services, No. 1 (Not Otherwise Classified)",785045.56,5.8949,0.8,561260180.25,25906025.1
+Children and Families,"Miscellaneous Services, No. 2 (Not Otherwise Classified)",2593659.74,6.4139,2.6,561260180.25,152995775.44
+Children and Families,"Office Machines, Equipment, and Accessories",2302790.18,6.3623,2.3,561260180.25,13381525.9
+Children and Families,"Police, Correctional Facility and Security Access Equipment and Supplies",459.68,3.0,0.0,561260180.25,12906970.31
+Children and Families,Real Property Rental or Lease,10489512.12,7.0208,10.5,561260180.25,15761840.02
+Children and Families,"Security, Fire, Safety, and Emergency Services, Including Disaster Document Recovery",7886390.31,6.8969,7.9,561260180.25,53970587.8
+Children and Families,Social and Related Services,486644553.0,8.6872,486.6,561260180.25,571995558.0
+Community Affairs,"Addressing, Copying, Mimeograph, and Duplicating Machine Supplies: Chemicals, Inks, Paper, Etc.",2683.73,3.4287,0.0,59660178.28,14966594.26
+Community Affairs,"Building Maintenance, Installation and Repair Services",924.2,3.0,0.0,59660178.28,41657840.09
+Community Affairs,Communications and Media Related Services,4713.89,3.6734,0.0,59660178.28,180584825.03
+Community Affairs,Computer Hardware and Peripherals for Microcomputers,1245277.48,6.0953,1.2,59660178.28,73790570.39
+Community Affairs,"Computer Software for Microcomputers, Systems, Including Cloud-Based (Preprogrammed)",19666038.47,7.2937,19.7,59660178.28,304273951.39
+Community Affairs,Consulting Services,10432210.99,7.0184,10.4,59660178.28,530296361.62
+Community Affairs,"Data Processing, Computer, Programming, and Software Services",9540690.43,6.9796,9.5,59660178.28,293716419.43
+Community Affairs,Drugs and Pharmaceuticals,24.11,3.0,0.0,59660178.28,10937736.9
+Community Affairs,Educational and Training Services,24875.0,4.3958,0.0,59660178.28,44806008.72
+Community Affairs,"Engineering Services, Professional",2611313.0,6.4169,2.6,59660178.28,15543487.72
+Community Affairs,Environmental and Ecological Services,705000.0,5.8482,0.7,59660178.28,36600228.11
+Community Affairs,"Equipment Maintenance and Repair Services for Computers, Office, Photographic, Radio and Television",37213.21,4.5707,0.0,59660178.28,34876575.93
+Community Affairs,Financial Services,509449.68,5.7071,0.5,59660178.28,130311288.51
+Community Affairs,Furniture: Office,59843.63,4.777,0.1,59660178.28,34106894.2
+Community Affairs,"Hospital, Surgical, and Medical Related Accessories and Sundry Items",1576.98,3.1978,0.0,59660178.28,34832615.61
+Community Affairs,Management and Operation Services,127791.12,5.1065,0.1,59660178.28,101531717.23
+Community Affairs,"Miscellaneous Services, No. 1 (Not Otherwise Classified)",46920.73,4.6714,0.0,59660178.28,25906025.1
+Community Affairs,"Miscellaneous Services, No. 2 (Not Otherwise Classified)",13834294.21,7.141,13.8,59660178.28,152995775.44
+Community Affairs,"Office Machines, Equipment, and Accessories",180978.34,5.2576,0.2,59660178.28,13381525.9
+Community Affairs,"Police, Correctional Facility and Security Access Equipment and Supplies",96433.28,4.9842,0.1,59660178.28,12906970.31
+Corrections,"Addressing, Copying, Mimeograph, and Duplicating Machine Supplies: Chemicals, Inks, Paper, Etc.",28806.13,4.4595,0.0,63186061.58,14966594.26
+Corrections,"Automobiles, School Buses, Suvs, and Vans, Including Diesel, Gasoline, Electric, Hybrid, and All Oth",61104.0,4.7861,0.1,63186061.58,37545635.92
+Corrections,"Building Maintenance, Installation and Repair Services",3741837.1,6.5731,3.7,63186061.58,41657840.09
+Corrections,Communications and Media Related Services,1299448.73,6.1138,1.3,63186061.58,180584825.03
+Corrections,Computer Hardware and Peripherals for Mainframes and Servers,5589.34,3.7474,0.0,63186061.58,25257490.26
+Corrections,Computer Hardware and Peripherals for Microcomputers,962817.33,5.9835,1.0,63186061.58,73790570.39
+Corrections,"Computer Software for Microcomputers, Systems, Including Cloud-Based (Preprogrammed)",7358208.7,6.8668,7.4,63186061.58,304273951.39
+Corrections,"Data Processing, Computer, Programming, and Software Services",366886.84,5.5645,0.4,63186061.58,293716419.43
+Corrections,Drugs and Pharmaceuticals,775675.72,5.8897,0.8,63186061.58,10937736.9
+Corrections,"Engineering Services, Professional",1200.0,3.0792,0.0,63186061.58,15543487.72
+Corrections,"Equipment Maintenance and Repair Services for Computers, Office, Photographic, Radio and Television",77103.6,4.8871,0.1,63186061.58,34876575.93
+Corrections,Equipment Maintenance and Repair Services for General Equipment,936445.25,5.9715,0.9,63186061.58,12203160.15
+Corrections,Financial Services,1095637.59,6.0397,1.1,63186061.58,130311288.51
+Corrections,"Foods, Frozen",5466508.63,6.7377,5.5,63186061.58,17959683.57
+Corrections,Foods: Staple Grocery and Grocer's Miscellaneous Items,936799.26,5.9716,0.9,63186061.58,15621105.04
+Corrections,Furniture: Office,1309226.92,6.117,1.3,63186061.58,34106894.2
+Corrections,Health Related Services (See Class 952 for Human Services),1311116.52,6.1176,1.3,63186061.58,53205087.8
+Corrections,"Hospital, Surgical, and Medical Related Accessories and Sundry Items",160390.82,5.2052,0.2,63186061.58,34832615.61
+Corrections,Human Services,2619002.32,6.4181,2.6,63186061.58,25626323.74
+Corrections,Management and Operation Services,413616.49,5.6166,0.4,63186061.58,101531717.23
+Corrections,"Miscellaneous Services, No. 1 (Not Otherwise Classified)",759521.64,5.8805,0.8,63186061.58,25906025.1
+Corrections,"Miscellaneous Services, No. 2 (Not Otherwise Classified)",1325912.88,6.1225,1.3,63186061.58,152995775.44
+Corrections,"Office Machines, Equipment, and Accessories",1021792.54,6.0094,1.0,63186061.58,13381525.9
+Corrections,"Police, Correctional Facility and Security Access Equipment and Supplies",4012811.39,6.6034,4.0,63186061.58,12906970.31
+Corrections,"Security, Fire, Safety, and Emergency Services, Including Disaster Document Recovery",380851.44,5.5808,0.4,63186061.58,53970587.8
+Education,"Addressing, Copying, Mimeograph, and Duplicating Machine Supplies: Chemicals, Inks, Paper, Etc.",54879.77,4.7394,0.1,110306395.32,14966594.26
+Education,"Building Maintenance, Installation and Repair Services",565159.64,5.7522,0.6,110306395.32,41657840.09
+Education,Communications and Media Related Services,26280.0,4.4196,0.0,110306395.32,180584825.03
+Education,Computer Hardware and Peripherals for Mainframes and Servers,58220.0,4.7651,0.1,110306395.32,25257490.26
+Education,Computer Hardware and Peripherals for Microcomputers,440017.69,5.6435,0.4,110306395.32,73790570.39
+Education,"Computer Software for Microcomputers, Systems, Including Cloud-Based (Preprogrammed)",3180981.21,6.5026,3.2,110306395.32,304273951.39
+Education,Consulting Services,39693904.02,7.5987,39.7,110306395.32,530296361.62
+Education,"Data Processing, Computer, Programming, and Software Services",7042574.9,6.8477,7.0,110306395.32,293716419.43
+Education,Educational and Training Services,44139421.52,7.6448,44.1,110306395.32,44806008.72
+Education,"Equipment Maintenance and Repair Services for Computers, Office, Photographic, Radio and Television",6822.8,3.834,0.0,110306395.32,34876575.93
+Education,Financial Services,96477.72,4.9844,0.1,110306395.32,130311288.51
+Education,"Foods, Frozen",471.5,3.0,0.0,110306395.32,17959683.57
+Education,Foods: Staple Grocery and Grocer's Miscellaneous Items,943.5,3.0,0.0,110306395.32,15621105.04
+Education,Furniture: Office,152857.39,5.1843,0.2,110306395.32,34106894.2
+Education,Management and Operation Services,65062.34,4.8133,0.1,110306395.32,101531717.23
+Education,"Miscellaneous Services, No. 1 (Not Otherwise Classified)",6448631.13,6.8095,6.4,110306395.32,25906025.1
+Education,"Miscellaneous Services, No. 2 (Not Otherwise Classified)",521375.77,5.7172,0.5,110306395.32,152995775.44
+Education,"Office Machines, Equipment, and Accessories",135396.0,5.1316,0.1,110306395.32,13381525.9
+Education,"Security, Fire, Safety, and Emergency Services, Including Disaster Document Recovery",727855.88,5.862,0.7,110306395.32,53970587.8
+Environmental Protection,"Addressing, Copying, Mimeograph, and Duplicating Machine Supplies: Chemicals, Inks, Paper, Etc.",13587.66,4.1331,0.0,107287905.79,14966594.26
+Environmental Protection,"Automobiles, School Buses, Suvs, and Vans, Including Diesel, Gasoline, Electric, Hybrid, and All Oth",57810.36,4.762,0.1,107287905.79,37545635.92
+Environmental Protection,"Building Maintenance, Installation and Repair Services",1027341.16,6.0117,1.0,107287905.79,41657840.09
+Environmental Protection,Communications and Media Related Services,324303.51,5.511,0.3,107287905.79,180584825.03
+Environmental Protection,Computer Hardware and Peripherals for Mainframes and Servers,267573.78,5.4274,0.3,107287905.79,25257490.26
+Environmental Protection,Computer Hardware and Peripherals for Microcomputers,1657805.34,6.2195,1.7,107287905.79,73790570.39
+Environmental Protection,"Computer Software for Microcomputers, Systems, Including Cloud-Based (Preprogrammed)",5523429.42,6.7422,5.5,107287905.79,304273951.39
+Environmental Protection,Consulting Services,4378016.02,6.6413,4.4,107287905.79,530296361.62
+Environmental Protection,"Data Processing, Computer, Programming, and Software Services",600004.27,5.7782,0.6,107287905.79,293716419.43
+Environmental Protection,Drugs and Pharmaceuticals,1676.91,3.2245,0.0,107287905.79,10937736.9
+Environmental Protection,"Engineering Services, Professional",5939466.81,6.7737,5.9,107287905.79,15543487.72
+Environmental Protection,Environmental and Ecological Services,32115081.66,7.5067,32.1,107287905.79,36600228.11
+Environmental Protection,"Equipment Maintenance and Repair Services for Computers, Office, Photographic, Radio and Television",31759.22,4.5019,0.0,107287905.79,34876575.93
+Environmental Protection,Equipment Maintenance and Repair Services for General Equipment,202617.22,5.3067,0.2,107287905.79,12203160.15
+Environmental Protection,Financial Services,3907891.39,6.5919,3.9,107287905.79,130311288.51
+Environmental Protection,Furniture: Office,2473681.3,6.3933,2.5,107287905.79,34106894.2
+Environmental Protection,Health Related Services (See Class 952 for Human Services),55588.73,4.745,0.1,107287905.79,53205087.8
+Environmental Protection,"Hospital, Surgical, and Medical Related Accessories and Sundry Items",7946.21,3.9002,0.0,107287905.79,34832615.61
+Environmental Protection,Management and Operation Services,10494187.09,7.0209,10.5,107287905.79,101531717.23
+Environmental Protection,"Miscellaneous Services, No. 1 (Not Otherwise Classified)",761894.17,5.8819,0.8,107287905.79,25906025.1
+Environmental Protection,"Miscellaneous Services, No. 2 (Not Otherwise Classified)",18513593.66,7.2675,18.5,107287905.79,152995775.44
+Environmental Protection,"Office Machines, Equipment, and Accessories",510582.93,5.7081,0.5,107287905.79,13381525.9
+Environmental Protection,"Police, Correctional Facility and Security Access Equipment and Supplies",368002.39,5.5659,0.4,107287905.79,12906970.31
+Environmental Protection,"Security, Fire, Safety, and Emergency Services, Including Disaster Document Recovery",191685.4,5.2826,0.2,107287905.79,53970587.8
+Environmental Protection,"Trucks, Including, Diesel, Gasoline, Electric, Hybrid, and Alternative Fuel Units",11419.15,4.0576,0.0,107287905.79,24964619.24
+Health,"Addressing, Copying, Mimeograph, and Duplicating Machine Supplies: Chemicals, Inks, Paper, Etc.",285035.84,5.4549,0.3,165596470.32,14966594.26
+Health,"Automobiles, School Buses, Suvs, and Vans, Including Diesel, Gasoline, Electric, Hybrid, and All Oth",156444.35,5.1944,0.2,165596470.32,37545635.92
+Health,"Building Maintenance, Installation and Repair Services",3491855.41,6.5431,3.5,165596470.32,41657840.09
+Health,Communications and Media Related Services,2876500.58,6.4589,2.9,165596470.32,180584825.03
+Health,Computer Hardware and Peripherals for Mainframes and Servers,85418.16,4.9316,0.1,165596470.32,25257490.26
+Health,Computer Hardware and Peripherals for Microcomputers,2615913.3,6.4176,2.6,165596470.32,73790570.39
+Health,"Computer Software for Microcomputers, Systems, Including Cloud-Based (Preprogrammed)",15857654.79,7.2002,15.9,165596470.32,304273951.39
+Health,Consulting Services,30998944.2,7.4913,31.0,165596470.32,530296361.62
+Health,"Data Processing, Computer, Programming, and Software Services",6556559.23,6.8167,6.6,165596470.32,293716419.43
+Health,Drugs and Pharmaceuticals,957523.17,5.9811,1.0,165596470.32,10937736.9
+Health,Educational and Training Services,935.0,3.0,0.0,165596470.32,44806008.72
+Health,"Engineering Services, Professional",150843.39,5.1785,0.2,165596470.32,15543487.72
+Health,Environmental and Ecological Services,16651.32,4.2214,0.0,165596470.32,36600228.11
+Health,"Equipment Maintenance and Repair Services for Computers, Office, Photographic, Radio and Television",296314.34,5.4718,0.3,165596470.32,34876575.93
+Health,Equipment Maintenance and Repair Services for General Equipment,562370.92,5.75,0.6,165596470.32,12203160.15
+Health,Financial Services,2345869.24,6.3703,2.3,165596470.32,130311288.51
+Health,"Foods, Frozen",650877.33,5.8135,0.7,165596470.32,17959683.57
+Health,Foods: Staple Grocery and Grocer's Miscellaneous Items,1384794.94,6.1414,1.4,165596470.32,15621105.04
+Health,Furniture: Office,337431.56,5.5282,0.3,165596470.32,34106894.2
+Health,Health Related Services (See Class 952 for Human Services),4754935.91,6.6771,4.8,165596470.32,53205087.8
+Health,"Hospital, Surgical, and Medical Related Accessories and Sundry Items",449609.61,5.6528,0.4,165596470.32,34832615.61
+Health,Human Services,140320.8,5.1471,0.1,165596470.32,25626323.74
+Health,Management and Operation Services,952962.46,5.9791,1.0,165596470.32,101531717.23
+Health,"Miscellaneous Services, No. 1 (Not Otherwise Classified)",1833389.25,6.2633,1.8,165596470.32,25906025.1
+Health,"Miscellaneous Services, No. 2 (Not Otherwise Classified)",40443920.66,7.6069,40.4,165596470.32,152995775.44
+Health,"Office Machines, Equipment, and Accessories",782589.76,5.8935,0.8,165596470.32,13381525.9
+Health,"Police, Correctional Facility and Security Access Equipment and Supplies",54607.18,4.7372,0.1,165596470.32,12906970.31
+Health,"Security, Fire, Safety, and Emergency Services, Including Disaster Document Recovery",11234897.04,7.0506,11.2,165596470.32,53970587.8
+Health,Social and Related Services,1261928.0,6.101,1.3,165596470.32,571995558.0
+Human Services,"Addressing, Copying, Mimeograph, and Duplicating Machine Supplies: Chemicals, Inks, Paper, Etc.",86044.92,4.9347,0.1,625248128.03,14966594.26
+Human Services,"Building Maintenance, Installation and Repair Services",1457339.03,6.1636,1.5,625248128.03,41657840.09
+Human Services,Communications and Media Related Services,52710290.17,7.7219,52.7,625248128.03,180584825.03
+Human Services,Computer Hardware and Peripherals for Mainframes and Servers,8260.34,3.917,0.0,625248128.03,25257490.26
+Human Services,Computer Hardware and Peripherals for Microcomputers,2238761.58,6.35,2.2,625248128.03,73790570.39
+Human Services,"Computer Software for Microcomputers, Systems, Including Cloud-Based (Preprogrammed)",20227378.62,7.3059,20.2,625248128.03,304273951.39
+Human Services,Consulting Services,160074177.51,8.2043,160.1,625248128.03,530296361.62
+Human Services,"Data Processing, Computer, Programming, and Software Services",149283361.74,8.174,149.3,625248128.03,293716419.43
+Human Services,Drugs and Pharmaceuticals,8077023.32,6.9073,8.1,625248128.03,10937736.9
+Human Services,"Engineering Services, Professional",4526709.0,6.6558,4.5,625248128.03,15543487.72
+Human Services,"Equipment Maintenance and Repair Services for Computers, Office, Photographic, Radio and Television",170884.78,5.2327,0.2,625248128.03,34876575.93
+Human Services,Equipment Maintenance and Repair Services for General Equipment,957240.58,5.981,1.0,625248128.03,12203160.15
+Human Services,Financial Services,57334701.56,7.7584,57.3,625248128.03,130311288.51
+Human Services,"Foods, Frozen",371394.4,5.5698,0.4,625248128.03,17959683.57
+Human Services,Foods: Staple Grocery and Grocer's Miscellaneous Items,105412.41,5.0229,0.1,625248128.03,15621105.04
+Human Services,Furniture: Office,359066.84,5.5552,0.4,625248128.03,34106894.2
+Human Services,Health Related Services (See Class 952 for Human Services),15630850.62,7.194,15.6,625248128.03,53205087.8
+Human Services,"Hospital, Surgical, and Medical Related Accessories and Sundry Items",5327.78,3.7265,0.0,625248128.03,34832615.61
+Human Services,Human Services,3164803.39,6.5003,3.2,625248128.03,25626323.74
+Human Services,Management and Operation Services,1949293.49,6.2899,1.9,625248128.03,101531717.23
+Human Services,"Miscellaneous Services, No. 1 (Not Otherwise Classified)",8903002.78,6.9495,8.9,625248128.03,25906025.1
+Human Services,"Miscellaneous Services, No. 2 (Not Otherwise Classified)",34759156.91,7.5411,34.8,625248128.03,152995775.44
+Human Services,"Office Machines, Equipment, and Accessories",908755.19,5.9584,0.9,625248128.03,13381525.9
+Human Services,"Police, Correctional Facility and Security Access Equipment and Supplies",113009.12,5.0531,0.1,625248128.03,12906970.31
+Human Services,"Security, Fire, Safety, and Emergency Services, Including Disaster Document Recovery",3102107.44,6.4917,3.1,625248128.03,53970587.8
+Human Services,Social and Related Services,82984276.0,7.919,83.0,625248128.03,571995558.0
+Inter-Departmental Accounts,"Addressing, Copying, Mimeograph, and Duplicating Machine Supplies: Chemicals, Inks, Paper, Etc.",765.96,3.0,0.0,102079403.32,14966594.26
+Inter-Departmental Accounts,"Building Maintenance, Installation and Repair Services",12155213.19,7.0848,12.2,102079403.32,41657840.09
+Inter-Departmental Accounts,Communications and Media Related Services,55264489.6,7.7424,55.3,102079403.32,180584825.03
+Inter-Departmental Accounts,Computer Hardware and Peripherals for Microcomputers,907.39,3.0,0.0,102079403.32,73790570.39
+Inter-Departmental Accounts,"Computer Software for Microcomputers, Systems, Including Cloud-Based (Preprogrammed)",286558.65,5.4572,0.3,102079403.32,304273951.39
+Inter-Departmental Accounts,Consulting Services,7114612.11,6.8522,7.1,102079403.32,530296361.62
+Inter-Departmental Accounts,"Data Processing, Computer, Programming, and Software Services",65246.05,4.8146,0.1,102079403.32,293716419.43
+Inter-Departmental Accounts,Environmental and Ecological Services,728984.37,5.8627,0.7,102079403.32,36600228.11
+Inter-Departmental Accounts,Equipment Maintenance and Repair Services for General Equipment,936374.57,5.9714,0.9,102079403.32,12203160.15
+Inter-Departmental Accounts,Furniture: Office,532761.77,5.7265,0.5,102079403.32,34106894.2
+Inter-Departmental Accounts,Management and Operation Services,8724750.07,6.9408,8.7,102079403.32,101531717.23
+Inter-Departmental Accounts,"Miscellaneous Services, No. 2 (Not Otherwise Classified)",2900145.51,6.4624,2.9,102079403.32,152995775.44
+Inter-Departmental Accounts,"Office Machines, Equipment, and Accessories",1581.36,3.199,0.0,102079403.32,13381525.9
+Inter-Departmental Accounts,"Police, Correctional Facility and Security Access Equipment and Supplies",35568.72,4.5511,0.0,102079403.32,12906970.31
+Inter-Departmental Accounts,Real Property Rental or Lease,467700.0,5.67,0.5,102079403.32,15761840.02
+Inter-Departmental Accounts,"Security, Fire, Safety, and Emergency Services, Including Disaster Document Recovery",2103495.28,6.3229,2.1,102079403.32,53970587.8
+Judiciary,"Addressing, Copying, Mimeograph, and Duplicating Machine Supplies: Chemicals, Inks, Paper, Etc.",90444.69,4.9564,0.1,186533875.66,14966594.26
+Judiciary,"Automobiles, School Buses, Suvs, and Vans, Including Diesel, Gasoline, Electric, Hybrid, and All Oth",858774.91,5.9339,0.9,186533875.66,37545635.92
+Judiciary,"Building Maintenance, Installation and Repair Services",44709.0,4.6504,0.0,186533875.66,41657840.09
+Judiciary,Communications and Media Related Services,11666168.35,7.0669,11.7,186533875.66,180584825.03
+Judiciary,Computer Hardware and Peripherals for Mainframes and Servers,5076879.06,6.7056,5.1,186533875.66,25257490.26
+Judiciary,Computer Hardware and Peripherals for Microcomputers,22836134.53,7.3586,22.8,186533875.66,73790570.39
+Judiciary,"Computer Software for Microcomputers, Systems, Including Cloud-Based (Preprogrammed)",33828860.54,7.5293,33.8,186533875.66,304273951.39
+Judiciary,Consulting Services,47100793.34,7.673,47.1,186533875.66,530296361.62
+Judiciary,"Data Processing, Computer, Programming, and Software Services",16643796.51,7.2213,16.6,186533875.66,293716419.43
+Judiciary,Drugs and Pharmaceuticals,735030.26,5.8663,0.7,186533875.66,10937736.9
+Judiciary,Environmental and Ecological Services,4611.32,3.6638,0.0,186533875.66,36600228.11
+Judiciary,"Equipment Maintenance and Repair Services for Computers, Office, Photographic, Radio and Television",12249786.17,7.0881,12.2,186533875.66,34876575.93
+Judiciary,Equipment Maintenance and Repair Services for General Equipment,8925.65,3.9506,0.0,186533875.66,12203160.15
+Judiciary,Financial Services,8195519.56,6.9136,8.2,186533875.66,130311288.51
+Judiciary,Foods: Staple Grocery and Grocer's Miscellaneous Items,800.22,3.0,0.0,186533875.66,15621105.04
+Judiciary,Furniture: Office,13323192.03,7.1246,13.3,186533875.66,34106894.2
+Judiciary,"Hospital, Surgical, and Medical Related Accessories and Sundry Items",5441.27,3.7357,0.0,186533875.66,34832615.61
+Judiciary,Human Services,559553.82,5.7478,0.6,186533875.66,25626323.74
+Judiciary,Management and Operation Services,67885.49,4.8318,0.1,186533875.66,101531717.23
+Judiciary,"Miscellaneous Services, No. 1 (Not Otherwise Classified)",2392742.74,6.3789,2.4,186533875.66,25906025.1
+Judiciary,"Miscellaneous Services, No. 2 (Not Otherwise Classified)",145412.19,5.1626,0.1,186533875.66,152995775.44
+Judiciary,"Office Machines, Equipment, and Accessories",1999794.42,6.301,2.0,186533875.66,13381525.9
+Judiciary,"Police, Correctional Facility and Security Access Equipment and Supplies",399573.18,5.6016,0.4,186533875.66,12906970.31
+Judiciary,Real Property Rental or Lease,867420.0,5.9382,0.9,186533875.66,15761840.02
+Judiciary,"Security, Fire, Safety, and Emergency Services, Including Disaster Document Recovery",105450.59,5.023,0.1,186533875.66,53970587.8
+Labor,"Addressing, Copying, Mimeograph, and Duplicating Machine Supplies: Chemicals, Inks, Paper, Etc.",480809.43,5.682,0.5,75593926.14,14966594.26
+Labor,"Building Maintenance, Installation and Repair Services",16772.25,4.2246,0.0,75593926.14,41657840.09
+Labor,Communications and Media Related Services,110116.92,5.0419,0.1,75593926.14,180584825.03
+Labor,Computer Hardware and Peripherals for Microcomputers,2952852.85,6.4702,3.0,75593926.14,73790570.39
+Labor,"Computer Software for Microcomputers, Systems, Including Cloud-Based (Preprogrammed)",15052894.17,7.1776,15.1,75593926.14,304273951.39
+Labor,Consulting Services,28424098.31,7.4537,28.4,75593926.14,530296361.62
+Labor,"Data Processing, Computer, Programming, and Software Services",15177026.67,7.1812,15.2,75593926.14,293716419.43
+Labor,Drugs and Pharmaceuticals,14.43,3.0,0.0,75593926.14,10937736.9
+Labor,"Equipment Maintenance and Repair Services for Computers, Office, Photographic, Radio and Television",314177.58,5.4972,0.3,75593926.14,34876575.93
+Labor,Equipment Maintenance and Repair Services for General Equipment,56916.61,4.7552,0.1,75593926.14,12203160.15
+Labor,Financial Services,73976.97,4.8691,0.1,75593926.14,130311288.51
+Labor,Furniture: Office,80518.14,4.9059,0.1,75593926.14,34106894.2
+Labor,Health Related Services (See Class 952 for Human Services),6360.0,3.8035,0.0,75593926.14,53205087.8
+Labor,"Hospital, Surgical, and Medical Related Accessories and Sundry Items",324.29,3.0,0.0,75593926.14,34832615.61
+Labor,Management and Operation Services,610428.27,5.7856,0.6,75593926.14,101531717.23
+Labor,"Miscellaneous Services, No. 1 (Not Otherwise Classified)",605617.83,5.7822,0.6,75593926.14,25906025.1
+Labor,"Miscellaneous Services, No. 2 (Not Otherwise Classified)",4717181.77,6.6737,4.7,75593926.14,152995775.44
+Labor,"Office Machines, Equipment, and Accessories",267918.55,5.428,0.3,75593926.14,13381525.9
+Labor,Real Property Rental or Lease,144130.0,5.1588,0.1,75593926.14,15761840.02
+Labor,"Security, Fire, Safety, and Emergency Services, Including Disaster Document Recovery",5270191.31,6.7218,5.3,75593926.14,53970587.8
+Law and Public Safety,"Addressing, Copying, Mimeograph, and Duplicating Machine Supplies: Chemicals, Inks, Paper, Etc.",80964.85,4.9083,0.1,162592487.03,14966594.26
+Law and Public Safety,"Automobiles, School Buses, Suvs, and Vans, Including Diesel, Gasoline, Electric, Hybrid, and All Oth",659424.52,5.8192,0.7,162592487.03,37545635.92
+Law and Public Safety,"Building Maintenance, Installation and Repair Services",5451189.91,6.7365,5.5,162592487.03,41657840.09
+Law and Public Safety,Communications and Media Related Services,4139469.93,6.6169,4.1,162592487.03,180584825.03
+Law and Public Safety,Computer Hardware and Peripherals for Mainframes and Servers,1658951.43,6.2198,1.7,162592487.03,25257490.26
+Law and Public Safety,Computer Hardware and Peripherals for Microcomputers,4035631.73,6.6059,4.0,162592487.03,73790570.39
+Law and Public Safety,"Computer Software for Microcomputers, Systems, Including Cloud-Based (Preprogrammed)",30867610.03,7.4895,30.9,162592487.03,304273951.39
+Law and Public Safety,Consulting Services,4197909.35,6.623,4.2,162592487.03,530296361.62
+Law and Public Safety,"Data Processing, Computer, Programming, and Software Services",13651706.38,7.1352,13.7,162592487.03,293716419.43
+Law and Public Safety,Drugs and Pharmaceuticals,299996.2,5.4771,0.3,162592487.03,10937736.9
+Law and Public Safety,Educational and Training Services,522761.2,5.7183,0.5,162592487.03,44806008.72
+Law and Public Safety,"Engineering Services, Professional",1928.26,3.2852,0.0,162592487.03,15543487.72
+Law and Public Safety,Environmental and Ecological Services,86240.8,4.9357,0.1,162592487.03,36600228.11
+Law and Public Safety,"Equipment Maintenance and Repair Services for Computers, Office, Photographic, Radio and Television",300818.63,5.4783,0.3,162592487.03,34876575.93
+Law and Public Safety,Equipment Maintenance and Repair Services for General Equipment,971040.57,5.9872,1.0,162592487.03,12203160.15
+Law and Public Safety,Financial Services,2843857.84,6.4539,2.8,162592487.03,130311288.51
+Law and Public Safety,"Foods, Frozen",132897.74,5.1235,0.1,162592487.03,17959683.57
+Law and Public Safety,Foods: Staple Grocery and Grocer's Miscellaneous Items,410554.63,5.6134,0.4,162592487.03,15621105.04
+Law and Public Safety,Furniture: Office,3650706.45,6.5624,3.7,162592487.03,34106894.2
+Law and Public Safety,Health Related Services (See Class 952 for Human Services),29754.0,4.4735,0.0,162592487.03,53205087.8
+Law and Public Safety,"Hospital, Surgical, and Medical Related Accessories and Sundry Items",8252.63,3.9166,0.0,162592487.03,34832615.61
+Law and Public Safety,Human Services,119194.5,5.0763,0.1,162592487.03,25626323.74
+Law and Public Safety,Management and Operation Services,311730.38,5.4938,0.3,162592487.03,101531717.23
+Law and Public Safety,"Miscellaneous Services, No. 1 (Not Otherwise Classified)",1868165.42,6.2714,1.9,162592487.03,25906025.1
+Law and Public Safety,"Miscellaneous Services, No. 2 (Not Otherwise Classified)",17975686.68,7.2547,18.0,162592487.03,152995775.44
+Law and Public Safety,"Office Machines, Equipment, and Accessories",2425286.39,6.3848,2.4,162592487.03,13381525.9
+Law and Public Safety,"Police, Correctional Facility and Security Access Equipment and Supplies",7344027.23,6.8659,7.3,162592487.03,12906970.31
+Law and Public Safety,Real Property Rental or Lease,736906.33,5.8674,0.7,162592487.03,15761840.02
+Law and Public Safety,"Security, Fire, Safety, and Emergency Services, Including Disaster Document Recovery",9992522.95,6.9997,10.0,162592487.03,53970587.8
+Law and Public Safety,Social and Related Services,1104801.0,6.0433,1.1,162592487.03,571995558.0
+Legislature,"Automobiles, School Buses, Suvs, and Vans, Including Diesel, Gasoline, Electric, Hybrid, and All Oth",74352.0,4.8713,0.1,7673661.2,37545635.92
+Legislature,"Building Maintenance, Installation and Repair Services",1085726.49,6.0357,1.1,7673661.2,41657840.09
+Legislature,Communications and Media Related Services,275000.0,5.4393,0.3,7673661.2,180584825.03
+Legislature,Computer Hardware and Peripherals for Mainframes and Servers,189966.0,5.2787,0.2,7673661.2,25257490.26
+Legislature,Computer Hardware and Peripherals for Microcomputers,549903.54,5.7403,0.5,7673661.2,73790570.39
+Legislature,"Computer Software for Microcomputers, Systems, Including Cloud-Based (Preprogrammed)",2153825.76,6.3332,2.2,7673661.2,304273951.39
+Legislature,"Data Processing, Computer, Programming, and Software Services",24408.0,4.3875,0.0,7673661.2,293716419.43
+Legislature,"Engineering Services, Professional",1840.51,3.2649,0.0,7673661.2,15543487.72
+Legislature,Equipment Maintenance and Repair Services for General Equipment,1056373.09,6.0238,1.1,7673661.2,12203160.15
+Legislature,Financial Services,162496.9,5.2108,0.2,7673661.2,130311288.51
+Legislature,Furniture: Office,483039.34,5.684,0.5,7673661.2,34106894.2
+Legislature,"Miscellaneous Services, No. 1 (Not Otherwise Classified)",91312.5,4.9605,0.1,7673661.2,25906025.1
+Legislature,"Miscellaneous Services, No. 2 (Not Otherwise Classified)",809455.71,5.9082,0.8,7673661.2,152995775.44
+Legislature,"Office Machines, Equipment, and Accessories",221984.95,5.3463,0.2,7673661.2,13381525.9
+Legislature,"Police, Correctional Facility and Security Access Equipment and Supplies",1558.35,3.1927,0.0,7673661.2,12906970.31
+Military and Veterans Affairs,"Addressing, Copying, Mimeograph, and Duplicating Machine Supplies: Chemicals, Inks, Paper, Etc.",100646.79,5.0028,0.1,34993652.12,14966594.26
+Military and Veterans Affairs,"Building Maintenance, Installation and Repair Services",4078324.45,6.6105,4.1,34993652.12,41657840.09
+Military and Veterans Affairs,Communications and Media Related Services,157745.93,5.198,0.2,34993652.12,180584825.03
+Military and Veterans Affairs,Computer Hardware and Peripherals for Microcomputers,444674.64,5.648,0.4,34993652.12,73790570.39
+Military and Veterans Affairs,"Computer Software for Microcomputers, Systems, Including Cloud-Based (Preprogrammed)",1350578.51,6.1305,1.4,34993652.12,304273951.39
+Military and Veterans Affairs,Consulting Services,1369068.34,6.1364,1.4,34993652.12,530296361.62
+Military and Veterans Affairs,"Data Processing, Computer, Programming, and Software Services",53923.74,4.7318,0.1,34993652.12,293716419.43
+Military and Veterans Affairs,Drugs and Pharmaceuticals,33007.44,4.5186,0.0,34993652.12,10937736.9
+Military and Veterans Affairs,"Engineering Services, Professional",97171.0,4.9875,0.1,34993652.12,15543487.72
+Military and Veterans Affairs,Environmental and Ecological Services,1389240.24,6.1428,1.4,34993652.12,36600228.11
+Military and Veterans Affairs,"Equipment Maintenance and Repair Services for Computers, Office, Photographic, Radio and Television",38637.41,4.587,0.0,34993652.12,34876575.93
+Military and Veterans Affairs,Equipment Maintenance and Repair Services for General Equipment,626749.39,5.7971,0.6,34993652.12,12203160.15
+Military and Veterans Affairs,Financial Services,1424516.21,6.1537,1.4,34993652.12,130311288.51
+Military and Veterans Affairs,"Foods, Frozen",401273.37,5.6034,0.4,34993652.12,17959683.57
+Military and Veterans Affairs,Foods: Staple Grocery and Grocer's Miscellaneous Items,303883.62,5.4827,0.3,34993652.12,15621105.04
+Military and Veterans Affairs,Furniture: Office,600059.17,5.7782,0.6,34993652.12,34106894.2
+Military and Veterans Affairs,Health Related Services (See Class 952 for Human Services),4657933.16,6.6682,4.7,34993652.12,53205087.8
+Military and Veterans Affairs,"Hospital, Surgical, and Medical Related Accessories and Sundry Items",21533.06,4.3331,0.0,34993652.12,34832615.61
+Military and Veterans Affairs,Human Services,1280125.87,6.1073,1.3,34993652.12,25626323.74
+Military and Veterans Affairs,Management and Operation Services,237804.13,5.3762,0.2,34993652.12,101531717.23
+Military and Veterans Affairs,"Miscellaneous Services, No. 1 (Not Otherwise Classified)",299031.52,5.4757,0.3,34993652.12,25906025.1
+Military and Veterans Affairs,"Miscellaneous Services, No. 2 (Not Otherwise Classified)",2909799.06,6.4639,2.9,34993652.12,152995775.44
+Military and Veterans Affairs,"Office Machines, Equipment, and Accessories",311667.41,5.4937,0.3,34993652.12,13381525.9
+Military and Veterans Affairs,"Police, Correctional Facility and Security Access Equipment and Supplies",18452.74,4.2661,0.0,34993652.12,12906970.31
+Military and Veterans Affairs,"Security, Fire, Safety, and Emergency Services, Including Disaster Document Recovery",2081950.42,6.3185,2.1,34993652.12,53970587.8
+Military and Veterans Affairs,"Trucks, Including, Diesel, Gasoline, Electric, Hybrid, and Alternative Fuel Units",1716.12,3.2345,0.0,34993652.12,24964619.24
+State,"Building Maintenance, Installation and Repair Services",5855.66,3.7676,0.0,18789610.23,41657840.09
+State,Communications and Media Related Services,12193009.52,7.0861,12.2,18789610.23,180584825.03
+State,Computer Hardware and Peripherals for Mainframes and Servers,3510.0,3.5453,0.0,18789610.23,25257490.26
+State,"Computer Software for Microcomputers, Systems, Including Cloud-Based (Preprogrammed)",477010.34,5.6785,0.5,18789610.23,304273951.39
+State,"Data Processing, Computer, Programming, and Software Services",4199938.39,6.6232,4.2,18789610.23,293716419.43
+State,Drugs and Pharmaceuticals,980.7,3.0,0.0,18789610.23,10937736.9
+State,"Equipment Maintenance and Repair Services for Computers, Office, Photographic, Radio and Television",4640.69,3.6666,0.0,18789610.23,34876575.93
+State,Financial Services,194592.17,5.2891,0.2,18789610.23,130311288.51
+State,"Hospital, Surgical, and Medical Related Accessories and Sundry Items",183.6,3.0,0.0,18789610.23,34832615.61
+State,Management and Operation Services,4701.34,3.6722,0.0,18789610.23,101531717.23
+State,"Miscellaneous Services, No. 1 (Not Otherwise Classified)",158969.75,5.2013,0.2,18789610.23,25906025.1
+State,"Miscellaneous Services, No. 2 (Not Otherwise Classified)",1062158.58,6.0262,1.1,18789610.23,152995775.44
+State,"Office Machines, Equipment, and Accessories",53805.49,4.7308,0.1,18789610.23,13381525.9
+Transportation,"Addressing, Copying, Mimeograph, and Duplicating Machine Supplies: Chemicals, Inks, Paper, Etc.",42862.55,4.6321,0.0,223316512.56,14966594.26
+Transportation,"Building Maintenance, Installation and Repair Services",5981880.42,6.7768,6.0,223316512.56,41657840.09
+Transportation,Communications and Media Related Services,3440193.92,6.5366,3.4,223316512.56,180584825.03
+Transportation,Computer Hardware and Peripherals for Mainframes and Servers,178200.0,5.2509,0.2,223316512.56,25257490.26
+Transportation,Computer Hardware and Peripherals for Microcomputers,7984171.53,6.9022,8.0,223316512.56,73790570.39
+Transportation,"Computer Software for Microcomputers, Systems, Including Cloud-Based (Preprogrammed)",20134301.6,7.3039,20.1,223316512.56,304273951.39
+Transportation,Consulting Services,19124148.15,7.2816,19.1,223316512.56,530296361.62
+Transportation,"Data Processing, Computer, Programming, and Software Services",3804713.45,6.5803,3.8,223316512.56,293716419.43
+Transportation,Drugs and Pharmaceuticals,2062.4,3.3144,0.0,223316512.56,10937736.9
+Transportation,"Engineering Services, Professional",1648683.2,6.2171,1.6,223316512.56,15543487.72
+Transportation,Environmental and Ecological Services,1501784.14,6.1766,1.5,223316512.56,36600228.11
+Transportation,"Equipment Maintenance and Repair Services for Computers, Office, Photographic, Radio and Television",7476573.5,6.8737,7.5,223316512.56,34876575.93
+Transportation,Equipment Maintenance and Repair Services for General Equipment,3593325.56,6.5555,3.6,223316512.56,12203160.15
+Transportation,Financial Services,7919025.47,6.8987,7.9,223316512.56,130311288.51
+Transportation,Furniture: Office,6433510.61,6.8084,6.4,223316512.56,34106894.2
+Transportation,Health Related Services (See Class 952 for Human Services),35531.5,4.5506,0.0,223316512.56,53205087.8
+Transportation,"Hospital, Surgical, and Medical Related Accessories and Sundry Items",33741.06,4.5282,0.0,223316512.56,34832615.61
+Transportation,Human Services,153934.75,5.1873,0.2,223316512.56,25626323.74
+Transportation,Management and Operation Services,66742282.95,7.8244,66.7,223316512.56,101531717.23
+Transportation,"Miscellaneous Services, No. 1 (Not Otherwise Classified)",294813.85,5.4695,0.3,223316512.56,25906025.1
+Transportation,"Miscellaneous Services, No. 2 (Not Otherwise Classified)",1298024.99,6.1133,1.3,223316512.56,152995775.44
+Transportation,"Office Machines, Equipment, and Accessories",1189897.36,6.0755,1.2,223316512.56,13381525.9
+Transportation,"Police, Correctional Facility and Security Access Equipment and Supplies",124858.37,5.0964,0.1,223316512.56,12906970.31
+Transportation,Real Property Rental or Lease,319200.0,5.5041,0.3,223316512.56,15761840.02
+Transportation,"Security, Fire, Safety, and Emergency Services, Including Disaster Document Recovery",9559466.5,6.9804,9.6,223316512.56,53970587.8
+Transportation,"Trucks, Including, Diesel, Gasoline, Electric, Hybrid, and Alternative Fuel Units",1081859.0,6.0342,1.1,223316512.56,24964619.24
+Treasury,"Addressing, Copying, Mimeograph, and Duplicating Machine Supplies: Chemicals, Inks, Paper, Etc.",13673221.5,7.1359,13.7,722426557.45,14966594.26
+Treasury,"Automobiles, School Buses, Suvs, and Vans, Including Diesel, Gasoline, Electric, Hybrid, and All Oth",35677725.78,7.5524,35.7,722426557.45,37545635.92
+Treasury,"Building Maintenance, Installation and Repair Services",2062442.6,6.3144,2.1,722426557.45,41657840.09
+Treasury,Communications and Media Related Services,33228026.35,7.5215,33.2,722426557.45,180584825.03
+Treasury,Computer Hardware and Peripherals for Mainframes and Servers,17716979.27,7.2484,17.7,722426557.45,25257490.26
+Treasury,Computer Hardware and Peripherals for Microcomputers,23429025.89,7.3698,23.4,722426557.45,73790570.39
+Treasury,"Computer Software for Microcomputers, Systems, Including Cloud-Based (Preprogrammed)",117236448.19,8.0691,117.2,722426557.45,304273951.39
+Treasury,Consulting Services,164068149.08,8.215,164.1,722426557.45,530296361.62
+Treasury,"Data Processing, Computer, Programming, and Software Services",58866498.28,7.7699,58.9,722426557.45,293716419.43
+Treasury,Drugs and Pharmaceuticals,54504.65,4.7364,0.1,722426557.45,10937736.9
+Treasury,Educational and Training Services,118016.0,5.0719,0.1,722426557.45,44806008.72
+Treasury,"Engineering Services, Professional",564332.55,5.7515,0.6,722426557.45,15543487.72
+Treasury,Environmental and Ecological Services,41752.32,4.6207,0.0,722426557.45,36600228.11
+Treasury,"Equipment Maintenance and Repair Services for Computers, Office, Photographic, Radio and Television",13377619.01,7.1264,13.4,722426557.45,34876575.93
+Treasury,Equipment Maintenance and Repair Services for General Equipment,2245386.69,6.3513,2.2,722426557.45,12203160.15
+Treasury,Financial Services,35959567.59,7.5558,36.0,722426557.45,130311288.51
+Treasury,"Foods, Frozen",10936260.6,7.0389,10.9,722426557.45,17959683.57
+Treasury,Foods: Staple Grocery and Grocer's Miscellaneous Items,12477916.46,7.0961,12.5,722426557.45,15621105.04
+Treasury,Furniture: Office,1600864.27,6.2044,1.6,722426557.45,34106894.2
+Treasury,Health Related Services (See Class 952 for Human Services),25534771.48,7.4071,25.5,722426557.45,53205087.8
+Treasury,"Hospital, Surgical, and Medical Related Accessories and Sundry Items",34136075.36,7.5332,34.1,722426557.45,34832615.61
+Treasury,Human Services,11130000.0,7.0465,11.1,722426557.45,25626323.74
+Treasury,Management and Operation Services,8743331.03,6.9417,8.7,722426557.45,101531717.23
+Treasury,"Miscellaneous Services, No. 1 (Not Otherwise Classified)",601303.09,5.7791,0.6,722426557.45,25906025.1
+Treasury,"Miscellaneous Services, No. 2 (Not Otherwise Classified)",8112146.37,6.9091,8.1,722426557.45,152995775.44
+Treasury,"Office Machines, Equipment, and Accessories",1036537.82,6.0156,1.0,722426557.45,13381525.9
+Treasury,"Police, Correctional Facility and Security Access Equipment and Supplies",337608.68,5.5284,0.3,722426557.45,12906970.31
+Treasury,Real Property Rental or Lease,445584.57,5.6489,0.4,722426557.45,15761840.02
+Treasury,"Security, Fire, Safety, and Emergency Services, Including Disaster Document Recovery",1333723.24,6.1251,1.3,722426557.45,53970587.8
+Treasury,"Trucks, Including, Diesel, Gasoline, Electric, Hybrid, and Alternative Fuel Units",23869624.97,7.3778,23.9,722426557.45,24964619.24

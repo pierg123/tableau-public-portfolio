@@ -1,0 +1,445 @@
+agency,fiscal_year,amount
+Agriculture,2004,4373221.0
+Agriculture,2005,6168557.0
+Agriculture,2006,6802328.0
+Agriculture,2007,6075281.0
+Agriculture,2008,4746062.0
+Agriculture,2009,3966295.0
+Agriculture,2010,3704335.0
+Agriculture,2011,4237685.0
+Agriculture,2012,3413846.0
+Agriculture,2013,4474555.0
+Agriculture,2014,5129959.0
+Agriculture,2015,5597391.0
+Agriculture,2016,4947629.74
+Agriculture,2017,5916112.07
+Agriculture,2018,3756948.0
+Agriculture,2019,6994544.76
+Agriculture,2020,9622440.07
+Agriculture,2021,8637489.04
+Agriculture,2022,8103995.07
+Agriculture,2023,7990022.52
+Agriculture,2024,6323559.04
+Agriculture,2025,7479016.56
+Agriculture,2026,3953440.08
+Banking and Insurance,2004,2424851.0
+Banking and Insurance,2005,1254194.0
+Banking and Insurance,2006,1164962.0
+Banking and Insurance,2007,1571027.0
+Banking and Insurance,2008,1762546.0
+Banking and Insurance,2009,1194952.0
+Banking and Insurance,2010,966106.0
+Banking and Insurance,2011,1436241.0
+Banking and Insurance,2012,3826507.0
+Banking and Insurance,2013,1455168.0
+Banking and Insurance,2014,1802539.0
+Banking and Insurance,2015,2168562.0
+Banking and Insurance,2016,1780662.77
+Banking and Insurance,2017,1968582.86
+Banking and Insurance,2018,2209463.0
+Banking and Insurance,2019,2985995.38
+Banking and Insurance,2020,3255230.0
+Banking and Insurance,2021,3287130.38
+Banking and Insurance,2022,1761881.14
+Banking and Insurance,2023,4505764.8
+Banking and Insurance,2024,3790279.65
+Banking and Insurance,2025,6800406.07
+Banking and Insurance,2026,2661137.12
+Children and Families,2007,354698733.0
+Children and Families,2008,386859122.0
+Children and Families,2009,373790195.0
+Children and Families,2010,392184115.0
+Children and Families,2011,335948855.0
+Children and Families,2012,327867678.0
+Children and Families,2013,366696980.0
+Children and Families,2014,405274400.0
+Children and Families,2015,395635681.0
+Children and Families,2016,376564628.13
+Children and Families,2017,365591340.4
+Children and Families,2018,364846743.0
+Children and Families,2019,369283740.97
+Children and Families,2020,377333136.93
+Children and Families,2021,366961536.58
+Children and Families,2022,390769741.22
+Children and Families,2023,451598975.11
+Children and Families,2024,531595151.49
+Children and Families,2025,561260180.25
+Children and Families,2026,542932157.97
+Community Affairs,2004,6422370.0
+Community Affairs,2005,8155269.0
+Community Affairs,2006,10451455.0
+Community Affairs,2007,12083959.0
+Community Affairs,2008,10205413.0
+Community Affairs,2009,11582043.0
+Community Affairs,2010,10343254.0
+Community Affairs,2011,10884380.0
+Community Affairs,2012,10496402.0
+Community Affairs,2013,20575477.0
+Community Affairs,2014,160559133.0
+Community Affairs,2015,137659725.0
+Community Affairs,2016,116051803.92
+Community Affairs,2017,74474410.79
+Community Affairs,2018,55993175.0
+Community Affairs,2019,53364401.87
+Community Affairs,2020,33772450.15
+Community Affairs,2021,64837390.66
+Community Affairs,2022,72450174.04
+Community Affairs,2023,64690659.15
+Community Affairs,2024,95267827.19
+Community Affairs,2025,59660178.28
+Community Affairs,2026,11517711.83
+Corrections,2004,259503241.0
+Corrections,2005,246943011.0
+Corrections,2006,242359797.0
+Corrections,2007,249153837.0
+Corrections,2008,254728867.0
+Corrections,2009,159715324.0
+Corrections,2010,87873378.0
+Corrections,2011,79231732.0
+Corrections,2012,75258198.0
+Corrections,2013,77019019.0
+Corrections,2014,74623594.0
+Corrections,2015,73484803.0
+Corrections,2016,75777550.73
+Corrections,2017,74059014.27
+Corrections,2018,66188959.0
+Corrections,2019,74886365.24
+Corrections,2020,68665693.5
+Corrections,2021,57655626.17
+Corrections,2022,58096673.15
+Corrections,2023,50506335.27
+Corrections,2024,66237493.22
+Corrections,2025,63186061.58
+Corrections,2026,30020011.57
+Education,2004,39213416.0
+Education,2005,34766228.0
+Education,2006,46010427.0
+Education,2007,54870052.0
+Education,2008,48641929.0
+Education,2009,44913687.0
+Education,2010,45716133.0
+Education,2011,46786726.0
+Education,2012,47600856.0
+Education,2013,45724900.0
+Education,2014,49261691.0
+Education,2015,49759935.0
+Education,2016,52540841.0
+Education,2017,55807397.55
+Education,2018,50332059.0
+Education,2019,63762944.94
+Education,2020,29294196.28
+Education,2021,78602833.82
+Education,2022,137215924.41
+Education,2023,128529580.4
+Education,2024,79381870.17
+Education,2025,110306395.32
+Education,2026,16561666.93
+Environmental Protection,2004,65349474.0
+Environmental Protection,2005,63684619.0
+Environmental Protection,2006,79198612.0
+Environmental Protection,2007,64564444.0
+Environmental Protection,2008,64952683.0
+Environmental Protection,2009,58962665.0
+Environmental Protection,2010,56210000.0
+Environmental Protection,2011,44047522.0
+Environmental Protection,2012,50740954.0
+Environmental Protection,2013,140567081.0
+Environmental Protection,2014,100155570.0
+Environmental Protection,2015,68721111.0
+Environmental Protection,2016,68274256.31
+Environmental Protection,2017,78436031.42
+Environmental Protection,2018,61422032.0
+Environmental Protection,2019,64027161.14
+Environmental Protection,2020,61760411.79
+Environmental Protection,2021,67793091.19
+Environmental Protection,2022,67824590.89
+Environmental Protection,2023,78652004.92
+Environmental Protection,2024,75008012.94
+Environmental Protection,2025,107287905.79
+Environmental Protection,2026,48459395.92
+Health,2004,37861452.0
+Health,2005,44139581.0
+Health,2006,42330587.0
+Health,2007,45329712.0
+Health,2008,30563595.0
+Health,2009,33969249.0
+Health,2010,34023565.0
+Health,2011,31734728.0
+Health,2012,30467665.0
+Health,2013,31052938.0
+Health,2014,35662607.0
+Health,2015,35234007.0
+Health,2016,39768730.52
+Health,2017,54352224.36
+Health,2018,59553513.0
+Health,2019,83853087.71
+Health,2020,114276119.56
+Health,2021,308307693.13
+Health,2022,515401140.9
+Health,2023,269870313.54
+Health,2024,154951035.92
+Health,2025,165596470.32
+Health,2026,48632481.96
+Higher Education,2004,1908.0
+Higher Education,2005,2827.0
+Higher Education,2007,20758.0
+Higher Education,2008,1740.0
+Higher Education,2009,1629.0
+Human Services,2004,1704577470.0
+Human Services,2005,1821625901.0
+Human Services,2006,2000594703.0
+Human Services,2007,1734931008.0
+Human Services,2008,1830320650.0
+Human Services,2009,1970826816.0
+Human Services,2010,1950585992.0
+Human Services,2011,1972036815.0
+Human Services,2012,1894948112.0
+Human Services,2013,1540928409.0
+Human Services,2014,1644847967.0
+Human Services,2015,1700219670.0
+Human Services,2016,1715294750.29
+Human Services,2017,1776499254.81
+Human Services,2018,1551721162.0
+Human Services,2019,778686984.61
+Human Services,2020,666100293.25
+Human Services,2021,724571527.98
+Human Services,2022,824304812.54
+Human Services,2023,555382514.0
+Human Services,2024,557119964.02
+Human Services,2025,625248128.03
+Human Services,2026,245273771.68
+Inter-Departmental Accounts,2004,136490729.0
+Inter-Departmental Accounts,2005,130589458.0
+Inter-Departmental Accounts,2006,142033404.0
+Inter-Departmental Accounts,2007,138021448.0
+Inter-Departmental Accounts,2008,136908199.0
+Inter-Departmental Accounts,2009,140874037.0
+Inter-Departmental Accounts,2010,241764291.0
+Inter-Departmental Accounts,2011,230455818.0
+Inter-Departmental Accounts,2012,219862418.0
+Inter-Departmental Accounts,2013,216764891.0
+Inter-Departmental Accounts,2014,217945873.0
+Inter-Departmental Accounts,2015,193254662.0
+Inter-Departmental Accounts,2016,182070783.0
+Inter-Departmental Accounts,2017,187889514.0
+Inter-Departmental Accounts,2018,276324119.26
+Inter-Departmental Accounts,2019,82846585.71
+Inter-Departmental Accounts,2020,81397583.1
+Inter-Departmental Accounts,2021,86285004.64
+Inter-Departmental Accounts,2022,103492633.87
+Inter-Departmental Accounts,2023,102266125.16
+Inter-Departmental Accounts,2024,102708362.29
+Inter-Departmental Accounts,2025,102079403.32
+Inter-Departmental Accounts,2026,39957935.91
+Judiciary,2004,69115390.0
+Judiciary,2005,72695792.0
+Judiciary,2006,75137688.0
+Judiciary,2007,80783670.0
+Judiciary,2008,73819184.0
+Judiciary,2009,68370686.0
+Judiciary,2010,74006722.0
+Judiciary,2011,79732267.0
+Judiciary,2012,68907984.0
+Judiciary,2013,79996832.0
+Judiciary,2014,81873958.0
+Judiciary,2015,82122579.0
+Judiciary,2016,99249926.72
+Judiciary,2017,104784138.23
+Judiciary,2018,126265607.0
+Judiciary,2019,132193340.56
+Judiciary,2020,108021192.09
+Judiciary,2021,140455771.76
+Judiciary,2022,152616982.21
+Judiciary,2023,179860931.92
+Judiciary,2024,151895985.48
+Judiciary,2025,186533875.66
+Judiciary,2026,102437695.46
+Labor,2004,23238206.0
+Labor,2005,22403733.0
+Labor,2006,80475775.0
+Labor,2007,17612530.0
+Labor,2008,20712192.0
+Labor,2009,15846668.0
+Labor,2010,15110059.0
+Labor,2011,23994641.0
+Labor,2012,22200410.0
+Labor,2013,19595982.0
+Labor,2014,22372081.0
+Labor,2015,25576910.0
+Labor,2016,20934790.85
+Labor,2017,25874662.64
+Labor,2018,20155597.0
+Labor,2019,15951332.15
+Labor,2020,26257418.07
+Labor,2021,48466373.56
+Labor,2022,66825418.71
+Labor,2023,44422889.01
+Labor,2024,85813048.77
+Labor,2025,75593926.14
+Labor,2026,24985327.62
+Law and Public Safety,2004,121498158.0
+Law and Public Safety,2005,167719307.0
+Law and Public Safety,2006,131195415.0
+Law and Public Safety,2007,123100739.0
+Law and Public Safety,2008,117971415.0
+Law and Public Safety,2009,106092223.0
+Law and Public Safety,2010,94268326.0
+Law and Public Safety,2011,99864976.0
+Law and Public Safety,2012,113146931.0
+Law and Public Safety,2013,108342054.0
+Law and Public Safety,2014,120092757.0
+Law and Public Safety,2015,155615944.0
+Law and Public Safety,2016,110906013.74
+Law and Public Safety,2017,116189272.37
+Law and Public Safety,2018,107117876.0
+Law and Public Safety,2019,118078889.97
+Law and Public Safety,2020,298636154.72
+Law and Public Safety,2021,304328063.33
+Law and Public Safety,2022,236217038.78
+Law and Public Safety,2023,200815936.11
+Law and Public Safety,2024,196843746.93
+Law and Public Safety,2025,162592487.03
+Law and Public Safety,2026,52798212.88
+Legislature,2004,2160424.0
+Legislature,2005,3633207.0
+Legislature,2006,2421749.0
+Legislature,2007,3052179.0
+Legislature,2008,2527508.0
+Legislature,2009,2043392.0
+Legislature,2010,1827398.0
+Legislature,2011,2156646.0
+Legislature,2012,2548779.0
+Legislature,2013,2546188.0
+Legislature,2014,2357425.0
+Legislature,2015,2327197.0
+Legislature,2016,2650733.48
+Legislature,2017,2427320.95
+Legislature,2018,1893496.0
+Legislature,2019,3019118.55
+Legislature,2020,3504092.82
+Legislature,2021,9277536.14
+Legislature,2022,4631224.39
+Legislature,2023,8870119.2
+Legislature,2024,10213332.26
+Legislature,2025,7673661.2
+Legislature,2026,4794761.94
+Military and Veterans Affairs,2004,27767357.0
+Military and Veterans Affairs,2005,32165342.0
+Military and Veterans Affairs,2006,31117797.0
+Military and Veterans Affairs,2007,33642601.0
+Military and Veterans Affairs,2008,33530627.0
+Military and Veterans Affairs,2009,31389225.0
+Military and Veterans Affairs,2010,20781039.0
+Military and Veterans Affairs,2011,21250647.0
+Military and Veterans Affairs,2012,25172894.0
+Military and Veterans Affairs,2013,24272044.0
+Military and Veterans Affairs,2014,23771454.0
+Military and Veterans Affairs,2015,24562772.0
+Military and Veterans Affairs,2016,24364334.6
+Military and Veterans Affairs,2017,25543466.32
+Military and Veterans Affairs,2018,23474096.0
+Military and Veterans Affairs,2019,30313568.19
+Military and Veterans Affairs,2020,31798487.03
+Military and Veterans Affairs,2021,31443409.02
+Military and Veterans Affairs,2022,24527165.7
+Military and Veterans Affairs,2023,25798940.66
+Military and Veterans Affairs,2024,35343343.35
+Military and Veterans Affairs,2025,34993652.12
+Military and Veterans Affairs,2026,1679985.98
+Misc. Executive Commissions,2004,13283.0
+Misc. Executive Commissions,2005,5014.0
+Misc. Executive Commissions,2006,3612.0
+Misc. Executive Commissions,2007,18777.0
+Misc. Executive Commissions,2008,1396.0
+Misc. Executive Commissions,2009,21987.0
+Misc. Executive Commissions,2010,2164.0
+Misc. Executive Commissions,2011,4323.0
+Misc. Executive Commissions,2012,27929.0
+Misc. Executive Commissions,2013,1884.0
+Misc. Executive Commissions,2014,2518.0
+Misc. Executive Commissions,2015,3301.0
+Misc. Executive Commissions,2016,3181.0
+Misc. Executive Commissions,2017,4720.0
+Misc. Executive Commissions,2018,3212.0
+Misc. Executive Commissions,2019,3357.0
+Personnel,2004,5176028.0
+Personnel,2005,5050639.0
+Personnel,2006,3453531.0
+Personnel,2007,3059778.0
+Personnel,2008,2432445.0
+Personnel,2009,3277280.0
+Public Advocate,2007,3249319.0
+Public Advocate,2008,3743036.0
+Public Advocate,2009,3632900.0
+Public Advocate,2010,3426462.0
+Public Advocate,2012,58020.0
+Public Advocate,2013,86413.0
+State,2004,13769797.0
+State,2005,15704969.0
+State,2006,14102702.0
+State,2007,12754810.0
+State,2008,22421661.0
+State,2009,17686319.0
+State,2010,10762651.0
+State,2011,19102401.0
+State,2012,12686183.0
+State,2013,11857805.0
+State,2014,13950094.0
+State,2015,13128832.0
+State,2016,12645024.21
+State,2017,12426669.44
+State,2018,10824838.0
+State,2019,11207892.02
+State,2020,12883065.71
+State,2021,18771056.58
+State,2022,18970579.04
+State,2023,29702440.52
+State,2024,46049126.09
+State,2025,18789610.23
+State,2026,3861518.3
+Transportation,2004,199247073.0
+Transportation,2005,217206170.0
+Transportation,2006,192407217.0
+Transportation,2007,177451658.0
+Transportation,2008,184329772.0
+Transportation,2009,216547208.0
+Transportation,2010,151887834.0
+Transportation,2011,182664088.0
+Transportation,2012,141427418.0
+Transportation,2013,185366513.0
+Transportation,2014,258713181.0
+Transportation,2015,157740667.0
+Transportation,2016,152215204.41
+Transportation,2017,181610242.85
+Transportation,2018,141300546.0
+Transportation,2019,194684865.79
+Transportation,2020,139367780.62
+Transportation,2021,132019813.3
+Transportation,2022,142899547.53
+Transportation,2023,145087090.67
+Transportation,2024,161551887.54
+Transportation,2025,223316512.56
+Transportation,2026,57672506.2
+Treasury,2004,225946792.0
+Treasury,2005,267453323.0
+Treasury,2006,275875563.0
+Treasury,2007,291979597.0
+Treasury,2008,435506661.0
+Treasury,2009,386349240.0
+Treasury,2010,460964191.0
+Treasury,2011,473945254.0
+Treasury,2012,429781233.0
+Treasury,2013,399424595.0
+Treasury,2014,437079097.0
+Treasury,2015,441844382.0
+Treasury,2016,413761286.8
+Treasury,2017,411885433.93
+Treasury,2018,370359633.0
+Treasury,2019,443799403.98
+Treasury,2020,435017558.87
+Treasury,2021,508065370.83
+Treasury,2022,660528091.66
+Treasury,2023,531445225.05
+Treasury,2024,654782473.57
+Treasury,2025,722426557.45
+Treasury,2026,172333706.32

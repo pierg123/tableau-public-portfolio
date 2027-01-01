@@ -4,7 +4,7 @@ Each dashboard carries its own "How to build these in Tableau" panel. This file 
 
 ## Design systems for the public-data set
 
-Each of the four has its own theme so they read as separate portfolio pieces. All four were checked with the palette validator on their own dark surface.
+Each dashboard has its own theme so they read as separate portfolio pieces. All were checked with the palette validator on their own dark surface. The three policy dashboards each have a full build spec beside this file: `federal-ai.md`, `nj-work.md`, `nj-spend.md`.
 
 | Dashboard | Surface | Panel | Accent | Categorical / ramp |
 |---|---|---|---|---|
@@ -12,8 +12,11 @@ Each of the four has its own theme so they read as separate portfolio pieces. Al
 | The Steam Flood (gaming) | `#0e0b14` | `#161222` | violet `#a66ef5` | genres: `#a66ef5 #1fb886 #e8782a #3d8ee6 #e05a9c`, Other `#5a5470`; ramp `#241c3a → #a66ef5 → #f1e6ff` |
 | Vertical America (climbing) | `#1c1510` | `#241c15` | orange `#df7a2c` | sport `#df7a2c`, trad `#3b9ad6`, boulder `#78a52e`, top-rope `#c86ab9`, alpine `#b89a1e`; diverging blue → `#5a5048` → orange |
 | The Long Game (economics) | `#0f1626` | `#15202f` | gold `#c98d22` | continents: Africa `#c98d22`, Americas `#4f9ee8`, Asia `#e25d5a`, Europe `#9b7fe8`, Oceania `#1fae8f`; growth stripes `#4f9ee8 → #2a3b52 → #e25d5a` clamped at ±25% |
+| Where Washington Uses AI (federal AI) | `#0c0e22` | `#14172f` | lime `#c3ee52` text, `#86ae1c` marks | impact: rights `#3d8fe0`, safety `#cb8418`, both `#dc4f93`, not determined `#7c83ad`, neither `#4a5287`; answers yes `#86ae1c`, partial `#a9afd0`, no `#c9453a` |
+| New Jersey at Work (labor) | `#0d1c14` | `#14281d` | green `#1e8f6a`, highlight amber `#d98324` (Morris County), losses violet `#9a78d8` | rate ramp `#2c6446 → #3d8258 → #5aa572 → #8ac78d → #c9ebb5` |
+| Who New Jersey Pays (purchasing) | `#1d2632` | `#273241` | copper `#cf8058`, highlight `#f0b08c` | agencies `#cf8058 #9a86ee #dd6688 #4a9be0 #86a83a #3fa7c4 #b8982a #3aa98a`, Other `#6f7f94`; ramp `#7d5544 → #a96f53 → #d98d65 → #f8d5b8` |
 
-Fonts used on the pages (swap for Tableau-safe ones unless the title is an image): Fraunces, Space Grotesk, Archivo Black, Playfair Display for titles; Source Sans 3, Inter, Archivo, IBM Plex Sans for body.
+Fonts used on the pages (swap for Tableau-safe ones unless the title is an image): Fraunces, Space Grotesk, Archivo Black, Playfair Display, Bricolage Grotesque, Zilla Slab for titles; Source Sans 3, Inter, Archivo, IBM Plex Sans, Public Sans for body.
 
 ## Shared recipes for the public-data set
 

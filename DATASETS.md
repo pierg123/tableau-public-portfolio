@@ -13,6 +13,16 @@ Ranked from "means something" to "just fun", with the shape of a dashboard each 
 | [NJSHAD](https://www-doh.nj.gov/doh-shad/) | NJ Dept of Health indicator reports and dataset queries (births, deaths, hospitalizations, BRFSS). Export to Excel from any query. | XLSX exports | Reproducible without permission, cite the site | County comparison of NJ health indicators |
 | [CDC WONDER](https://wonder.cdc.gov/) | Query system for mortality, natality, cancer and more, by county and year | TXT/CSV exports | Public domain | Long-run trend stories |
 
+## Used in the policy set
+
+| Dataset | What it is | Format / size | License | Dashboard |
+|---|---|---|---|---|
+| [OMB Federal AI Use Case Inventory, 2024](https://github.com/ombegov/2024-Federal-AI-Use-Case-Inventory) and [2025](https://github.com/ombegov/2025-Federal-Agency-AI-Use-Case-Inventory) | Every AI use case federal agencies reported under OMB M-24-10 (2024: rights- and safety-impacting flags, governance questions) and M-25-21 (2025: a single high-impact flag) | CSV, 1.5 MB and 0.5 MB, fetched by `prep/prep_federal_ai.py` | US federal work, public domain (no license file in the repositories) | Where Washington Uses AI |
+| [NJ Department of Labor, Labor Market Information](https://www.nj.gov/labor/labormarketinformation/employment-wages/unemployment-rates-labor-force-estimates/index.shtml) | County and municipal labor force estimates (LAUS) and statewide nonfarm jobs by industry (CES), as formatted Excel files | XLSX, a few MB, fetched by `prep/prep_nj_work.py` | State public data, cite NJDOL | New Jersey at Work |
+| [NJ YourMoney Agency Purchasing](https://data.nj.gov/d/ubnu-tqu7) (year-by-year) and the [multi-year file](https://data.nj.gov/d/qvvf-qhtv) | Vendor-level purchasing by department and commodity sector, FY2004 to FY2025. The multi-year file is incomplete after FY2017, so the dashboard uses the year-by-year file | Socrata CSV API, about 200k rows, fetched by `prep/prep_nj_spend.py` | NJ open data, no license stated on the page | Who New Jersey Pays |
+
+Tried and not usable from a script: NCSL's AI legislation pages (403 to non-browser requests), the BLS public API without a registration key (daily cap), download.bls.gov (403).
+
 ## Tier 2: business and operations (closest to BI work)
 
 | Dataset | What it is | Format / size | License | Dashboard idea |
